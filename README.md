@@ -514,13 +514,13 @@ La problemática resulta especialmente relevante en mercados urbanos como Lima M
 
 El problema se manifiesta durante todo el ciclo de una colaboración entre una empresa y un creador. Comienza cuando la empresa busca un creador adecuado, continúa durante la negociación de las condiciones y se hace más evidente durante la ejecución de la campaña, cuando deben verificarse los entregables y el cumplimiento de los acuerdos.
 
-También se presenta después de la publicación del contenido, cuando la empresa necesita determinar si la colaboración generó resultados suficientes para justificar la inversión realizada.
+También se presenta después de la publicación del contenido, cuando la empresa necesita consultar los indicadores de interacción disponibles y las evidencias registradas para conocer la actividad generada por la colaboración y evaluar su desempeño.
 
 **Why (¿Por qué es un problema?)**
 
 La informalidad de las colaboraciones genera incertidumbre tanto para las empresas como para los creadores.
 
-Las empresas pueden invertir recursos económicos o productos sin tener mecanismos adecuados para garantizar que el contenido entregado cumpla con los requisitos definidos. Además, la ausencia de métricas centralizadas dificulta comparar campañas y determinar cuáles colaboraciones generan mejores resultados.
+Las empresas pueden invertir recursos económicos o productos sin tener mecanismos adecuados para garantizar que el contenido entregado cumpla con los requisitos definidos. Además, la ausencia de métricas centralizadas y evidencias organizadas dificulta comparar el desempeño de las campañas y dar seguimiento a los resultados comerciales reportados.
 
 Los creadores, por su parte, pueden recibir instrucciones ambiguas, modificaciones de última hora o enfrentar incertidumbre respecto a cuándo y bajo qué condiciones recibirán su compensación.
 
@@ -530,15 +530,15 @@ Esta situación reduce la confianza entre ambas partes y limita la posibilidad d
 
 La problemática se manifiesta mediante conversaciones dispersas por mensajes directos, acuerdos informales o verbales, ausencia de contratos formales, entregables poco definidos, retrasos en las publicaciones y dificultades para auditar el cumplimiento comercial. De acuerdo con el Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (INDECOPI, 2024), una parte significativa de las colaboraciones comerciales locales se realiza bajo modalidades como canjes, envíos de productos o acuerdos verbales sin contratos integrales que precisen los deberes de las partes, tales como el control editorial, la acreditación de testimonios auténticos o el cumplimiento de las normas de autenticidad publicitaria.
 
-Asimismo, las empresas suelen tener que recopilar manualmente información de las publicaciones para analizar métricas como alcance, visualizaciones e interacciones, dificultando la evaluación objetiva del rendimiento de cada campaña.
+Asimismo, las empresas suelen tener que recopilar manualmente información de las publicaciones para analizar indicadores como visualizaciones e interacciones, dificultando el seguimiento y la comparación del desempeño de cada campaña. También pueden carecer de mecanismos para organizar evidencias comerciales y distinguir los datos obtenidos directamente de las redes sociales de aquellos registrados o declarados por los participantes.
 
 **How much (¿Cuál es la magnitud?)**
 
 La relevancia de esta problemática se sustenta en el acelerado crecimiento del ecosistema publicitario digital en el Perú. De acuerdo con el Informe de Inversión Publicitaria Digital 2024 elaborado por IAB Perú y PwC (2024), el gasto publicitario digital en el país alcanzó los 296 millones de dólares en 2024, consolidando una trayectoria de expansión continua desde los 140 millones reportados en 2020.
 
-Sin embargo, a pesar de este importante flujo de capital, las micro, pequeñas y medianas empresas enfrentan serias limitaciones para profesionalizar su participación dentro del ecosistema digital. Si bien las redes sociales representan el canal de entrada más accesible frente a los altos costos de los medios tradicionales, la gestión de colaboraciones con creadores de contenido se mantiene atomizada. La falta de herramientas estructuradas para pactar compensaciones, supervisar entregables bajo estándares regulatorios vigentes y auditar el retorno sobre la inversión frena la capacidad de las pymes para escalar estas estrategias de micro-marketing de manera predecible y formal.
+Sin embargo, a pesar de este importante flujo de capital, las micro, pequeñas y medianas empresas enfrentan serias limitaciones para profesionalizar su participación dentro del ecosistema digital. Si bien las redes sociales representan el canal de entrada más accesible frente a los altos costos de los medios tradicionales, la gestión de colaboraciones con creadores de contenido se mantiene atomizada. La falta de herramientas estructuradas para pactar compensaciones, supervisar entregables bajo estándares regulatorios vigentes y realizar un seguimiento organizado de los indicadores de interacción y las evidencias comerciales dificulta evaluar el desempeño de estas estrategias y mejorar su gestión.
 
-En este contexto, existe una oportunidad para desarrollar una plataforma especializada que permita estructurar las colaboraciones entre empresas y creadores, reduciendo la informalidad y facilitando la medición de los resultados obtenidos.
+En este contexto, existe una oportunidad para desarrollar una plataforma especializada que permita estructurar las colaboraciones entre empresas y creadores, reduciendo la informalidad y facilitando el seguimiento de los indicadores y resultados documentados de cada campaña.
 
 **Figura 1** Evolución de la inversión en publicidad digital en el Perú (2014-2024)
 
@@ -550,7 +550,7 @@ _Nota._ Adaptado de Informe de Inversión Publicitaria Digital 2024 (p. 2), por 
 
 ##### 1.2.2.1. Lean UX Problem Statements
 
-Las pequeñas y medianas empresas necesitan utilizar las redes sociales para promocionar sus productos y servicios, pero muchas colaboraciones con creadores de contenido se gestionan mediante mensajes directos de Instagram, WhatsApp y otros canales informales. En este contexto, las empresas enfrentan dificultades para definir acuerdos claros, verificar los entregables, controlar los plazos y medir el retorno de inversión de sus campañas.
+Las pequeñas y medianas empresas necesitan utilizar las redes sociales para promocionar sus productos y servicios, pero muchas colaboraciones con creadores de contenido se gestionan mediante mensajes directos de Instagram, WhatsApp y otros canales informales. En este contexto, las empresas enfrentan dificultades para definir acuerdos claros, verificar los entregables, controlar los plazos y realizar un seguimiento organizado de los indicadores de interacción y las evidencias comerciales de sus campañas.
 
 Al mismo tiempo, los creadores de contenido reciben propuestas poco estructuradas y pueden enfrentar incertidumbre respecto a los requisitos de la colaboración y la compensación correspondiente.
 
@@ -558,7 +558,7 @@ Hemos observado un factor crítico que afecta a este ecosistema: las empresas ne
 
 Estas necesidades son interdependientes, ya que una empresa requiere confianza en el cumplimiento de los entregables y el creador requiere confianza en que las condiciones acordadas serán respetadas.
 
-**¿Cómo podemos desarrollar una plataforma que permita a las pymes gestionar campañas con creadores de forma estructurada, mientras proporciona a los creadores condiciones claras de colaboración y un mecanismo confiable para recibir su compensación?**
+**¿Cómo podemos desarrollar una plataforma que permita a las pymes gestionar campañas con creadores de forma estructurada, consultar indicadores de interacción y evidencias de sus resultados, mientras proporciona a los creadores condiciones claras de colaboración y un mecanismo confiable para recibir su compensación?**
 
 ##### 1.2.2.2. Lean UX Assumptions
 
@@ -566,15 +566,15 @@ Estas necesidades son interdependientes, ya que una empresa requiere confianza e
 
 - Creemos que existe una necesidad de profesionalizar las colaboraciones entre pymes y creadores de contenido, debido a que actualmente gran parte del proceso se realiza mediante canales informales.
 
-- Creemos que las pymes estarán dispuestas a utilizar CollabPro si pueden publicar campañas estructuradas, definir requisitos específicos y acceder posteriormente a métricas que les permitan evaluar el rendimiento de sus colaboraciones.
+- Creemos que las pymes estarán dispuestas a utilizar CollabPro si pueden publicar campañas estructuradas, definir requisitos específicos y acceder posteriormente a indicadores de interacción y evidencias que les permitan realizar un seguimiento del desempeño de sus colaboraciones.
 
 - Creemos que los creadores de contenido utilizarán CollabPro si pueden encontrar campañas relevantes, conocer claramente los requisitos antes de postular y contar con mayor seguridad respecto a las condiciones de compensación.
 
 - Creemos que un sistema de validación de entregables y liberación de la compensación después del cumplimiento de las condiciones acordadas aumentará la confianza entre empresas y creadores.
 
-- Creemos que el modelo SaaS mediante suscripción mensual será atractivo para las empresas si el costo de la plataforma es compensado por el ahorro de tiempo, la reducción de errores y la posibilidad de medir el rendimiento de sus campañas.
+- Creemos que el modelo SaaS mediante suscripción mensual será atractivo para las empresas si el costo de la plataforma es compensado por el ahorro de tiempo, la reducción de errores y la posibilidad de organizar y consultar información sobre el desempeño de sus campañas.
 
-- Creemos que CollabPro puede diferenciarse de los canales tradicionales de colaboración al centralizar en una sola plataforma la publicación de campañas, postulación de creadores, gestión de entregables y seguimiento de métricas.
+- Creemos que CollabPro puede diferenciarse de los canales tradicionales de colaboración al centralizar en una sola plataforma la publicación de campañas, postulación de creadores, gestión de entregables, seguimiento de indicadores de interacción y registro de evidencias comerciales.
 
 - Sabremos que estamos equivocados si las empresas abandonan la plataforma durante los primeros 60 días porque consideran que gestionar sus campañas mediante CollabPro no aporta suficiente valor frente a continuar utilizando Instagram, WhatsApp u otros canales tradicionales.
 
@@ -592,21 +592,21 @@ Estas necesidades son interdependientes, ya que una empresa requiere confianza e
 
 - **¿Qué problemas resuelve?**
 
-  Reduce la informalidad en las colaboraciones, centraliza la comunicación y las condiciones de las campañas, estructura los entregables, facilita la validación del contenido y permite a las empresas consultar métricas para evaluar el rendimiento de sus colaboraciones.
+  Reduce la informalidad en las colaboraciones, centraliza la comunicación y las condiciones de las campañas, estructura los entregables, facilita la validación del contenido y permite a las empresas consultar indicadores de interacción y evidencias comerciales para realizar un seguimiento del desempeño de sus colaboraciones.
 
 - **¿Cuándo y cómo es usado?**
 
-  Las empresas utilizan CollabPro cuando necesitan crear y administrar campañas con creadores, revisar postulaciones, establecer condiciones y analizar los resultados obtenidos.
+  Las empresas utilizan CollabPro cuando necesitan crear y administrar campañas con creadores, revisar postulaciones, establecer condiciones y consultar los indicadores y evidencias disponibles después de la ejecución de sus campañas.
 
   Los creadores utilizan la plataforma para descubrir campañas, revisar sus requisitos, postular, entregar el contenido solicitado y verificar el estado de sus colaboraciones.
 
 - **¿Qué características son importantes?**
 
-  Publicación de campañas estructuradas, definición de objetivos y entregables, postulación de creadores, gestión de compensaciones, validación de publicaciones, seguimiento de campañas y visualización de métricas de rendimiento.
+  Publicación de campañas estructuradas, definición de objetivos y entregables, postulación de creadores, gestión de compensaciones, validación de publicaciones, seguimiento de campañas, visualización de indicadores de interacción y registro de evidencias comerciales.
 
 - **¿Cómo debe verse y comportarse?**
 
-  La plataforma debe presentar una interfaz limpia, profesional, responsiva, rápida y accesible (a11y), con una navegación intuitiva para usuarios con diferentes niveles de familiaridad tecnológica. Asimismo, debe proporcionar información clara sobre el estado de cada campaña, sus entregables y las acciones pendientes.
+  La plataforma debe presentar una interfaz limpia, profesional, responsiva, rápida y accesible (a11y), con una navegación intuitiva para usuarios con diferentes niveles de familiaridad tecnológica. Asimismo, debe proporcionar información clara sobre el estado de cada campaña, sus entregables, las acciones pendientes y los indicadores disponibles, identificando su fuente y periodo.
 
 ##### 1.2.2.3. Lean UX Hypothesis Statements
 
@@ -622,9 +622,9 @@ Estas necesidades son interdependientes, ya que una empresa requiere confianza e
 
   Sabremos que esto es verdad cuando al menos el 80% de las colaboraciones finalizadas utilicen correctamente el proceso de validación antes de liberar la compensación durante los primeros 3 meses de operación."
 
-- **Hipótesis 4:** "Creemos que las empresas percibirán mayor valor en CollabPro al poder consultar métricas centralizadas del rendimiento de las publicaciones realizadas por sus creadores contratados.
+- **Hipótesis 4:** "Creemos que las empresas percibirán mayor valor en CollabPro al poder consultar indicadores de interacción y evidencias centralizadas del desempeño de las publicaciones realizadas por sus creadores contratados, identificando la fuente y el periodo de cada registro.
 
-  Sabremos que esto es verdad cuando al menos el 70% de las empresas activas consulten el panel de métricas después de finalizar una campaña durante los primeros 3 meses de uso."
+  Sabremos que esto es verdad cuando al menos el 70% de las empresas activas consulten el reporte de métricas después de finalizar una campaña y puedan identificar la procedencia de los indicadores y distinguir las métricas automáticas de las evidencias manuales durante los primeros 3 meses de uso."
 
 ##### 1.2.2.4. Lean UX Canvas
 
