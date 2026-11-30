@@ -6843,6 +6843,31 @@ Los Unit Tests validan de manera aislada reglas de negocio, agregados, Value Obj
 | UT-12   | `IncidentDomainTests`           | TS-05              | Valida la apertura, resolución, rechazo y retiro de propuestas de incidencia, control de versiones y restricciones de participantes.                                     |
 | UT-13   | `CompensationSchedulingTests`   | TS-05              | Valida la ejecución de procesos relacionados con compensaciones y su independencia respecto de otros procesos programados del backend.                                   |
 
+###### Execution Results
+
+Para complementar la definición de los escenarios de prueba, se realizó una ejecución completa de la suite automatizada sobre el estado actual del backend.
+
+| Campo | Resultado |
+| --- | --- |
+| Repository | `AppMoviles2026/platform` |
+| Branch | `develop` |
+| Commit evaluado | `b0d438b` |
+| Fecha de ejecución | 2026-11-30 |
+| Comando | `./mvnw test` |
+| Framework | JUnit / Spring Boot Test |
+| Perfil | `test` |
+| Java | 17.0.11 |
+| Base de datos de pruebas | H2 en memoria |
+| Tests ejecutados | 144 |
+| Tests aprobados | 143 |
+| Failures | 0 |
+| Errors | 0 |
+| Skipped | 1 |
+| Resultado final | `BUILD SUCCESS` |
+| Tiempo total | 02:45 min |
+
+La ejecución permitió comprobar conjuntamente pruebas de dominio, integración, seguridad, persistencia, migraciones y escenarios API correspondientes a las funcionalidades implementadas en el backend. El resultado final fue satisfactorio, sin pruebas fallidas ni errores de ejecución. Una prueba fue omitida durante la ejecución, mientras que las 143 restantes finalizaron correctamente.
+
 ###### Integration Tests
 
 Las pruebas de integración validan el funcionamiento conjunto de controladores REST, servicios de aplicación, seguridad, persistencia y base de datos utilizando el perfil de testing del backend.
@@ -6894,6 +6919,18 @@ Durante el Sprint 2 se ampliaron las funcionalidades de CollabPro relacionadas c
 
 Como evidencia del trabajo realizado, se presentan capturas de pantalla de las principales funcionalidades implementadas durante este Sprint, junto con un video de demostración que permite visualizar su ejecución, navegación e interacción.
 
+![Perfil empresarial en Android](assets/C04/Sprint2/execution/android-brand-profile.png)
+
+_Figura. Perfil empresarial de Ayni Café ejecutado en la aplicación Android de CollabPro._
+
+![Evaluación de postulación en Android](assets/C04/Sprint2/execution/android-application-evaluation.png)
+
+_Figura. Evaluación de una postulación desde la aplicación Android de CollabPro, con opciones para seleccionar o rechazar al postulante._
+
+![Acuerdo de colaboración aceptado en Android](assets/C04/Sprint2/execution/android-agreement-acceptance.png)
+
+_Figura. Acuerdo de colaboración aceptado entre Ayni Café y Lucía Mendoza, visualizado desde la aplicación Android de CollabPro._
+
 ##### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
 Durante el Sprint 2 se amplió la documentación de los servicios REST del backend de CollabPro mediante OpenAPI 3.1. La especificación se genera desde los controladores Spring Boot y permite consultar rutas, parámetros y modelos de solicitud/respuesta correspondientes a las nuevas funcionalidades implementadas durante esta iteración.
@@ -6922,7 +6959,11 @@ _Figura. Interfaz Swagger UI de la API desplegada, mostrando los grupos de endpo
 
 ##### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
-El backend REST de CollabPro continúa desplegado durante el Sprint 2 en una máquina virtual de Microsoft Azure. La API se encuentra expuesta mediante el puerto 8081 y mantiene como dirección pública `http://40.75.23.68:8081`. Para esta iteración se actualizó el backend desplegado con las funcionalidades incorporadas durante el Sprint 2, incluyendo perfiles empresariales, evaluación de postulaciones, acuerdos, colaboraciones, entregables, incidencias y compensaciones.
+El backend utilizado actualmente para demostración y pruebas se encuentra disponible mediante http://40.75.23.68:8081. Este despliegue permite ejecutar y comprobar las funcionalidades desarrolladas durante el proyecto, pero no se considera un entorno preparado para uso productivo debido a que el transporte remoto todavía utiliza HTTP.
+
+Las solicitudes autenticadas utilizan JWT Bearer; por ello, antes de una publicación productiva será necesario incorporar HTTPS mediante TLS y un dominio estable para proteger credenciales, tokens y demás información transmitida entre los clientes móviles y la API.
+
+En consecuencia, el despliegue actual se documenta como un entorno académico de desarrollo y demostración. La incorporación de HTTPS permanece como un pendiente técnico previo a una eventual puesta en producción.
 
 | Elemento                    | Estado observado                                                 |
 | --------------------------- | ---------------------------------------------------------------- |
@@ -7053,6 +7094,10 @@ Las pruebas se encuentran en el repositorio `AppMoviles2026/platform`, principal
 
 Durante esta iteración no se identificaron archivos `.feature` bajo `src/test/resources`; las pruebas de aceptación e integración se implementan directamente mediante clases Java.
 
+###### Current Test Execution Evidence
+
+Como validación del estado actual del backend, la suite automatizada fue ejecutada sobre la rama `develop`, commit `b0d438b`. Se ejecutaron 144 pruebas: 143 finalizaron satisfactoriamente, 1 fue omitida y no se registraron failures ni errors. Maven finalizó la ejecución con `BUILD SUCCESS`.
+
 ###### Unit Tests
 
 | Test Id | Test Class | Related User Story | Component / Behavior |
@@ -7159,6 +7204,16 @@ Las operaciones económicas del Sprint 3 utilizan PayPal exclusivamente en entor
 ![Swagger UI Sprint 3](./assets/C04/Sprint3/services/swagger-sprint3.png)
 
 _Figura. Servicios REST utilizados durante el Sprint 3._
+
+#### Alcance de las integraciones externas
+
+Las capacidades relacionadas con proveedores externos se documentan de acuerdo con el nivel de integración efectivamente comprobado.
+
+La integración financiera utiliza PayPal Sandbox, por lo que los procesos de vinculación, aprobación, suscripción y compensación ejecutados durante las pruebas corresponden al entorno Sandbox del proveedor. Estas operaciones permiten comprobar el flujo técnico de integración sin involucrar transacciones monetarias reales.
+
+En Performance & Attribution, CollabPro conserva la fuente y el periodo asociado a cada registro. Las evidencias ingresadas manualmente se identifican de forma independiente de las métricas obtenidas mediante mecanismos automatizados.
+
+La existencia de adaptadores, contratos o mecanismos de atribución no implica que CollabPro disponga de acceso irrestricto a información privada de TikTok, Instagram u otros proveedores. Asimismo, los registros de interacciones, enlaces o evidencias no constituyen por sí solos una venta verificada ni permiten establecer causalidad comercial absoluta.
 
 ##### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
