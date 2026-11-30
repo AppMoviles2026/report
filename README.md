@@ -6931,6 +6931,10 @@ _Figura. Evaluación de una postulación desde la aplicación Android de CollabP
 
 _Figura. Acuerdo de colaboración aceptado entre Ayni Café y Lucía Mendoza, visualizado desde la aplicación Android de CollabPro._
 
+![Detalle de entregable en Android](assets/C04/Sprint2/execution/android-deliverable.png)
+
+_Figura. Detalle de un entregable aprobado en la aplicación Android de CollabPro, mostrando su versión, contenido, evidencia y decisión de revisión._
+
 ##### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
 Durante el Sprint 2 se amplió la documentación de los servicios REST del backend de CollabPro mediante OpenAPI 3.1. La especificación se genera desde los controladores Spring Boot y permite consultar rutas, parámetros y modelos de solicitud/respuesta correspondientes a las nuevas funcionalidades implementadas durante esta iteración.
