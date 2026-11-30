@@ -369,6 +369,16 @@ Durante la elaboración de al entrega AV2, el equipo CollabTech termino el Sprin
         - [4.2.2.7. Services Documentation Evidence for Sprint Review](#4227-services-documentation-evidence-for-sprint-review)
         - [4.2.2.8. Software Deployment Evidence for Sprint Review](#4228-software-deployment-evidence-for-sprint-review)
         - [4.2.2.9. Team Collaboration Insights during Sprint](#4229-team-collaboration-insights-during-sprint)
+      - [4.2.3. Sprint 3](#423-sprint-3)
+        - [4.2.3.1. Sprint Planning 3](#4231-sprint-planning-3)
+        - [4.2.3.2. Aspect Leaders and Collaborators](#4232-aspect-leaders-and-collaborators)
+        - [4.2.3.3. Sprint Backlog 3](#4233-sprint-backlog-3)
+        - [4.2.3.4. Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)
+        - [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
+        - [4.2.3.6. Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)
+        - [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
+        - [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
+        - [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
     - [4.3. Validation Interviews](#43-validation-interviews)
       - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
       - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -6816,8 +6826,6 @@ A continuación, se presentan algunos de los commits realizados durante el desar
 | AppMoviles2026/platform | develop | 54de799   | feat(collaboration): implement bilateral agreements and lifecycle      | Bilateral agreements and collaboration lifecycle implemented | 2026-11-09          |
 | AppMoviles2026/platform | develop | 095f6c2   | feat(collaboration): implement submissions reviews and revisions       | Submission reviews and revisions implemented                 | 2026-11-09          |
 | AppMoviles2026/platform | develop | 18bba5f   | feat(collaboration): implement incidents and collaboration history     | Incidents and collaboration history implemented              | 2026-11-10          |
-| AppMoviles2026/platform | develop | f1a996e   | feat(performance): implement sourced metrics and manual evidence       | Sourced metrics and manual evidence implemented              | 2026-11-10          |
-| AppMoviles2026/platform | develop | 67d98e1   | feat(performance): implement attribution and verify backend journeys   | Attribution implemented and backend journeys verified        | 2026-11-10          |
 | AppMoviles2026/platform | develop | 7dfafb5   | feat(billing): implement verified payment method linking               | Verified payment method linking implemented                  | 2026-11-11          |
 | AppMoviles2026/platform | develop | 06c92f0   | feat(billing): implement company subscriptions                         | Company subscriptions implemented                            | 2026-11-11          |
 | AppMoviles2026/platform | develop | 67df1d5   | feat(billing): implement compensation lifecycle and payments           | Compensation lifecycle and payments implemented              | 2026-11-11          |
