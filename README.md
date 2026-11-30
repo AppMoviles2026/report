@@ -6925,23 +6925,47 @@ Durante el Sprint, los tests fueron incorporados junto con las funcionalidades c
 
 Durante el Sprint 2 se ampliaron las funcionalidades de CollabPro relacionadas con la gestión del perfil empresarial, evaluación de postulaciones, aceptación y seguimiento de colaboraciones y registro de entregables y evidencias. Asimismo, se integraron los servicios del backend necesarios para soportar estos procesos dentro del flujo principal de la plataforma.
 
-Como evidencia del trabajo realizado, se presentan capturas de pantalla de las principales funcionalidades implementadas durante este Sprint, junto con un video de demostración que permite visualizar su ejecución, navegación e interacción.
+Las capturas corresponden a la aplicación nativa Android desarrollada en Kotlin, ejecutada desde Android Studio en un emulador Pixel 10 Pro y conectada a la API desplegada en Azure, en `http://40.75.23.68:8081/api/v1/`. Para la ejecución se preparó la campaña «Demo movil - Ruta del cafe» con las cuentas de demostración de Ayni Café y Mateo Rojas. La selección del postulante, las firmas del acuerdo y la presentación de la entrega se realizaron desde la aplicación móvil. Los enlaces de contenido utilizados en esta campaña son referencias de prueba y no corresponden a publicaciones reales.
 
-![Perfil empresarial en Android](assets/C04/Sprint2/execution/android-brand-profile.png)
+**Gestión del perfil empresarial (US-12)**
 
-_Figura. Perfil empresarial de Ayni Café ejecutado en la aplicación Android de CollabPro._
+Desde el perfil empresarial se actualizó la categoría del negocio a «Food & Beverage / Cafe». La aplicación confirmó el guardado y la consulta posterior al backend conservó el valor actualizado. La captura muestra el resultado de la operación junto con el nombre comercial, descripción y ubicación del negocio.
 
-![Evaluación de postulación en Android](assets/C04/Sprint2/execution/android-application-evaluation.png)
+![Perfil empresarial guardado en Android](./assets/C04/Sprint2/execution/android-profile-saved.png)
 
-_Figura. Evaluación de una postulación desde la aplicación Android de CollabPro, con opciones para seleccionar o rechazar al postulante._
+_Figura. Confirmación del guardado del perfil empresarial de Ayni Café después de actualizar la categoría del negocio._
 
-![Acuerdo de colaboración aceptado en Android](assets/C04/Sprint2/execution/android-agreement-acceptance.png)
+**Evaluación de postulaciones (US-20)**
 
-_Figura. Acuerdo de colaboración aceptado entre Ayni Café y Lucía Mendoza, visualizado desde la aplicación Android de CollabPro._
+La empresa revisó la información de Mateo Rojas y su propuesta para la campaña de demostración. Después de confirmar la selección, la postulación cambió de pendiente a seleccionada y el detalle registró la fecha de la decisión.
 
-![Detalle de entregable en Android](assets/C04/Sprint2/execution/android-deliverable.png)
+![Postulación seleccionada en Android](./assets/C04/Sprint2/execution/android-application-selected.png)
 
-_Figura. Detalle de un entregable aprobado en la aplicación Android de CollabPro, mostrando su versión, contenido, evidencia y decisión de revisión._
+_Figura. Postulación de Mateo Rojas en estado seleccionada, con su información, propuesta y fecha de decisión._
+
+**Aceptación de una colaboración (US-21)**
+
+La empresa propuso el acuerdo a partir de la postulación seleccionada y aceptó las condiciones. Luego, el creador ingresó con su propia cuenta y registró la segunda aceptación. La vista muestra ambas firmas, el estado aceptado y el acceso a la colaboración generada.
+
+![Acuerdo firmado por ambas partes en Android](./assets/C04/Sprint2/execution/android-agreement-signed.png)
+
+_Figura. Condiciones y firmas del acuerdo aceptado por Ayni Café y Mateo Rojas desde sus respectivas cuentas._
+
+**Consulta del estado de una colaboración (US-22)**
+
+Después de la segunda firma, la colaboración se activó. La pantalla de seguimiento recuperó los participantes, la fecha de inicio y el plazo de la obligación acordada. Los conteos iniciales muestran una pieza requerida y ninguna entrega presentada, correspondientes al momento anterior al envío de contenido.
+
+![Colaboración activa en Android](./assets/C04/Sprint2/execution/android-collaboration-active.png)
+
+_Figura. Colaboración activa después de la aceptación bilateral, con sus participantes, fecha de inicio, plazo y avance inicial._
+
+**Entrega de contenido y evidencias (US-23)**
+
+El creador presentó la primera versión de la pieza con un enlace de contenido, una referencia de evidencia y notas que identifican el material como demostración. La aplicación confirmó el registro y mostró la entrega en estado pendiente de validación, con su versión y fecha de presentación.
+
+![Entrega registrada para revisión en Android](./assets/C04/Sprint2/execution/android-deliverable-submitted.png)
+
+_Figura. Primera versión de una entrega registrada por el creador y pendiente de validación empresarial._
 
 ##### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -6968,6 +6992,18 @@ Las nuevas rutas incorporadas durante el Sprint permiten documentar el flujo que
 ![Vista general de Swagger UI con los servicios implementados durante Sprint 2](./assets/C04/Sprint2/services/swagger-ui-overview.png)
 
 _Figura. Interfaz Swagger UI de la API desplegada, mostrando los grupos de endpoints disponibles durante el Sprint 2._
+
+**Integración del backend con PayPal Sandbox**
+
+Como parte de los servicios de Billing implementados durante el Sprint 2, el backend incorpora un adaptador para comunicarse con PayPal Sandbox. La aplicación «CollabPro Demo» se encuentra registrada en el panel del proveedor con fecha 10 de noviembre de 2026. La captura muestra el entorno Sandbox y el secreto de la aplicación oculto.
+
+![Aplicación CollabPro Demo registrada en PayPal Sandbox](./assets/C04/Sprint2/integrations/paypal-sandbox-application.png)
+
+_Figura. Registro de la aplicación «CollabPro Demo» en PayPal Developer, con fecha de creación y credenciales Sandbox protegidas._
+
+La configuración del backend obtiene el identificador y el secreto mediante variables de entorno. El adaptador `PayPalGateway` solicita un token de acceso mediante OAuth 2.0 con `client_credentials` y utiliza la dirección `https://api-m.sandbox.paypal.com` para las operaciones financieras. El secreto y los tokens se gestionan en el servidor; la aplicación móvil consume los servicios de CollabPro.
+
+Esta evidencia acredita el registro de la aplicación en el proveedor y complementa la documentación de los servicios incorporados durante el Sprint 2. Las llamadas comprobadas al proveedor durante la integración móvil se presentan en las evidencias del Sprint 3.
 
 ##### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
@@ -7170,25 +7206,87 @@ Estas pruebas permiten verificar tanto las reglas internas del dominio como los 
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
-Durante el Sprint 3 se completaron los principales flujos correspondientes al cierre de una colaboración en CollabPro. La aplicación móvil integra la validación de entregables, gestión de incidencias, operaciones mediante PayPal Sandbox, suscripciones empresariales, consulta de compensaciones, resultados e historial de colaboraciones.
+Durante el Sprint 3 se incorporaron la validación de entregables, gestión de incidencias, vinculación con PayPal Sandbox, suscripciones empresariales, consulta de compensaciones, resultados e historial de colaboraciones.
 
-Como evidencia de ejecución se consideran las siguientes funcionalidades:
+Las capturas corresponden a la aplicación Kotlin ejecutada desde Android Studio en un emulador Pixel 10 Pro y conectada al backend desplegado en Azure. La campaña «Demo movil - Ruta del cafe» permitió comprobar la revisión de entregas, resolución de una incidencia, registro y revisión de evidencia manual, generación de un código de atribución y consulta del historial. Las vistas de PayPal, planes y compensaciones documentan el estado disponible y sus requisitos pendientes; no acreditan una vinculación aprobada, una suscripción activa ni un pago completado.
 
-![Validación de entregables](./assets/C04/Sprint3/execution/deliverable-validation.png)
+**Validación de entregables (US-24)**
 
-_Figura. Validación de entregables dentro de una colaboración._
+La empresa rechazó la primera versión de la entrega, registró observaciones y estableció un plazo de corrección. La captura muestra la decisión guardada, la fecha de revisión, las observaciones y el vencimiento indicado para presentar la corrección.
 
-![Estado de la colaboración](./assets/C04/Sprint3/execution/collaboration-detail.png)
+![Rechazo de entrega con observaciones en Android](./assets/C04/Sprint3/execution/android-deliverable-rejected.png)
 
-_Figura. Estado de una colaboración completada, mostrando entregables aprobados, presentados e incidencias asociadas._
+_Figura. Revisión empresarial registrada con rechazo, observaciones y plazo de corrección de la primera versión._
 
-![Operaciones económicas con PayPal Sandbox](./assets/C04/Sprint3/execution/billing-paypal.png)
+El creador envió una segunda versión y la empresa la aprobó. El historial conserva el número de versión, la fecha de presentación y la decisión correspondiente, junto con las observaciones de aprobación. La colaboración pasó a completada después de aprobar la única pieza requerida y resolver la incidencia asociada.
 
-_Figura. Integración de medios de pago, suscripción y compensación mediante PayPal Sandbox._
+![Segunda versión aprobada en Android](./assets/C04/Sprint3/execution/android-deliverable-approved.png)
 
-![Resultados e historial](./assets/C04/Sprint3/execution/performance-history.png)
+_Figura. Segunda versión de la entrega aprobada después de la corrección solicitada, con fecha y observaciones de revisión._
 
-_Figura. Consulta de resultados, atribución e historial de colaboraciones._
+**Gestión de incidencias (US-25)**
+
+El creador registró una incidencia de demostración sobre el contenido del guion y propuso conservar el acuerdo, corregir el material y mantener el plazo pactado. La empresa consultó la propuesta y la aceptó desde su cuenta. El detalle muestra la incidencia resuelta, la resolución aceptada y las fechas de registro, propuesta y decisión.
+
+![Incidencia resuelta en Android](./assets/C04/Sprint3/execution/android-incident-resolved.png)
+
+_Figura. Incidencia resuelta mediante una propuesta del creador aceptada por la empresa, conservando las condiciones del acuerdo._
+
+**Vinculación de medios de pago (US-26)**
+
+La cuenta empresarial consultada no tiene medios de pago vinculados. La pantalla informa ese estado y ofrece el acceso a la vinculación con PayPal Sandbox. Esta evidencia corresponde a la consulta y al punto de inicio del proceso; la autorización externa y el resultado de una vinculación aprobada no fueron comprobados en esta ejecución.
+
+![Consulta de medios de pago en Android](./assets/C04/Sprint3/execution/android-payment-methods.png)
+
+_Figura. Consulta empresarial sin medios de pago vinculados y acceso al proceso de vinculación con PayPal Sandbox._
+
+**Suscripción empresarial (US-27)**
+
+La empresa consultó los planes Esencial y Crecimiento, sus importes mensuales y beneficios. La interfaz los identifica como planes de demostración y condiciona su selección a la vinculación de un medio de pago. La captura acredita la consulta del catálogo y la restricción mostrada, sin representar una suscripción contratada.
+
+![Catálogo de planes empresariales en Android](./assets/C04/Sprint3/execution/android-subscription-plans.png)
+
+_Figura. Planes empresariales de demostración y disponibilidad de selección condicionada al medio de pago._
+
+**Consulta del estado de la compensación (US-28)**
+
+Para esta consulta se utilizó la colaboración monetaria «Demo PayPal Sandbox USD». La compensación corresponde a USD 5.00 y figura lista para pago. La vista diferencia el ingreso de fondos de la empresa y el envío al creador, ambos sin confirmación. La evidencia permite comprobar la consulta de su estado; no demuestra un cobro ni un desembolso realizado.
+
+![Estado pendiente de pago de la compensación en Android](./assets/C04/Sprint3/execution/android-compensation-status.png)
+
+_Figura. Compensación monetaria lista para pago, con ingreso empresarial y envío al creador todavía sin confirmar._
+
+**Resultados y atribución de campañas (US-29)**
+
+El creador adjuntó una captura del código de atribución generado para la campaña de demostración y registró una evidencia manual. Después, la empresa revisó el archivo y guardó la verificación. Al actualizar la vista, el registro conservó el estado «Revisada por la empresa», su fuente manual, fecha de observación, periodo y fecha de revisión. Esta verificación corresponde al archivo de la prueba y no acredita métricas de TikTok ni resultados comerciales.
+
+![Evidencia manual revisada en Android](./assets/C04/Sprint3/execution/android-evidence-reviewed.png)
+
+_Figura. Evidencia manual con revisión empresarial guardada y recuperada después de actualizar la consulta._
+
+La empresa generó el mecanismo «DEMO - Ruta del cafe». La aplicación recuperó el código asignado por el servidor y lo presentó disponible, con acciones para compartirlo, consultar sus interacciones y desactivarlo. Los conteos permanecen en cero porque no se registraron interacciones comerciales durante la prueba. Esta captura acredita la creación y consulta del mecanismo, sin atribuirle ventas o conversiones.
+
+![Código de atribución generado en Android](./assets/C04/Sprint3/execution/android-attribution-code.png)
+
+_Figura. Código de atribución guardado y disponible para la campaña de demostración, con sus acciones de consulta y administración._
+
+La consulta de métricas automáticas se mantiene diferenciada de las evidencias manuales. En la colaboración monetaria consultada no se dispone de publicaciones con métricas automáticas. La captura documenta ese estado de disponibilidad y la existencia de evidencia manual; no acredita una consulta exitosa de estadísticas autorizadas de TikTok.
+
+![Disponibilidad de métricas automáticas en Android](./assets/C04/Sprint3/execution/android-automatic-metrics.png)
+
+_Figura. Estado sin métricas automáticas disponibles, diferenciado de las evidencias manuales registradas._
+
+**Historial de colaboraciones (US-30)**
+
+Después de aprobar la segunda versión de la entrega, la campaña de demostración apareció en el historial como colaboración completada. Desde ese registro se accedió al detalle histórico y a la cronología, que conserva los eventos de la colaboración y sus fechas.
+
+![Colaboración de demostración en el historial de Android](./assets/C04/Sprint3/execution/android-history-completed.png)
+
+_Figura. Historial con la colaboración de demostración completada después del flujo de entrega, corrección y aprobación._
+
+![Cronología de la colaboración en Android](./assets/C04/Sprint3/execution/android-history-timeline.png)
+
+_Figura. Eventos recuperados desde la cronología de la colaboración de demostración, con sus fechas y participantes._
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -7217,13 +7315,27 @@ Las operaciones económicas del Sprint 3 utilizan PayPal exclusivamente en entor
 
 _Figura. Servicios REST utilizados durante el Sprint 3._
 
+**Evidencia de comunicación con PayPal Sandbox**
+
+Durante el Sprint 3 se integró la aplicación móvil con los servicios de Billing para vinculación financiera, suscripciones y compensaciones. La captura de API Calls de PayPal Developer corresponde a la aplicación «CollabPro Demo» y al intervalo del 16 al 30 de noviembre de 2026.
+
+![Consultas de planes de CollabPro Demo registradas en PayPal](./assets/C04/Sprint3/integrations/paypal-sandbox-api-calls.png)
+
+_Figura. Registro de llamadas de «CollabPro Demo» a la API de PayPal, con cuatro consultas de planes y respuestas HTTP 200 OK los días 28 y 30 de noviembre de 2026._
+
+Las cuatro filas muestran solicitudes `GET /v1/billing/plans/{planId}` sobre dos identificadores de plan. Las respuestas `200 OK` evidencian que el proveedor recibió y atendió correctamente esas consultas. Cada registro incluye fecha, ruta y Debug ID, lo que permite identificar la operación consultada en el panel de PayPal.
+
+Estas rutas corresponden a las consultas implementadas por el adaptador `PayPalSubscriptions`. El backend recupera el estado, importe, moneda y periodicidad del plan externo y contrasta sus condiciones con el catálogo de CollabPro antes de habilitarlo. La evidencia del proveedor complementa la pantalla de planes empresariales presentada en la sección de ejecución móvil del Sprint 3.
+
+El alcance comprobado en esta captura es la consulta de planes en Sandbox. El registro no muestra creación o activación de suscripciones, capturas de pagos, desembolsos ni recepción de webhooks; por ello, no se utiliza como evidencia de esas operaciones.
+
 #### Alcance de las integraciones externas
 
 Las capacidades relacionadas con proveedores externos se documentan de acuerdo con el nivel de integración efectivamente comprobado.
 
-La integración financiera utiliza PayPal Sandbox, por lo que los procesos de vinculación, aprobación, suscripción y compensación ejecutados durante las pruebas corresponden al entorno Sandbox del proveedor. Estas operaciones permiten comprobar el flujo técnico de integración sin involucrar transacciones monetarias reales.
+La integración financiera utiliza PayPal Sandbox. Las capturas del proveedor documentan el registro de la aplicación y consultas de planes atendidas correctamente. La ejecución móvil documenta, por separado, los estados de vinculación, suscripción y compensación disponibles. Estas evidencias no representan transacciones monetarias reales ni acreditan por sí solas la finalización de todos los procesos financieros.
 
-En Performance & Attribution, CollabPro conserva la fuente y el periodo asociado a cada registro. Las evidencias ingresadas manualmente se identifican de forma independiente de las métricas obtenidas mediante mecanismos automatizados.
+El backend también incorpora autorización OAuth para TikTok e Instagram en Identity & Profile Management. En Performance & Attribution, el adaptador de métricas automáticas corresponde a TikTok y requiere acceso autorizado con el permiso `video.list`; Instagram utiliza evidencia manual y no dispone de un adaptador de estadísticas implementado. CollabPro conserva la fuente y el periodo de cada registro, diferenciando las evidencias manuales de las métricas automáticas. Las capturas de PayPal no acreditan una autorización social ni una consulta de estadísticas de esas redes.
 
 La existencia de adaptadores, contratos o mecanismos de atribución no implica que CollabPro disponga de acceso irrestricto a información privada de TikTok, Instagram u otros proveedores. Asimismo, los registros de interacciones, enlaces o evidencias no constituyen por sí solos una venta verificada ni permiten establecer causalidad comercial absoluta.
 
