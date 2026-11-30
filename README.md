@@ -7121,9 +7121,9 @@ Como evidencia de ejecución se consideran las siguientes funcionalidades:
 
 _Figura. Validación de entregables dentro de una colaboración._
 
-![Gestión de incidencias](./assets/C04/Sprint3/execution/incident-management.png)
+![Estado de la colaboración](./assets/C04/Sprint3/execution/collaboration-detail.png)
 
-_Figura. Registro y seguimiento de incidencias asociadas a una colaboración._
+_Figura. Estado de una colaboración completada, mostrando entregables aprobados, presentados e incidencias asociadas._
 
 ![Operaciones económicas con PayPal Sandbox](./assets/C04/Sprint3/execution/billing-paypal.png)
 
