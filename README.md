@@ -70,7 +70,7 @@ Durante la entrega TB1, el equipo CollabTech continuó trabajando en paralelo me
 
 **- AV2**
 
-Durante la elaboración de al entrega AV2, el equipo CollabTech termino el Sprint 2 e implemento las correcciones hechas por el docente tanto en el reporte como en la landing page y backend. Asimismo, se prepararon las primeras versiones de los videos de validación de la aplicación y se avanzó en las conclusiones, recomendaciones, bibliografía y anexos. Todos los aportes individuales se reflejan en el repositorio compartido del informe.
+Durante la elaboración de la entrega AV2, el equipo CollabTech terminó el Sprint 2 e implementó las correcciones hechas por el docente tanto en el reporte como en la Landing Page y el backend. Asimismo, se prepararon las primeras versiones de los videos de validación de la aplicación y se avanzó en las conclusiones, recomendaciones, bibliografía y anexos. Todos los aportes individuales se reflejan en el repositorio compartido del informe.
 
 ![Collab Github av2](./assets/C02/Collab/av2-project-report-insights.png)
 
@@ -384,10 +384,9 @@ Durante la elaboración de al entrega AV2, el equipo CollabTech termino el Sprin
       - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
       - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
   - [Conclusiones](#conclusiones)
-  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+  - [Recomendaciones](#recomendaciones)
   - [Video About-the-Product](#video-about-the-product)
   - [Video About-the-Team](#video-about-the-team)
-  - [Glosario](#glosario)
   - [Bibliografía](#bibliografía)
   - [Anexos](#anexos)
     - [ANEXO A. Repositorios del proyecto](#anexo-a-repositorios-del-proyecto)
@@ -395,6 +394,8 @@ Durante la elaboración de al entrega AV2, el equipo CollabTech termino el Sprin
     - [ANEXO C. Enlaces a entrevistas](#anexo-c-enlaces-a-entrevistas)
     - [ANEXO D. Despliegues y documentación de servicios](#anexo-d-despliegues-y-documentación-de-servicios)
     - [ANEXO E. Video About-the-Product](#anexo-e-video-about-the-product)
+    - [ANEXO F. Video About-the-Team](#anexo-f-video-about-the-team)
+    - [ANEXO G. Videos de entrevistas de validación](#anexo-g-videos-de-entrevistas-de-validación)
 
 <div style="page-break-after: always;"></div>
 
@@ -478,7 +479,7 @@ CollabPro busca reemplazar la gestión informal mediante mensajes directos y otr
 |       ![foto](./assets/C01/Team/frankFT.png)        | Quispe Serrano, Julio Frank        | U20241D922 | Ingeniería de Software | Soy Julio Frank Quispe Serrano, alumno de 6to ciclo de Ingeniería de Software en la UPC. Cuento con una marcada inclinación hacia la programación y la gestión eficiente del tiempo. Mi aporte principal a este grupo de trabajo será la resolución de conflictos técnicos y operativos, aportando una visión pragmática que permita superar eventuales estancamientos en las fases de elaboración del proyecto.                                                                                                       |
 | ![foto](./assets/C01/Team/perfil-fabio-vallejo.png) | Vallejo Trujillo, Fabio Cesar      | U20211D989 | Ingeniería de Software | Soy estudiante de séptimo ciclo de Ingeniería de Software. Me caracterizo por tener conocimientos técnicos en múltiples áreas de software y mantener en orden mis equipos de trabajo para mantener entregables de alta calidad. Puedo aportar al proyecto con mis conocimientos de arquitectura limpia, infraestructura cloud, programación y manteniendo al equipo organizado.                                                                                                                                        |
 |       ![foto](./assets/C01/Team/leonardo.png)       | Garcia Villanueva, Leonardo Rafael | U20231H059 | Ingeniería de Software | Actualmente soy estudiante de sexto ciclo de la carrera de Ingeniería de Software. Tengo conocimientos sobre el manejo de bases de datos, varios lenguajes de programación, y de metodologías ágiles. Además, puedo dar solución a problemas que requieran de un enfoque lógico y creativo mediante el desarrollo de software. Dentro del equipo puedo aportar con la resolución de dificultades técnicas o de documentación que se presenten de forma eficiente.                                                      |
-|        ![foto](./assets/C01/Team/renzo.png)         | Revilla Quispe, Renzo Zamir        | U201717085 | Ingenieria de Software | Soy Renzo Revilla, estudiante de Ingenieria de Software en la Universidad Peruana de Ciencias Aplicadas, con experiencia en desarrollo web y movil. Me destaco por mis habilidades en comunicacion efectiva y trabajo en equipo, lo que facilita la coordinación y el cumplimiento de objetivos dentro del grupo. Disfruto de la natacion y del aprendizaje continuo. Mi aporte al equipo se centra en el desarrollo tecnico y en la gestion del proyecto, contribuyendo a mantener un trabajo organizado y eficiente. |
+|        ![foto](./assets/C01/Team/renzo.png)         | Revilla Quispe, Renzo Zamir        | U201717085 | Ingeniería de Software | Soy Renzo Revilla, estudiante de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas, con experiencia en desarrollo web y móvil. Me destaco por mis habilidades en comunicación efectiva y trabajo en equipo, lo que facilita la coordinación y el cumplimiento de objetivos dentro del grupo. Disfruto de la natación y del aprendizaje continuo. Mi aporte al equipo se centra en el desarrollo técnico y en la gestión del proyecto, contribuyendo a mantener un trabajo organizado y eficiente. |
 |     ![foto](./assets/C01/Team/anhelo-photo.png)     | Rocca Leon, Anhelo Rodrigo         | U20221C803 | Ingeniería de Software | Soy estudiante de Ingeniería de Software. Cuento con conocimientos en programación, bases de datos y desarrollo de soluciones digitales, utilizando tecnologías como C++, Python y SQL. Asimismo, me desenvuelvo con facilidad en Bash. En el equipo, aporto en actividades relacionadas con experiencia de usuario, flujos de interacción, mock-ups y documentación visual del producto. Mi contribución se enfoca en que el productor tenga una experiencia clara, ordenada y útil para sus usuarios.                |
 
 ### 1.2. Solution Profile
@@ -6688,7 +6689,7 @@ Las rutas protegidas usan JWT Bearer. Para probarlas desde Swagger, se ejecuta `
 
 ![Vista general de Swagger UI con los grupos de rutas de CollabPro](./assets/C04/Sprint1/services/swagger-ui-overview.png)
 
-_Figura. Interfaz Swagger UI de la API desplegada, mostrando los grupos de endpoints disponibles._
+_Figura 2. Interfaz Swagger UI de la API desplegada, mostrando los grupos de endpoints disponibles._
 
 ##### 4.2.1.8. Software Deployment Evidence for Sprint Review
 
@@ -6709,17 +6710,17 @@ La dirección de despliegue usa HTTP, según la URL proporcionada. Para un entor
 
 ![Máquina virtual de CollabPro en Azure](./assets/C04/Sprint1/deployment/azure-vm-overview.jpeg)
 
-_Figura. Portal de Azure mostrando la máquina virtual utilizada para el despliegue y su estado de ejecución._
+_Figura 3. Portal de Azure mostrando la máquina virtual utilizada para el despliegue y su estado de ejecución._
 
 ![Reglas de red para acceder al backend de CollabPro](./assets/C04/Sprint1/deployment/azure-network-port-8081.jpeg)
 
-_Figura. Configuración de red de Azure que permite el acceso al servicio en el puerto 8081._
+_Figura 4. Configuración de red de Azure que permite el acceso al servicio en el puerto 8081._
 
 ##### 4.2.1.9. Team Collaboration Insights during Sprint
 
 Durante el Sprint 1, los integrantes de CollabTech colaboraron en la implementación inicial de la solución, participando en el desarrollo de la Landing Page, funcionalidades móviles, servicios backend, pruebas y documentación del proyecto.
 
-Contribuidores del reporte de CollabPro
+###### Contribuidores del reporte de CollabPro
 
 ![Contribuidores del reporte de CollabPro](./assets/C04/Sprint1/Contribuidores.png)
 
@@ -6929,19 +6930,19 @@ Como evidencia del trabajo realizado, se presentan capturas de pantalla de las p
 
 ![Perfil empresarial en Android](assets/C04/Sprint2/execution/android-brand-profile.png)
 
-_Figura. Perfil empresarial de Ayni Café ejecutado en la aplicación Android de CollabPro._
+_Figura 5. Perfil empresarial de Ayni Café ejecutado en la aplicación Android de CollabPro._
 
 ![Evaluación de postulación en Android](assets/C04/Sprint2/execution/android-application-evaluation.png)
 
-_Figura. Evaluación de una postulación desde la aplicación Android de CollabPro, con opciones para seleccionar o rechazar al postulante._
+_Figura 6. Evaluación de una postulación desde la aplicación Android de CollabPro, con opciones para seleccionar o rechazar al postulante._
 
 ![Acuerdo de colaboración aceptado en Android](assets/C04/Sprint2/execution/android-agreement-acceptance.png)
 
-_Figura. Acuerdo de colaboración aceptado entre Ayni Café y Lucía Mendoza, visualizado desde la aplicación Android de CollabPro._
+_Figura 7. Acuerdo de colaboración aceptado entre Ayni Café y Lucía Mendoza, visualizado desde la aplicación Android de CollabPro._
 
 ![Detalle de entregable en Android](assets/C04/Sprint2/execution/android-deliverable.png)
 
-_Figura. Detalle de un entregable aprobado en la aplicación Android de CollabPro, mostrando su versión, contenido, evidencia y decisión de revisión._
+_Figura 8. Detalle de un entregable aprobado en la aplicación Android de CollabPro, mostrando su versión, contenido, evidencia y decisión de revisión._
 
 ##### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -6967,7 +6968,7 @@ Las nuevas rutas incorporadas durante el Sprint permiten documentar el flujo que
 
 ![Vista general de Swagger UI con los servicios implementados durante Sprint 2](./assets/C04/Sprint2/services/swagger-ui-overview.png)
 
-_Figura. Interfaz Swagger UI de la API desplegada, mostrando los grupos de endpoints disponibles durante el Sprint 2._
+_Figura 9. Interfaz Swagger UI de la API desplegada, mostrando los grupos de endpoints disponibles durante el Sprint 2._
 
 ##### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
@@ -6997,17 +6998,17 @@ La dirección de despliegue continúa utilizando HTTP. Para un entorno productiv
 
 ![Máquina virtual de CollabPro en Azure durante Sprint 2](./assets/C04/Sprint2/deployment/azure-vm-overview.png)
 
-_Figura. Portal de Azure mostrando la máquina virtual utilizada para el despliegue del backend de CollabPro durante el Sprint 2._
+_Figura 10. Portal de Azure mostrando la máquina virtual utilizada para el despliegue del backend de CollabPro durante el Sprint 2._
 
 ![Backend de CollabPro desplegado y en ejecución](./assets/C04/Sprint2/deployment/backend-running.png)
 
-_Figura. Evidencia de la ejecución de los servicios correspondientes al backend de CollabPro después de la actualización del Sprint 2._
+_Figura 11. Evidencia de la ejecución de los servicios correspondientes al backend de CollabPro después de la actualización del Sprint 2._
 
 ##### 4.2.2.9. Team Collaboration Insights during Sprint
 
 Durante el Sprint 2, los integrantes de CollabTech colaboraron en el desarrollo, integración, pruebas y documentación de las funcionalidades planificadas para la iteración.
 
-##### Contribuidores del reporte de CollabPro
+###### Contribuidores del reporte de CollabPro
 
 ![Contribuidores del reporte de CollabPro](./assets/C04/Sprint2/Contribuidores.png)
 
@@ -7176,19 +7177,19 @@ Como evidencia de ejecución se consideran las siguientes funcionalidades:
 
 ![Validación de entregables](./assets/C04/Sprint3/execution/deliverable-validation.png)
 
-_Figura. Validación de entregables dentro de una colaboración._
+_Figura 12. Validación de entregables dentro de una colaboración._
 
 ![Estado de la colaboración](./assets/C04/Sprint3/execution/collaboration-detail.png)
 
-_Figura. Estado de una colaboración completada, mostrando entregables aprobados, presentados e incidencias asociadas._
+_Figura 13. Estado de una colaboración completada, mostrando entregables aprobados, presentados e incidencias asociadas._
 
 ![Operaciones económicas con PayPal Sandbox](./assets/C04/Sprint3/execution/billing-paypal.png)
 
-_Figura. Integración de medios de pago, suscripción y compensación mediante PayPal Sandbox._
+_Figura 14. Integración de medios de pago, suscripción y compensación mediante PayPal Sandbox._
 
 ![Resultados e historial](./assets/C04/Sprint3/execution/performance-history.png)
 
-_Figura. Consulta de resultados, atribución e historial de colaboraciones._
+_Figura 15. Consulta de resultados, atribución e historial de colaboraciones._
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -7215,9 +7216,9 @@ Las operaciones económicas del Sprint 3 utilizan PayPal exclusivamente en entor
 
 ![Swagger UI Sprint 3](./assets/C04/Sprint3/services/swagger-sprint3.png)
 
-_Figura. Servicios REST utilizados durante el Sprint 3._
+_Figura 16. Servicios REST utilizados durante el Sprint 3._
 
-#### Alcance de las integraciones externas
+###### Alcance de las integraciones externas
 
 Las capacidades relacionadas con proveedores externos se documentan de acuerdo con el nivel de integración efectivamente comprobado.
 
@@ -7249,13 +7250,44 @@ La respuesta HTTP `401 Unauthorized` obtenida al consultar una ruta protegida si
 
 ![Backend Sprint 3 desplegado en Azure](./assets/C04/Sprint3/deployment/backend-running.png)
 
-_Figura. Backend actualizado y ejecutándose durante el Sprint 3._
+_Figura 17. Backend actualizado y ejecutándose durante el Sprint 3._
+
+###### Distribución móvil mediante Firebase App Distribution
+
+Además del despliegue del backend en Azure, durante el Sprint 3 se publicó la distribución de pruebas de las dos aplicaciones móviles de CollabPro mediante **Firebase App Distribution** (proyecto **CollabPro**, plan Spark), conforme a lo definido en la sección `4.1.4. Software Deployment Configuration`:
+
+| Aplicación en Firebase | Identificador de paquete | Versión publicada | Fecha de publicación | Notas de versión / estado |
+| --- | --- | --- | --- | --- |
+| **CollabPro Kotlin** | `com.collabpro.android` | `1.0 (1)` | 2026-11-28 (23:59 UTC-5) | `Version Kotlin` — Invitado: 1, Aceptada: 1, Descargado: 1 |
+| **CollabPro Flutter** | `com.example.collabpro` | `0.1.0 (1)`, `0.1.1 (2)` | 2026-11-28 (23:32 y 23:53 UTC-5) | `Version flutter` y `version con logo y api azure` — Invitado: 1, Aceptada: 1, Descargado: 1 |
+
+La distribución permitió validar la descarga e instalación de ambas compilaciones en un dispositivo Android físico mediante **Firebase App Tester**, verificando el enlace hacia el backend publicado en Azure. En el caso de **CollabPro Flutter**, se mantiene aún el identificador provisional `com.example.collabpro`, el cual deberá sustituirse por un identificador definitivo antes de una eventual publicación en tienda.
+
+![Proyecto CollabPro en Firebase con las aplicaciones Flutter y Kotlin registradas](./assets/C04/Sprint3/deployment/firebase-apps-overview.jpeg)
+
+_Figura 18. Proyecto CollabPro en Firebase Console mostrando las dos aplicaciones móviles registradas (CollabPro Flutter y CollabPro Kotlin)._
+
+![Versiones distribuidas de CollabPro Flutter en Firebase App Distribution](./assets/C04/Sprint3/deployment/firebase-distribution-flutter.jpeg)
+
+_Figura 19. Historial de versiones de CollabPro Flutter en Firebase App Distribution (0.1.0 y 0.1.1), con invitación aceptada y descarga confirmada._
+
+![Versión distribuida de CollabPro Kotlin en Firebase App Distribution](./assets/C04/Sprint3/deployment/firebase-distribution-kotlin.jpeg)
+
+_Figura 20. Versión 1.0 (1) de CollabPro Kotlin publicada en Firebase App Distribution el 28 de noviembre de 2026._
+
+![Aplicaciones disponibles en Firebase App Tester](./assets/C04/Sprint3/deployment/app-tester-apps.jpeg)
+
+_Figura 21. Vista de Firebase App Tester en dispositivo móvil mostrando ambas aplicaciones de prueba (`com.collabpro.android` y `com.example.collabpro`)._
+
+![Aplicaciones instaladas en el dispositivo de prueba](./assets/C04/Sprint3/deployment/device-installed-apps.jpeg)
+
+_Figura 22. Pantalla del dispositivo Android con App Tester y ambas compilaciones instaladas de CollabPro._
 
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
 
 Durante el Sprint 3 los integrantes de CollabTech participaron en la integración, validación y documentación de las funcionalidades necesarias para completar el ciclo principal de CollabPro. El trabajo incluyó desarrollo móvil, integración con servicios REST, operaciones económicas, pruebas automatizadas, documentación y despliegue.
 
-##### Contribuidores del reporte de CollabPro
+###### Contribuidores del reporte de CollabPro
 
 ![Contribuidores Sprint 3](./assets/C04/Sprint3/Contribuidores.png)
 
@@ -7449,7 +7481,7 @@ Para el segmento Pymes, la entrevista se enfocó en validar la experiencia de un
 | **Inicio en video**               | 0:00                                                                  |
 | **Fin de video**                  | 14:36                                                                 |
 | **Duración**                      | 14:36                                                                 |
-| **URL del video**                 | [Video validación frank](https://www.youtube.com/watch?v=WXB9Q7h5j-M) |
+| **URL del video**                 | [Video validación Frank Loayza](https://www.youtube.com/watch?v=WXB9Q7h5j-M) |
 | **Screenshot**                    | ![Entrevista Frank](./assets/C02/Entrevistas/frankValidacion.png)     |
 
 **Resumen descriptivo:**
@@ -7513,7 +7545,7 @@ Para el segmento de creadores de contenido, la entrevista se enfocó en validar 
 | **Inicio en video**               | 0:00                                                                  |
 | **Fin de video**                  | 13:20 (aproximado)                                                    |
 | **Duración**                      | 13:20 (aproximada)                                                    |
-| **URL del video**                 | [Video validación frank](https://www.youtube.com/watch?v=S89OqGkui78) |
+| **URL del video**                 | [Video validación Britner De la Cruz](https://www.youtube.com/watch?v=S89OqGkui78) |
 | **Screenshot**                    | ![Entrevista Britner](./assets/C02/Entrevistas/britnerValidacion.png) |
 
 **Resumen descriptivo:**
@@ -7672,25 +7704,40 @@ Estos resultados constituyen una primera validación cualitativa de la solución
 
 **Conclusiones generales**
 
-1. Las entrevistas y el Needfinding evidenciaron que marcas y creadores necesitan coordinar campañas con mayor claridad, especialmente al descubrir oportunidades, acordar condiciones, validar entregables y dar seguimiento a resultados.
+1. Las entrevistas de descubrimiento y el Needfinding evidenciaron que marcas y creadores necesitan coordinar campañas con mayor claridad, especialmente al descubrir oportunidades, acordar condiciones, validar entregables y dar seguimiento a resultados.
 2. La síntesis de personas, tareas, journeys y necesidades de ambos segmentos permitió convertir problemas del dominio en un alcance inicial priorizado para CollabPro, manteniendo como foco el valor para empresas y creadores.
+3. Las entrevistas de validación preliminar realizadas en AV2 (Pymes y Creadores de Contenido) mostraron una percepción favorable respecto a la claridad de la propuesta de valor y la secuencia funcional para crear campañas, explorar oportunidades y centralizar colaboraciones. Sin embargo, al haberse desarrollado mediante demostraciones guiadas, constituyen evidencia cualitativa inicial y no sustituyen las pruebas autónomas de usabilidad ni la medición longitudinal de las hipótesis Lean UX (que requieren periodos de 4 semanas a 3 meses y umbrales cuantitativos de 70% a 80% en uso real).
+4. En materia de evaluación de campañas, la solución diferencia las métricas con fuente y periodo registrados, las evidencias manuales y los mecanismos de atribución frente a las ventas verificadas, evitando presentar contadores de interacción o clics como cálculo comprobado de ROI o causalidad comercial absoluta.
 
-**Conclusiones técnicas del sprint 1**
+**Conclusiones técnicas del Sprint 1**
 
-1. La organización del backend por bounded contexts y la aplicación de DDD dieron estructura a las capacidades iniciales de identidad, perfiles, campañas y postulaciones, con contratos REST documentados mediante OpenAPI.
-2. La autenticación JWT, la persistencia relacional y la publicación del servicio en una máquina virtual de Azure conforman una primera base desplegable; la documentación OpenAPI permite inspeccionar los endpoints disponibles.
+1. La organización del backend por Bounded Contexts y la aplicación de DDD dieron estructura a las capacidades iniciales de identidad, perfiles, campañas y postulaciones, con contratos REST documentados mediante OpenAPI (22 rutas publicadas en Swagger UI).
+2. La autenticación JWT, la persistencia relacional en MySQL y la publicación del servicio en una máquina virtual de Azure conformaron una primera base desplegable junto con la Landing Page publicada en GitHub Pages.
 
-## Conclusiones y recomendaciones
+**Conclusiones técnicas del Sprint 2 (AV2)**
+
+1. **Capacidades documentadas del backend vs. recorridos ejecutados en móvil:** El backend en `AppMoviles2026/platform` (rama `develop`) amplió los servicios REST de Identity & Profile Management, Campaign Management, Collaboration Management y Billing mediante contratos OpenAPI 3.1 (perfil empresarial, evaluación de postulaciones, acuerdos bilaterales, colaboraciones, entregables, versiones, evidencias, incidencias y compensaciones). En el cliente móvil nativo Android en Kotlin (`AppMoviles2026/mobile-app`), la evidencia de ejecución del Sprint 2 comprueba cuatro recorridos principales: perfil empresarial, evaluación de postulaciones, aceptación de acuerdos de colaboración y revisión de entregables aprobados; en cambio, la aplicación multiplataforma en Flutter (`AppMoviles2026/mobile-flutter-app`) no registra capturas de ejecución en esta iteración y los flujos de incidencias, suscripciones, compensaciones y atribución quedaron integrados en la experiencia móvil recién en el Sprint 3.
+2. **Calidad y pruebas automatizadas:** La suite de pruebas automatizadas del backend utiliza JUnit 5, Spring Boot Test y Mockito (pruebas unitarias, de integración y escenarios de aceptación sobre HTTP real, sin archivos `.feature` en Gherkin). La ejecución completa de `./mvnw test` sobre `AppMoviles2026/platform` (`develop`, commit `b0d438b`, fecha `2026-11-30`, perfil `test`, Java 17.0.11 y H2 en memoria) ejecutó 144 pruebas con 143 aprobadas, 1 omitida, 0 fallos y 0 errores (`BUILD SUCCESS`).
+3. **Limitaciones y pendientes del entorno AV2:** El backend publicado en la máquina virtual de Azure (`http://40.75.23.68:8081`) continúa operando sobre HTTP sin cifrado TLS ni dominio propio, por lo que constituye un entorno académico de desarrollo y demostración no preparado para uso productivo con credenciales o tokens JWT Bearer en redes abiertas. Asimismo, las integraciones con PayPal operan únicamente en entorno Sandbox, el acceso social de Instagram/TikTok depende de credenciales y callbacks autorizados (validados en pruebas mediante respuestas HTTP controladas), y quedan pendientes pruebas de usabilidad con ejecución autónoma sin guía del entrevistador y la evidencia de paridad funcional en Flutter.
+
+**Conclusiones técnicas del Sprint 3**
+
+1. Durante el Sprint 3 (43 Story Points) se completó la integración en la aplicación móvil Android (`AppMoviles2026/mobile-app`, rama `develop`) de los flujos de cierre de colaboración: validación de entregables, gestión de incidencias, historial de colaboraciones, vinculación de medios de pago, suscripciones y compensaciones mediante PayPal Sandbox, así como consulta de métricas, evidencias manuales y atribución.
+2. El alcance comprobado mantiene delimitados los contratos externos: las operaciones económicas utilizan exclusivamente PayPal Sandbox y los registros de Performance & Attribution conservan su fuente y periodo sin inferir acceso irrestricto a APIs privadas de redes sociales ni ventas verificadas.
+3. En distribución móvil, el proyecto de Firebase App Distribution registra ambas aplicaciones (`CollabPro Kotlin` `1.0 (1)` con paquete `com.collabpro.android` y `CollabPro Flutter` `0.1.1 (2)` con paquete provisional `com.example.collabpro`), comprobando su descarga e instalación en dispositivo físico mediante Firebase App Tester el 28 de noviembre de 2026.
+
+## Recomendaciones
 
 **Recomendaciones generales**
 
-1. Ampliar la validación con empresas y creadores de distintos tamaños y especialidades, contrastando las necesidades identificadas y las condiciones de colaboración con evidencia de entrevistas y pruebas de prototipos.
-2. Validar con usuarios los flujos prioritarios de ambos segmentos y llevar los hallazgos de usabilidad al Product Backlog antes de ampliar funcionalidades.
+1. Ampliar la validación con empresas y creadores de distintos tamaños y especialidades mediante pruebas de tareas autónomas (sin demostración guiada), incorporando directamente las cuatro mejoras detectadas en la evaluación heurística: mayor dinamismo visual en la Landing Page, visibilidad temprana de compensación, fechas y requisitos en las tarjetas de campaña, filtros por categoría más evidentes y evaluación de una alternativa web responsive para empresas.
+2. Instrumentar el seguimiento de métricas de uso real durante periodos de 4 semanas a 3 meses para comprobar empíricamente las Hipótesis 1 a 4 (tasas objetivo de 70% a 80% y comparación real de tiempos de configuración), manteniendo explícita en reportes y tableros la diferencia entre métricas de interacción/atribución y retorno de inversión (ROI) sobre ventas verificadas.
 
-**Recomendaciones técnicas del sprint 1**
+**Recomendaciones técnicas de la AV2 y evolución del producto**
 
-1. Publicar el servicio de Azure detrás de HTTPS y un dominio estable; mantener MySQL sin exposición pública y gestionar credenciales y secretos mediante configuración segura del entorno.
-2. Automatizar despliegues y pruebas de humo, y ejecutar recorridos de extremo a extremo contra datos persistentes para comprobar autenticación, permisos, errores, paginación y retorno OAuth antes de cada entrega.
+1. **Seguridad de transporte y despliegue:** Publicar la API de Azure detrás de HTTPS/TLS con un nombre de dominio estable y proxy inverso antes de cualquier paso a producción, mantener MySQL sin exposición pública, gestionar credenciales y secretos únicamente mediante variables de entorno fuera del repositorio y sustituir identificadores de aplicación provisionales en clientes móviles.
+2. **Cobertura móvil y verificación continua:** Documentar y verificar la paridad funcional entre la aplicación nativa Android (`mobile-app`) y la aplicación multiplataforma Flutter (`mobile-flutter-app`) si ambas permanecen en el alcance del producto, incorporar pruebas automatizadas de interfaz e integración en el cliente móvil y revisar el caso omitido en `./mvnw test` (143/144 pruebas ejecutadas con éxito) para mantener cobertura completa.
+3. **Integraciones externas y trazabilidad de gestión:** Mantener separados los entornos Sandbox y productivo en PayPal y OAuth social, conservar la trazabilidad entre fuente, periodo y verificación de cada métrica de desempeño, y asegurar que la planificación de cada Sprint, los estados `Done` del Sprint Backlog y los commits de backend y móvil se registren de forma sincronizada al cierre de cada ceremonia.
 
 ## Video About-the-Product
 
@@ -7706,38 +7753,27 @@ El video About-the-Product presenta la propuesta de valor de CollabPro para pequ
 
 ## Video About-the-Team
 
-Resumen del video
+**Resumen del video**
 
-El video incluye los testimonios de cada miembro del equipo ante la cámara, donde cada uno describe las actividades que realizó para el proyecto, el logro de los student outcomes y el desarrollo de las competencias alcanzadas durante la elaboración del trabajo.
+El video incluye los testimonios de cada miembro del equipo ante la cámara, donde cada uno describe las actividades que realizó para el proyecto, el logro de los Student Outcomes y el desarrollo de las competencias alcanzadas durante la elaboración del trabajo.
 
-Tabla de contenido
+**Tabla de contenido**
 
-| Sección                     | Inicio |   Fin | Logros alcanzados |
-| --------------------------- | -----: | ----: | ----------------- |
-| Testimonio de Renzo Revilla |  00:00 | 01:02 |
+| Sección                       | Inicio |   Fin | Logros alcanzados                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| ----------------------------- | -----: | ----: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Testimonio de Renzo Revilla   |  00:00 | 01:02 | • Desarrolló conocimientos sobre cómo organizar un sistema de software según las responsabilidades y reglas del negocio.<br>• Fortaleció su capacidad para establecer las condiciones y reglas que determinan el funcionamiento de las campañas y postulaciones.<br>• Reconoció la importancia de aprender a prevenir conflictos y operaciones duplicadas cuando varios procesos modifican información simultáneamente.                                |
+| Testimonio de Julio Quispe    |  01:02 | 01:50 | • Fortaleció sus conocimientos sobre metodologías de diseño centradas en el usuario y su aplicación en la elaboración de propuestas de software.<br>• Desarrolló su capacidad para comprobar el correcto funcionamiento de las funcionalidades, considerando errores, situaciones límite y criterios de aceptación.<br>• Comprendió que las necesidades de los usuarios deben investigarse y validarse continuamente, en lugar de basarse únicamente en suposiciones iniciales. |
+| Testimonio de Anhelo Rocca    |  01:50 | 02:34 | • Amplió sus conocimientos sobre arquitectura de software, comprendiendo cómo representar la estructura de un sistema desde diferentes niveles de detalle.<br>• Fortaleció sus habilidades para diseñar interfaces y formularios que faciliten la interacción de los usuarios con la aplicación.<br>• Reconoció la necesidad de seguir validando las interfaces con usuarios y mejorar aspectos como accesibilidad, tiempos de carga y manejo de errores. |
+| Testimonio de Leonardo Garcia |  02:34 | 03:31 | • Mejoró su capacidad para especificar requisitos mediante historias de usuario claras, precisas y con menor posibilidad de interpretaciones ambiguas.<br>• Amplió sus conocimientos sobre mecanismos de autenticación y autorización, comprendiendo las consideraciones de seguridad relacionadas con el acceso a las cuentas.<br>• Reconoció la importancia de seguir aprendiendo sobre la organización y priorización de requisitos para orientar adecuadamente el desarrollo del proyecto. |
+| Testimonio de Fabio Vallejo   |  03:31 | 04:26 | • Desarrolló habilidades para comprender las necesidades y dificultades de los usuarios mediante técnicas de investigación y análisis de experiencia de usuario.<br>• Fortaleció su capacidad para adaptar las interfaces a distintos dispositivos, manteniendo una experiencia de uso coherente.<br>• Identificó la necesidad de profundizar en accesibilidad e integración con los servicios del sistema para ofrecer interfaces funcionales y fáciles de utilizar. |
 
-• Desarrolló conocimientos sobre cómo organizar un sistema de software según las responsabilidades y reglas del negocio.
-• Fortaleció su capacidad para establecer las condiciones y reglas que determinan el funcionamiento de las campañas y postulaciones.
-• Reconoció la importancia de aprender a prevenir conflictos y operaciones duplicadas cuando varios procesos modifican información simultáneamente. |
-| Testimonio de Julio Quispe | 01:02 | 01:50 |
-• Fortaleció sus conocimientos sobre metodologías de diseño centradas en el usuario y su aplicación en la elaboración de propuestas de software.
-• Desarrolló su capacidad para comprobar el correcto funcionamiento de las funcionalidades, considerando errores, situaciones límite y criterios de aceptación.
-• Comprendió que las necesidades de los usuarios deben investigarse y validarse continuamente, en lugar de basarse únicamente en suposiciones iniciales. |
-| Testimonio de Anhelo Rocca | 01:50 | 02:34 | • Amplió sus conocimientos sobre arquitectura de software, comprendiendo cómo representar la estructura de un sistema desde diferentes niveles de detalle.
-• Fortaleció sus habilidades para diseñar interfaces y formularios que faciliten la interacción de los usuarios con la aplicación.
-• Reconoció la necesidad de seguir validando las interfaces con usuarios y mejorar aspectos como accesibilidad, tiempos de carga y manejo de errores. |
-| Testimonio de Leonardo Garcia | 02:34 | 03:31 |
-• Mejoró su capacidad para especificar requisitos mediante historias de usuario claras, precisas y con menor posibilidad de interpretaciones ambiguas.
-• Amplió sus conocimientos sobre mecanismos de autenticación y autorización, comprendiendo las consideraciones de seguridad relacionadas con el acceso a las cuentas.
-• Reconoció la importancia de seguir aprendiendo sobre la organización y priorización de requisitos para orientar adecuadamente el desarrollo del proyecto. |
-| Testimonio de Fabio Vallejo | 03:31 | 04:26 | • Desarrolló habilidades para comprender las necesidades y dificultades de los usuarios mediante técnicas de investigación y análisis de experiencia de usuario.
-• Fortaleció su capacidad para adaptar las interfaces a distintos dispositivos, manteniendo una experiencia de uso coherente.
-• Identificó la necesidad de profundizar en accesibilidad e integración con los servicios del sistema para ofrecer interfaces funcionales y fáciles de utilizar. |
+| Evidencia         | Detalle                                                                                                                                                                                |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Duración          | 04:25                                                                                                                                                                                  |
+| Video en YouTube  | [Ver Video About-the-Team en YouTube](https://www.youtube.com/watch?v=gdVG7tXH9Zs)                                                                                                     |
+| Video en OneDrive | [Ver Video About-the-Team en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20231h059_upc_edu_pe/IgBuWlG_2hzkR43ual4iE7XsATsTazJbGRbB_7b1wvppOps?e=IDDzmb)              |
 
-![./assets/C04/AboutTheTeam/about-the-team.png](./assets/C04/AboutTheTeam/about-the-team.png)
-
-[Video About-the-Team en Youtube](https://www.youtube.com/watch?v=gdVG7tXH9Zs) |
-[Video About-the-Team en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20231h059_upc_edu_pe/IgBuWlG_2hzkR43ual4iE7XsATsTazJbGRbB_7b1wvppOps?e=IDDzmb) |
+[![Video About-the-Team de CollabPro](./assets/C04/AboutTheTeam/about-the-team.png)](https://www.youtube.com/watch?v=gdVG7tXH9Zs)
 
 ## Bibliografía
 
