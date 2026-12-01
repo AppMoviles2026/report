@@ -34,7 +34,7 @@
     <td style="border: none; text-align: left; padding: 5px 15px;">Vallejo Trujillo, Fabio Cesar</td>
   </tr>
 </table>
-<p align="center" style="text-align: center !important; width: 100%; margin: 0 0 16px 0;"><br><strong>Período 202620</strong><br><strong>Noviembre 2026</strong></p>
+<p align="center" style="text-align: center !important; width: 100%; margin: 0 0 16px 0;"><br><strong>Período 202620</strong><br><strong>Diciembre 2026</strong></p>
 </div>
 
 <div style="page-break-after: always;"></div>
@@ -48,7 +48,7 @@ El objetivo de esta sección es resumir las modificaciones relevantes que se rea
 | V1.0    | 10/09/2026 | Equipo CollabTech | Creación de la primera versión del informe para la entrega AV1. Se incluyen las secciones preliminares, el Capítulo I (Startup Profile, Solution Profile, Segmentos) y el Capítulo II (Requirements y Strategic DDD).                                                                                                                                                                                                                                                                                                                    |
 | V1.1    | 28/09/2026 | Equipo CollabTech | Se incorpora la sección 4.1 de Software Configuration Management para CollabPro: entorno, gestión del código fuente, convenciones y configuración propuesta de despliegue.                                                                                                                                                                                                                                                                                                                                                               |
 | V1.2    | 09/10/2026 | Equipo CollabTech | Se documenta la evidencia de servicios REST y despliegue del backend en Azure; se completa Student Outcome para TB1, se actualizan conclusiones y recomendaciones del sprint y se agregan enlaces de artefactos y entrevistas en Anexos.                                                                                                                                                                                                                                                                                                 |
-| V1.3    | 12/11/2026 | Equipo CollabTech | Se incorpora la documentación del Sprint 2, se actualiza la documentación de las funcionalidades principales de CollabPro y se completan las evidencias de despliegue del Landing Page y Backend. También, se incorporan las primeras versiones de los videos About-the-Product, About-the-Team y App Validation, los resultados de las entrevistas de validación, y el avance de conclusiones, recomendaciones, bibliografía y anexos. Por último, se actualizan las secciones Project Report Collaboration Insights y Student Outcome. |
+| V1.3    | 01/12/2026 | Equipo CollabTech | Se consolida la documentación del Sprint 2 y del Sprint 3, incorporando evidencias de ejecución móvil en Android, integración con PayPal Sandbox, distribución móvil mediante Firebase App Distribution, pruebas automatizadas y evidencias de despliegue de la Landing Page y el Backend. Asimismo, se incorporan las entrevistas de validación, el contraste con las hipótesis Lean UX, la alineación de métricas y atribución, los videos About-the-Product y About-the-Team, la actualización de conclusiones y recomendaciones, la bibliografía, los anexos y las secciones Project Report Collaboration Insights y Student Outcome. |
 
 <div style="page-break-after: always;"></div>
 
@@ -73,6 +73,12 @@ Durante la entrega TB1, el equipo CollabTech continuó trabajando en paralelo me
 Durante la elaboración de la entrega AV2, el equipo CollabTech terminó el Sprint 2 e implementó las correcciones hechas por el docente tanto en el reporte como en la Landing Page y el backend. Asimismo, se prepararon las primeras versiones de los videos de validación de la aplicación y se avanzó en las conclusiones, recomendaciones, bibliografía y anexos. Todos los aportes individuales se reflejan en el repositorio compartido del informe.
 
 ![Collab Github av2](./assets/C02/Collab/av2-project-report-insights.png)
+
+**- TB2**
+
+Durante la entrega TB2, el equipo CollabTech continuó trabajando colaborativamente mediante GitHub, completando la documentación del Sprint 3, las evidencias de implementación, integración y despliegue de la aplicación móvil, así como la actualización de los videos About-the-Product y About-the-Team. Asimismo, se realizaron correcciones en el contenido de los capítulos anteriores y se actualizaron las secciones correspondientes a la última entrega, procurando mantener la coherencia entre la documentación y la solución implementada. Los aportes individuales se integraron en el repositorio principal del informe.
+
+![Collab Github tb2](./assets/C02/Collab/tb2-project-report-insights.png)
 
 <div style="page-break-after: always;"></div>
 
@@ -102,58 +108,14 @@ Durante la elaboración de la entrega AV2, el equipo CollabTech terminó el Spri
     - [2.2. Entrevistas](#22-entrevistas)
       - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
       - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
-        - [**Segmento 1: Pequeñas y Medianas Empresas (Pymes)**](#segmento-1-pequeñas-y-medianas-empresas-pymes)
-        - [Resumen Descriptivo de la Entrevista](#resumen-descriptivo-de-la-entrevista)
-          - [Características Objetivas y Entorno](#características-objetivas-y-entorno)
-          - [Herramientas y Proceso Actual](#herramientas-y-proceso-actual)
-          - [Problemas Detectados (Pain Points)](#problemas-detectados-pain-points)
-          - [Necesidades y Oportunidades](#necesidades-y-oportunidades)
-          - [Aspectos Subjetivos y Comportamiento](#aspectos-subjetivos-y-comportamiento)
-          - [Tecnología y Riesgos Percibidos](#tecnología-y-riesgos-percibidos)
-          - [Validación del Arquetipo](#validación-del-arquetipo)
-        - [Entrevista 2: Andy Pillaca](#entrevista-2-andy-pillaca)
-          - [Resumen Descriptivo de la Entrevista](#resumen-descriptivo-de-la-entrevista-1)
-          - [Características Objetivas y Entorno](#características-objetivas-y-entorno-1)
-          - [Herramientas y Proceso Actual](#herramientas-y-proceso-actual-1)
-          - [Problemas Detectados (Pain Points)](#problemas-detectados-pain-points-1)
-          - [Necesidades y Oportunidades](#necesidades-y-oportunidades-1)
-          - [Aspectos Subjetivos y Comportamiento](#aspectos-subjetivos-y-comportamiento-1)
-          - [Disposición de Pago y Riesgos Percibidos](#disposición-de-pago-y-riesgos-percibidos)
-          - [Validación del Arquetipo](#validación-del-arquetipo-1)
-          - [Resumen Descriptivo de la Entrevista](#resumen-descriptivo-de-la-entrevista-2)
-          - [Características Objetivas y Entorno](#características-objetivas-y-entorno-2)
-          - [Herramientas y Proceso Actual](#herramientas-y-proceso-actual-2)
-          - [Problemas Detectados (Pain Points)](#problemas-detectados-pain-points-2)
-          - [Necesidades y Oportunidades](#necesidades-y-oportunidades-2)
-          - [Aspectos Subjetivos y Comportamiento](#aspectos-subjetivos-y-comportamiento-2)
-          - [Disposición de Pago y Riesgos Percibidos](#disposición-de-pago-y-riesgos-percibidos-1)
-          - [Validación del Arquetipo](#validación-del-arquetipo-2)
-          - [**Segmento 2: Creadores de Contenido**](#segmento-2-creadores-de-contenido)
-        - [Resumen Descriptivo de la Entrevista](#resumen-descriptivo-de-la-entrevista-3)
-          - [Características Objetivas y Entorno](#características-objetivas-y-entorno-3)
-          - [Herramientas y Proceso Actual](#herramientas-y-proceso-actual-3)
-          - [Problemas Detectados (Pain Points)](#problemas-detectados-pain-points-3)
-          - [Necesidades y Oportunidades](#necesidades-y-oportunidades-3)
-          - [Aspectos Subjetivos y Comportamiento](#aspectos-subjetivos-y-comportamiento-3)
-          - [Tecnología y Riesgos Percibidos](#tecnología-y-riesgos-percibidos-1)
-          - [Validación del Arquetipo](#validación-del-arquetipo-3)
-        - [Resumen Descriptivo de la Entrevista](#resumen-descriptivo-de-la-entrevista-4)
-          - [Características Objetivas y Entorno](#características-objetivas-y-entorno-4)
-          - [Herramientas y Proceso Actual](#herramientas-y-proceso-actual-4)
-          - [Problemas Detectados (Pain Points)](#problemas-detectados-pain-points-4)
-          - [Necesidades y Oportunidades](#necesidades-y-oportunidades-4)
-          - [Aspectos Subjetivos y Comportamiento](#aspectos-subjetivos-y-comportamiento-4)
-          - [Tecnología y Riesgos Percibidos](#tecnología-y-riesgos-percibidos-2)
-          - [Validación del Arquetipo](#validación-del-arquetipo-4)
-        - [Entrevista 3: Katrina Villarreal](#entrevista-3-katrina-villarreal)
-        - [Resumen Descriptivo de la Entrevista](#resumen-descriptivo-de-la-entrevista-5)
-          - [Características Objetivas y Entorno](#características-objetivas-y-entorno-5)
-          - [Herramientas y Proceso Actual](#herramientas-y-proceso-actual-5)
-          - [Problemas Detectados (Pain Points)](#problemas-detectados-pain-points-5)
-          - [Necesidades y Oportunidades](#necesidades-y-oportunidades-5)
-          - [Aspectos Subjetivos y Comportamiento](#aspectos-subjetivos-y-comportamiento-5)
-          - [Tecnología y Riesgos Percibidos](#tecnología-y-riesgos-percibidos-3)
-          - [Validación del Arquetipo](#validación-del-arquetipo-5)
+        - [Segmento 1: Pequeñas y Medianas Empresas (Pymes)](#segmento-1-pequeñas-y-medianas-empresas-pymes)
+          - [Entrevista 1: Frank Loayza](#entrevista-1-frank-loayza)
+          - [Entrevista 2: Andy Pillaca](#entrevista-2-andy-pillaca)
+          - [Entrevista 3: Jorge Altamirano](#entrevista-3-jorge-altamirano)
+        - [Segmento 2: Creadores de Contenido](#segmento-2-creadores-de-contenido)
+          - [Entrevista 1: Luis Ángel](#entrevista-1-luis-ángel)
+          - [Entrevista 2: Britner De La Cruz](#entrevista-2-britner-de-la-cruz)
+          - [Entrevista 3: Katrina Villarreal](#entrevista-3-katrina-villarreal)
       - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
         - [Búsqueda y selección de colaboradores](#búsqueda-y-selección-de-colaboradores)
         - [Coordinación y definición de acuerdos](#coordinación-y-definición-de-acuerdos)
@@ -187,6 +149,7 @@ Durante la elaboración de la entrega AV2, el equipo CollabTech terminó el Spri
         - [2.5.1.2. Domain Message Flows Modeling](#2512-domain-message-flows-modeling)
         - [2.5.1.3. Bounded Context Canvases](#2513-bounded-context-canvases)
       - [2.5.2. Context Mapping](#252-context-mapping)
+      - [2.5.3. Software Architecture Diagrams](#253-software-architecture-diagrams)
         - [2.5.3.1. Software Architecture Context Level Diagrams](#2531-software-architecture-context-level-diagrams)
         - [2.5.3.2. Software Architecture Container Level Diagrams](#2532-software-architecture-container-level-diagrams)
         - [2.5.3.3. Software Architecture Deployment Diagrams](#2533-software-architecture-deployment-diagrams)
@@ -285,58 +248,58 @@ Durante la elaboración de la entrega AV2, el equipo CollabTech terminó el Spri
           - [Navegación por relaciones entre entidades](#navegación-por-relaciones-entre-entidades)
           - [Historial de navegación](#historial-de-navegación)
           - [Navegación según el rol](#navegación-según-el-rol)
-    - [3.1.3. Landing Page UI Design](#313-landing-page-ui-design)
-      - [3.1.3.1. Landing Page Wireframe](#3131-landing-page-wireframe)
-        - [Organización visual y heurísticas aplicadas](#organización-visual-y-heurísticas-aplicadas)
-        - [Navegador de escritorio](#navegador-de-escritorio)
-        - [Navegador móvil](#navegador-móvil)
-      - [3.1.3.2. Landing Page Mock-up](#3132-landing-page-mock-up)
-        - [Aplicación del sistema de diseño y las heurísticas](#aplicación-del-sistema-de-diseño-y-las-heurísticas)
-        - [Navegador de escritorio](#navegador-de-escritorio-1)
-        - [Navegador móvil](#navegador-móvil-1)
-        - [Diseño inclusivo e interacciones](#diseño-inclusivo-e-interacciones)
-    - [3.1.4. Mobile Applications UX/UI Design](#314-mobile-applications-uxui-design)
-      - [3.1.4.1. Mobile Applications Wireframes](#3141-mobile-applications-wireframes)
-        - [Organización visual y heurísticas aplicadas](#organización-visual-y-heurísticas-aplicadas-1)
-        - [Diseño inclusivo](#diseño-inclusivo)
-        - [Presentación y acceso](#presentación-y-acceso)
-        - [Espacio de empresa](#espacio-de-empresa)
-        - [Espacio de creador](#espacio-de-creador)
-      - [3.1.4.2. Mobile Applications Wireflow Diagrams](#3142-mobile-applications-wireflow-diagrams)
-        - [User Goal 1 - Configurar identidad comercial](#user-goal-1---configurar-identidad-comercial)
-        - [User Goal 2 - Crear y validar perfil profesional](#user-goal-2---crear-y-validar-perfil-profesional)
-        - [User Goal 3 - Acceder a la plataforma de forma segura](#user-goal-3---acceder-a-la-plataforma-de-forma-segura)
-        - [User Goal 4 - Publicar oportunidad de colaboración](#user-goal-4---publicar-oportunidad-de-colaboración)
-        - [User Goal 5 - Encontrar y asegurar colaboraciones](#user-goal-5---encontrar-y-asegurar-colaboraciones)
-        - [User Goal 6 - Contratar al creador ideal](#user-goal-6---contratar-al-creador-ideal)
-        - [User Goal 7 - Demostrar trabajo y gestión financiera](#user-goal-7---demostrar-trabajo-y-gestión-financiera)
-        - [User Goal 8 - Controlar calidad del contenido](#user-goal-8---controlar-calidad-del-contenido)
-        - [User Goal 9 - Resolver conflictos comerciales](#user-goal-9---resolver-conflictos-comerciales)
-        - [User Goal 10 - Configurar operaciones financieras](#user-goal-10---configurar-operaciones-financieras)
-        - [User Goal 11 - Desbloquear herramientas premium](#user-goal-11---desbloquear-herramientas-premium)
-        - [User Goal 12 - Evaluar el ROI y mantener historial](#user-goal-12---evaluar-el-roi-y-mantener-historial)
-      - [3.1.4.3. Mobile Applications Mock-ups](#3143-mobile-applications-mock-ups)
-        - [Aplicación del sistema de diseño y las heurísticas](#aplicación-del-sistema-de-diseño-y-las-heurísticas-1)
-        - [Diseño inclusivo](#diseño-inclusivo-1)
-        - [Presentación y acceso](#presentación-y-acceso-1)
-        - [Espacio de empresa](#espacio-de-empresa-1)
-        - [Espacio de creador](#espacio-de-creador-1)
-      - [3.1.4.4. Mobile Applications User Flow Diagrams](#3144-mobile-applications-user-flow-diagrams)
-        - [User Goal 01 - Registrar la empresa y configurar el perfil para atraer creadores](#user-goal-01---registrar-la-empresa-y-configurar-el-perfil-para-atraer-creadores)
-        - [User Goal 02 - Crear una cuenta, definir el nicho profesional y vincular redes sociales](#user-goal-02---crear-una-cuenta-definir-el-nicho-profesional-y-vincular-redes-sociales)
-        - [User Goal 03 - Iniciar sesión o recuperar el acceso a la cuenta.](#user-goal-03---iniciar-sesión-o-recuperar-el-acceso-a-la-cuenta)
-        - [User Goal 04 - Crear y publicar una campaña con condiciones y compensación definidas](#user-goal-04---crear-y-publicar-una-campaña-con-condiciones-y-compensación-definidas)
-        - [User Goal 05 - Buscar campañas, revisar sus condiciones y postularse](#user-goal-05---buscar-campañas-revisar-sus-condiciones-y-postularse)
-        - [User Goal 06 - Revisar postulantes, elegir un creador y formalizar la colaboración](#user-goal-06---revisar-postulantes-elegir-un-creador-y-formalizar-la-colaboración)
-        - [User Goal 07 - Consultar una colaboración activa, entregar evidencias y consultar el estado de pago](#user-goal-07---consultar-una-colaboración-activa-entregar-evidencias-y-consultar-el-estado-de-pago)
-        - [User Goal 08 - Revisar y aprobar o rechazar los entregables enviados por el creador](#user-goal-08---revisar-y-aprobar-o-rechazar-los-entregables-enviados-por-el-creador)
-        - [User Goal 09 - Reportar un problema relacionado con una colaboración](#user-goal-09---reportar-un-problema-relacionado-con-una-colaboración)
-        - [User Goal 10 - Agregar y vincular un método de pago](#user-goal-10---agregar-y-vincular-un-método-de-pago)
-        - [User Goal 11 - Suscribirse a un plan de pago de CollabPro](#user-goal-11---suscribirse-a-un-plan-de-pago-de-collabpro)
-        - [User Goal 12 - Consultar el historial de campañas y sus resultados](#user-goal-12---consultar-el-historial-de-campañas-y-sus-resultados)
-      - [3.1.4.5. Mobile Applications Prototyping](#3145-mobile-applications-prototyping)
-        - [Pymes](#pymes)
-        - [Creador](#creador)
+      - [3.1.3. Landing Page UI Design](#313-landing-page-ui-design)
+        - [3.1.3.1. Landing Page Wireframe](#3131-landing-page-wireframe)
+          - [Organización visual y heurísticas aplicadas](#organización-visual-y-heurísticas-aplicadas)
+          - [Navegador de escritorio](#navegador-de-escritorio)
+          - [Navegador móvil](#navegador-móvil)
+        - [3.1.3.2. Landing Page Mock-up](#3132-landing-page-mock-up)
+          - [Aplicación del sistema de diseño y las heurísticas](#aplicación-del-sistema-de-diseño-y-las-heurísticas)
+          - [Navegador de escritorio](#navegador-de-escritorio-1)
+          - [Navegador móvil](#navegador-móvil-1)
+          - [Diseño inclusivo e interacciones](#diseño-inclusivo-e-interacciones)
+      - [3.1.4. Mobile Applications UX/UI Design](#314-mobile-applications-uxui-design)
+        - [3.1.4.1. Mobile Applications Wireframes](#3141-mobile-applications-wireframes)
+          - [Organización visual y heurísticas aplicadas](#organización-visual-y-heurísticas-aplicadas-1)
+          - [Diseño inclusivo](#diseño-inclusivo)
+          - [Presentación y acceso](#presentación-y-acceso)
+          - [Espacio de empresa](#espacio-de-empresa)
+          - [Espacio de creador](#espacio-de-creador)
+        - [3.1.4.2. Mobile Applications Wireflow Diagrams](#3142-mobile-applications-wireflow-diagrams)
+          - [User Goal 1 - Configurar identidad comercial](#user-goal-1---configurar-identidad-comercial)
+          - [User Goal 2 - Crear y validar perfil profesional](#user-goal-2---crear-y-validar-perfil-profesional)
+          - [User Goal 3 - Acceder a la plataforma de forma segura](#user-goal-3---acceder-a-la-plataforma-de-forma-segura)
+          - [User Goal 4 - Publicar oportunidad de colaboración](#user-goal-4---publicar-oportunidad-de-colaboración)
+          - [User Goal 5 - Encontrar y asegurar colaboraciones](#user-goal-5---encontrar-y-asegurar-colaboraciones)
+          - [User Goal 6 - Contratar al creador ideal](#user-goal-6---contratar-al-creador-ideal)
+          - [User Goal 7 - Demostrar trabajo y gestión financiera](#user-goal-7---demostrar-trabajo-y-gestión-financiera)
+          - [User Goal 8 - Controlar calidad del contenido](#user-goal-8---controlar-calidad-del-contenido)
+          - [User Goal 9 - Resolver conflictos comerciales](#user-goal-9---resolver-conflictos-comerciales)
+          - [User Goal 10 - Configurar operaciones financieras](#user-goal-10---configurar-operaciones-financieras)
+          - [User Goal 11 - Desbloquear herramientas premium](#user-goal-11---desbloquear-herramientas-premium)
+          - [User Goal 12 - Evaluar el ROI y mantener historial](#user-goal-12---evaluar-el-roi-y-mantener-historial)
+        - [3.1.4.3. Mobile Applications Mock-ups](#3143-mobile-applications-mock-ups)
+          - [Aplicación del sistema de diseño y las heurísticas](#aplicación-del-sistema-de-diseño-y-las-heurísticas-1)
+          - [Diseño inclusivo](#diseño-inclusivo-1)
+          - [Presentación y acceso](#presentación-y-acceso-1)
+          - [Espacio de empresa](#espacio-de-empresa-1)
+          - [Espacio de creador](#espacio-de-creador-1)
+        - [3.1.4.4. Mobile Applications User Flow Diagrams](#3144-mobile-applications-user-flow-diagrams)
+          - [User Goal 01 - Registrar la empresa y configurar el perfil para atraer creadores](#user-goal-01---registrar-la-empresa-y-configurar-el-perfil-para-atraer-creadores)
+          - [User Goal 02 - Crear una cuenta, definir el nicho profesional y vincular redes sociales](#user-goal-02---crear-una-cuenta-definir-el-nicho-profesional-y-vincular-redes-sociales)
+          - [User Goal 03 - Iniciar sesión o recuperar el acceso a la cuenta.](#user-goal-03---iniciar-sesión-o-recuperar-el-acceso-a-la-cuenta)
+          - [User Goal 04 - Crear y publicar una campaña con condiciones y compensación definidas](#user-goal-04---crear-y-publicar-una-campaña-con-condiciones-y-compensación-definidas)
+          - [User Goal 05 - Buscar campañas, revisar sus condiciones y postularse](#user-goal-05---buscar-campañas-revisar-sus-condiciones-y-postularse)
+          - [User Goal 06 - Revisar postulantes, elegir un creador y formalizar la colaboración](#user-goal-06---revisar-postulantes-elegir-un-creador-y-formalizar-la-colaboración)
+          - [User Goal 07 - Consultar una colaboración activa, entregar evidencias y consultar el estado de pago](#user-goal-07---consultar-una-colaboración-activa-entregar-evidencias-y-consultar-el-estado-de-pago)
+          - [User Goal 08 - Revisar y aprobar o rechazar los entregables enviados por el creador](#user-goal-08---revisar-y-aprobar-o-rechazar-los-entregables-enviados-por-el-creador)
+          - [User Goal 09 - Reportar un problema relacionado con una colaboración](#user-goal-09---reportar-un-problema-relacionado-con-una-colaboración)
+          - [User Goal 10 - Agregar y vincular un método de pago](#user-goal-10---agregar-y-vincular-un-método-de-pago)
+          - [User Goal 11 - Suscribirse a un plan de pago de CollabPro](#user-goal-11---suscribirse-a-un-plan-de-pago-de-collabpro)
+          - [User Goal 12 - Consultar el historial de campañas y sus resultados](#user-goal-12---consultar-el-historial-de-campañas-y-sus-resultados)
+        - [3.1.4.5. Mobile Applications Prototyping](#3145-mobile-applications-prototyping)
+          - [Pymes](#pymes)
+          - [Creador](#creador)
   - [Capítulo IV: Product Implementation \& Validation](#capítulo-iv-product-implementation--validation)
     - [4.1. Software Configuration Management](#41-software-configuration-management)
       - [4.1.1. Software Development Environment Configuration](#411-software-development-environment-configuration)
@@ -403,10 +366,10 @@ Durante la elaboración de la entrega AV2, el equipo CollabTech terminó el Spri
 
 **ABET EAC - Student Outcome 7:** La capacidad de adquirir y aplicar nuevos conocimientos según sea necesario, utilizando estrategias de aprendizaje apropiadas.
 
-| Criterio específico                                                                                                                         | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Conclusiones                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| :------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software.** | **Quispe Serrano, Julio Frank:**<br><br>**AV1:** Actualicé mis conocimientos investigando de forma autónoma la metodología ágil Lean UX y la técnica de las 5W's y 2H's para redactar correctamente el Solution Profile, los Assumptions y el Canvas del proyecto.<br><br>**TB1:** Apliqué criterios de validación y pruebas a los flujos de registro, diseño adaptable y postulación; profundicé en casos límite y criterios de aceptación para comprobar las historias asignadas.<br><br> **AV2:** Fortalecí mis conocimientos sobre técnicas de investigación y validación de soluciones digitales gracias a la documentación de entrevistas de validación. Esto me permitió profundizar en la recopilación de observaciones de usuarios y en la identificación de oportunidades de mejora para CollabPro. <br><br> **Vallejo Trujillo, Fabio Cesar:**<br><br>**AV1:** Aprendí a utilizar la herramienta UXPressia de manera autodidacta para estructurar el Needfinding (User Personas y Journey Maps) y actualicé mis nociones sobre métricas para el análisis competitivo de plataformas de marketing.<br><br>**TB1:** Profundicé en diseño adaptable y localización al llevar los requisitos de la Landing Page y del perfil creador a interfaces y flujos móviles consistentes.<br><br> **AV2:** Desarrollé conocimientos relacionados con la comunicación audiovisual de productos tecnológicos, aplicándolos en la elaboración de la primera versión del video About-the-Product. Esto implicó organizar y comunicar la propuesta de valor de CollabPro de manera clara.<br><br> **TF:** Profundicé mis conocimientos sobre desarrollo de aplicaciones móviles al implementar y completar los flujos de CollabPro, aplicando la separación de responsabilidades de DDD y arquitectura limpia y la integración con los servicios REST del backend. Consulté la documentación técnica y revisé las respuestas de los servicios para gestionar la navegación, los estados y los errores de la aplicación. Asimismo, ejecuté los flujos móviles contra el backend desplegado y documenté sus evidencias por Sprint, incluyendo el alcance comprobado de la integración con PayPal Sandbox.<br><br> **Garcia Villanueva, Leonardo Rafael:**<br><br>**AV1:** En este avance tuve que realizar la especificación de los requisitos del proyecto, y para ello actualicé mis conocimientos técnicos sobre Behavior-Driven Development (BDD), estudiando a fondo la sintaxis del estándar Gherkin para redactar historias de usuario sin ambigüedades.<br><br>**TB1:** Amplié mis conocimientos sobre autenticación, recuperación de acceso y autorización OAuth al trabajar con los flujos de registro, recuperación de cuenta y vinculación social.<br><br> **AV2:** Fortalecí mis habilidades de comunicación y presentación de equipos de desarrollo mediante la elaboración de la primera versión del video About-the-Team, estructurando la información necesaria para presentar a los integrantes y su participación en el proyecto. <br><br> **TB2:** Reforcé mis conocimientos sobre la documentación técnica del proyecto al realizar correcciones en la documentación del alojamiento de la landing page y del video About-the-Team, procurando que la información estuviera clara y correspondiera con el trabajo realizado. Asimismo, apoyé en la elaboración del Sprint 3, aplicando mis conocimientos sobre planificación ágil y organización de las actividades del equipo. <br><br>**Revilla Quispe, Renzo Zamir:**<br><br>**AV1:** Tuve que investigar y actualizar mis conocimientos teóricos sobre Domain-Driven Design (DDD) y modelado EventStorming para poder definir correctamente el lenguaje ubicuo y los Bounded Contexts a nivel estratégico.<br><br>**TB1:** Apliqué DDD a los flujos de campañas y postulaciones, profundizando en estados, condiciones, disponibilidad, filtros y reglas de negocio.<br><br> **AV2:** Profundicé mis conocimientos sobre planificación y gestión de proyectos de software mediante la elaboración de la documentación del Sprint 2. Esto me permitió aplicar los principios de desarrollo ágil en la organización de actividades, responsabilidades y evidencias del avance del proyecto.<br><br>**Rocca León, Anhelo:**<br><br>**AV1:** Para el desarrollo de la arquitectura, investigué de manera autónoma los fundamentos del modelo C4 (Context, Container, Component, Code) y cómo aplicarlo para diagramar la infraestructura técnica del sistema.<br><br>**TB1:** Amplié mis conocimientos de diseño de interacción al trabajar en formularios de identidad, consulta de perfil y autorización de redes sociales. <br><br> **AV2:** Fortalecí mis conocimientos sobre documentación funcional de productos de software al identificar y estructurar las funcionalidades principales de la aplicación, diferenciando los procesos core del negocio de las funcionalidades de soporte. Asimismo, actualicé el registro de versiones y las secciones de colaboración del equipo y Student Outcome, aplicando criterios de organización y trazabilidad documental.                                                     | **AV1:** Durante esta entrega, todo el equipo demostró la capacidad de investigar y aplicar metodologías y estándares de la industria (como Lean UX, Gherkin, DDD y C4 Model) que no se dominaban del todo al inicio del ciclo, integrándolos exitosamente en la documentación formal de requerimientos y arquitectura del sistema.<br><br>**TB1:** El equipo convirtió ese aprendizaje en entregables verificables: flujos de usuario y pantallas, endpoints REST organizados por contexto, autenticación JWT, pruebas automatizadas y documentación OpenAPI publicada en el entorno Azure. <br><br> **AV2:** Durante la entrega AV2, el equipo demostró su capacidad para adquirir y aplicar nuevos conocimientos en diferentes áreas del desarrollo de software. La elaboración de la documentación del Sprint 2, la presentación audiovisual del producto y del equipo, las entrevistas de validación y la documentación funcional permitieron aplicar conocimientos técnicos, metodológicos y comunicativos en situaciones concretas del proyecto. Asimismo, el despliegue y la documentación del Backend evidenciaron la aplicación de conocimientos relacionados con la implementación de soluciones de software. |
-| **Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.**  | **Quispe Serrano, Julio Frank:**<br><br>**AV1:** Comprendí que estructurar un modelo de negocio B2B requiere investigar constantemente el mercado y validar las hipótesis (Hypothesis Statements) iterativamente para asegurar que el software brinde valor real.<br><br>**TB1:** Reconocí que debo seguir profundizando en pruebas de integración y escenarios negativos para validar los flujos ante datos inválidos, conflictos y cambios de estado.<br><br>**AV2:** Reconocí la importancia de continuar desarrollando habilidades de investigación y validación con usuarios, debido a que las necesidades y expectativas de los usuarios pueden diferir de las suposiciones iniciales del equipo. <br><br>**Vallejo Trujillo, Fabio Cesar:**<br><br>**AV1:** Reconocí la importancia de adaptar las herramientas de investigación a los usuarios reales; entender las frustraciones de los creadores de contenido me exigió buscar continuamente nuevos enfoques de empatía (Empathy Mapping).<br><br>**TB1:** Identifiqué la necesidad de seguir aprendiendo sobre accesibilidad, adaptación a distintos dispositivos e integración de las pantallas con los contratos reales del backend.<br><br> **AV2:** Reconocí la importancia de desarrollar continuamente habilidades de comunicación audiovisual y presentación de productos tecnológicos, ya que transmitir adecuadamente la propuesta de valor es fundamental para facilitar la comprensión de una solución por parte de diferentes audiencias. <br><br> **TF:** Reconocí que el desarrollo de la aplicación móvil requiere aprendizaje permanente sobre integración con el backend, autenticación, manejo de estados y servicios externos. Al comprobar los flujos y documentar sus evidencias, identifiqué la importancia de consultar documentación oficial y verificar los resultados guardados, ya que una pantalla o una respuesta exitosa no demuestra por sí sola que un proceso completo haya finalizado. Esta experiencia me permitió reconocer la necesidad de seguir profundizando en pruebas de integración y trazabilidad de evidencias para sustentar el funcionamiento de la solución.<br><br> **Garcia Villanueva, Leonardo Rafael:**<br><br>**AV1:** Identifiqué que mis conocimientos sobre Gherkin para la elaboración de las User Stories necesitaban ser reforzados, y también reconocí la necesidad de continuar investigando y aprendiendo sobre la correcta gestión del Product Backlog y la elaboración del Impact Mapping para aplicarlos correctamente durante el desarrollo de este proyecto y así mejorar tanto como mi desempeño como la calidad del proyecto.<br><br>**TB1:** Reconocí que los flujos de autenticación con OAuth dependen de políticas y proveedores externos que pueden cambiar en cualquier momento, por lo que debo mantenerme actualizado y comprobar que estos flujos y la seguridad que se busca continuen funcionando.<br><br> **AV2:** Identifiqué la importancia de fortalecer y ampliar continuamente mis habilidades de comunicación y organización dentro de mi grupo, especialmente para presentar de manera efectiva el trabajo colaborativo y las responsabilidades de un equipo de desarrollo de software. <br><br> **TB2:** Reconocí la importancia de mantener actualizados mis conocimientos sobre la documentación y los procesos de desarrollo de software, ya que es necesario revisarla a detalle y corregirla de ser necesario para mantener la información clara y precisa. Además, al apoyar en la elaboración del Sprint 3, identifiqué la necesidad de continuar fortaleciendo mis conocimientos sobre planificación ágil y organización del trabajo para contribuir de manera más efectiva al desarrollo del proyecto. <br><br>**Revilla Quispe, Renzo Zamir:**<br><br>**AV1:** Asimilé que el diseño a nivel estratégico nunca es estático; dominar los flujos de dominio y la delimitación de contextos (Context Mapping) me exigió mantener una postura de estudio constante de la literatura técnica.<br><br>**TB1:** Identifiqué la importancia de continuar estudiando consistencia transaccional, concurrencia e idempotencia para evolucionar los servicios de campañas y postulaciones con seguridad.<br><br> **AV2:** Reconocí la importancia de mantener actualizados mis conocimientos sobre metodologías ágiles y gestión de proyectos, debido a que la planificación y seguimiento de los Sprints requieren una adaptación constante frente a los avances, dificultades y necesidades del equipo. <br><br> **Rocca León, Anhelo:**<br><br>**AV1:** Evidencié la necesidad de consultar fuentes académicas y documentación oficial constantemente para justificar decisiones de arquitectura de bases de datos y garantizar la viabilidad del despliegue tecnológico.<br><br>**TB1:** Reconocí que los flujos deben seguir validándose con usuarios y que debo profundizar en accesibilidad y estados de carga, error y ausencia de conexión. <br><br> **AV2:** Comprendí la importancia de profundizar continuamente en el análisis del negocio para comunicar correctamente el alcance funcional de una solución tecnológica. | **AV1:** Como equipo, comprendemos que el ecosistema de startups y las tecnologías de desarrollo evolucionan rápidamente. Reconocemos que adoptar una postura proactiva hacia la lectura de documentación oficial y literatura especializada es fundamental para el éxito y la escalabilidad del proyecto.<br><br>**TB1:** El equipo identificó nuevas necesidades de aprendizaje en seguridad, integración móvil-backend, pruebas con datos persistentes y experiencia de uso. La evolución del producto requerirá revisar la documentación técnica y validar cada incremento con usuarios y evidencia de ejecución. <br><br> **AV2:** El desarrollo de esta etapa nos permitió reconocer que el aprendizaje permanente es indispensable para construir soluciones de software que respondan adecuadamente a las necesidades de los usuarios. La validación de la aplicación, la revisión de las funcionalidades y la elaboración de los diferentes entregables demostraron la necesidad de investigar, actualizar conocimientos y mejorar continuamente tanto las competencias técnicas como las habilidades de comunicación y colaboración del equipo.                                                                |
+| Criterio específico | Acciones realizadas | Conclusiones |
+| :--- | :--- | :--- |
+| **Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software.** | **Quispe Serrano, Julio Frank:**<br><br>**AV1:** Actualicé mis conocimientos investigando de forma autónoma la metodología ágil Lean UX y la técnica de las 5W's y 2H's para redactar correctamente el Solution Profile, los Assumptions y el Canvas del proyecto.<br><br>**TB1:** Apliqué criterios de validación y pruebas a los flujos de registro, diseño adaptable y postulación; profundicé en casos límite y criterios de aceptación para comprobar las historias asignadas.<br><br>**AV2:** Fortalecí mis conocimientos sobre técnicas de investigación y validación de soluciones digitales gracias a la documentación de entrevistas de validación. Esto me permitió profundizar en la recopilación de observaciones de usuarios y en la identificación de oportunidades de mejora para CollabPro.<br><br>**TB2:** Reforcé mis conocimientos sobre documentación de proyectos de software mediante la revisión y corrección del contenido del informe final. Apliqué criterios de coherencia, consistencia y precisión para alinear la información documentada con el alcance del proyecto y los resultados obtenidos durante su desarrollo.<br><br>**Vallejo Trujillo, Fabio Cesar:**<br><br>**AV1:** Aprendí a utilizar la herramienta UXPressia de manera autodidacta para estructurar el Needfinding (User Personas y Journey Maps) y actualicé mis nociones sobre métricas para el análisis competitivo de plataformas de marketing.<br><br>**TB1:** Profundicé en diseño adaptable y localización al llevar los requisitos de la Landing Page y del perfil creador a interfaces y flujos móviles consistentes.<br><br>**AV2:** Desarrollé conocimientos relacionados con la comunicación audiovisual de productos tecnológicos, aplicándolos en la elaboración de la primera versión del video About-the-Product. Esto implicó organizar y comunicar la propuesta de valor de CollabPro de manera clara.<br><br>**TB2:** Profundicé mis conocimientos sobre desarrollo de aplicaciones móviles al implementar y completar los flujos de CollabPro, aplicando la separación de responsabilidades de DDD y arquitectura limpia y la integración con los servicios REST del backend. Consulté la documentación técnica y revisé las respuestas de los servicios para gestionar la navegación, los estados y los errores de la aplicación. Asimismo, ejecuté los flujos móviles contra el backend desplegado y documenté sus evidencias por Sprint, incluyendo el alcance comprobado de la integración con PayPal Sandbox.<br><br>**Garcia Villanueva, Leonardo Rafael:**<br><br>**AV1:** En este avance tuve que realizar la especificación de los requisitos del proyecto, y para ello actualicé mis conocimientos técnicos sobre Behavior-Driven Development (BDD), estudiando a fondo la sintaxis del estándar Gherkin para redactar historias de usuario sin ambigüedades.<br><br>**TB1:** Amplié mis conocimientos sobre autenticación, recuperación de acceso y autorización OAuth al trabajar con los flujos de registro, recuperación de cuenta y vinculación social.<br><br>**AV2:** Fortalecí mis habilidades de comunicación y presentación de equipos de desarrollo mediante la elaboración de la primera versión del video About-the-Team, estructurando la información necesaria para presentar a los integrantes y su participación en el proyecto.<br><br>**TB2:** Reforcé mis conocimientos sobre la documentación técnica del proyecto al realizar correcciones en la documentación del alojamiento de la Landing Page y del video About-the-Team, procurando que la información estuviera clara y correspondiera con el trabajo realizado. Asimismo, apoyé en la elaboración del Sprint 3, aplicando mis conocimientos sobre planificación ágil y organización de las actividades del equipo.<br><br>**Revilla Quispe, Renzo Zamir:**<br><br>**AV1:** Tuve que investigar y actualizar mis conocimientos teóricos sobre Domain-Driven Design (DDD) y modelado EventStorming para poder definir correctamente el lenguaje ubicuo y los Bounded Contexts a nivel estratégico.<br><br>**TB1:** Apliqué DDD a los flujos de campañas y postulaciones, profundizando en estados, condiciones, disponibilidad, filtros y reglas de negocio.<br><br>**AV2:** Profundicé mis conocimientos sobre planificación y gestión de proyectos de software mediante la elaboración de la documentación del Sprint 2. Esto me permitió aplicar los principios de desarrollo ágil en la organización de actividades, responsabilidades y evidencias del avance del proyecto.<br><br>**TB2:** Consolidé mis conocimientos sobre gestión ágil de proyectos mediante la elaboración de la documentación del Sprint 3, organizando las actividades desarrolladas, las responsabilidades del equipo y las evidencias correspondientes a la última iteración del proyecto.<br><br>**Rocca León, Anhelo Rodrigo:**<br><br>**AV1:** Para el desarrollo de la arquitectura, investigué de manera autónoma los fundamentos del modelo C4 (Context, Container, Component, Code) y cómo aplicarlo para diagramar la infraestructura técnica del sistema.<br><br>**TB1:** Amplié mis conocimientos de diseño de interacción al trabajar en formularios de identidad, consulta de perfil y autorización de redes sociales.<br><br>**AV2:** Fortalecí mis conocimientos sobre documentación funcional de productos de software al identificar y estructurar las funcionalidades principales de la aplicación, diferenciando los procesos core del negocio de las funcionalidades de soporte. Asimismo, actualicé el registro de versiones y las secciones de colaboración del equipo y Student Outcome, aplicando criterios de organización y trazabilidad documental.<br><br>**TB2:** Fortalecí mis conocimientos sobre gestión y organización de documentación de proyectos de software mediante la incorporación y actualización de la información correspondiente a la entrega final. Apliqué criterios de organización y trazabilidad para reflejar los avances del equipo y los entregables desarrollados durante la última etapa del proyecto. | **AV1:** Durante esta entrega, todo el equipo demostró la capacidad de investigar y aplicar metodologías y estándares de la industria (como Lean UX, Gherkin, DDD y C4 Model) que no se dominaban del todo al inicio del ciclo, integrándolos exitosamente en la documentación formal de requerimientos y arquitectura del sistema.<br><br>**TB1:** El equipo convirtió ese aprendizaje en entregables verificables: flujos de usuario y pantallas, endpoints REST organizados por contexto, autenticación JWT, pruebas automatizadas y documentación OpenAPI publicada en el entorno Azure.<br><br>**AV2:** Durante la entrega AV2, el equipo demostró su capacidad para adquirir y aplicar nuevos conocimientos en diferentes áreas del desarrollo de software. La elaboración de la documentación del Sprint 2, la presentación audiovisual del producto y del equipo, las entrevistas de validación y la documentación funcional permitieron aplicar conocimientos técnicos, metodológicos y comunicativos en situaciones concretas del proyecto. Asimismo, el despliegue y la documentación del Backend evidenciaron la aplicación de conocimientos relacionados con la implementación de soluciones de software.<br><br>**TB2:** Durante la entrega final, el equipo consolidó los conocimientos adquiridos a lo largo del proyecto mediante la implementación e integración de la aplicación móvil, la documentación del Sprint 3 y la revisión y actualización del informe final. Estas actividades permitieron aplicar conocimientos técnicos y metodológicos para sustentar el funcionamiento de CollabPro y mantener la coherencia entre la solución desarrollada y su documentación. |
+| **Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.** | **Quispe Serrano, Julio Frank:**<br><br>**AV1:** Comprendí que estructurar un modelo de negocio B2B requiere investigar constantemente el mercado y validar las hipótesis (Hypothesis Statements) iterativamente para asegurar que el software brinde valor real.<br><br>**TB1:** Reconocí que debo seguir profundizando en pruebas de integración y escenarios negativos para validar los flujos ante datos inválidos, conflictos y cambios de estado.<br><br>**AV2:** Reconocí la importancia de continuar desarrollando habilidades de investigación y validación con usuarios, debido a que las necesidades y expectativas de los usuarios pueden diferir de las suposiciones iniciales del equipo.<br><br>**TB2:** Reconocí la importancia de continuar fortaleciendo mis habilidades de análisis, redacción y revisión de documentación técnica, debido a que la evolución de un proyecto de software requiere actualizar constantemente la información para mantenerla alineada con los cambios de la solución y los resultados obtenidos.<br><br>**Vallejo Trujillo, Fabio Cesar:**<br><br>**AV1:** Reconocí la importancia de adaptar las herramientas de investigación a los usuarios reales; entender las frustraciones de los creadores de contenido me exigió buscar continuamente nuevos enfoques de empatía (Empathy Mapping).<br><br>**TB1:** Identifiqué la necesidad de seguir aprendiendo sobre accesibilidad, adaptación a distintos dispositivos e integración de las pantallas con los contratos reales del backend.<br><br>**AV2:** Reconocí la importancia de desarrollar continuamente habilidades de comunicación audiovisual y presentación de productos tecnológicos, ya que transmitir adecuadamente la propuesta de valor es fundamental para facilitar la comprensión de una solución por parte de diferentes audiencias.<br><br>**TB2:** Reconocí que el desarrollo de la aplicación móvil requiere aprendizaje permanente sobre integración con el backend, autenticación, manejo de estados y servicios externos. Al comprobar los flujos y documentar sus evidencias, identifiqué la importancia de consultar documentación oficial y verificar los resultados guardados, ya que una pantalla o una respuesta exitosa no demuestra por sí sola que un proceso completo haya finalizado. Esta experiencia me permitió reconocer la necesidad de seguir profundizando en pruebas de integración y trazabilidad de evidencias para sustentar el funcionamiento de la solución.<br><br>**Garcia Villanueva, Leonardo Rafael:**<br><br>**AV1:** Identifiqué que mis conocimientos sobre Gherkin para la elaboración de las User Stories necesitaban ser reforzados, y también reconocí la necesidad de continuar investigando y aprendiendo sobre la correcta gestión del Product Backlog y la elaboración del Impact Mapping para aplicarlos correctamente durante el desarrollo de este proyecto y así mejorar tanto mi desempeño como la calidad del proyecto.<br><br>**TB1:** Reconocí que los flujos de autenticación con OAuth dependen de políticas y proveedores externos que pueden cambiar en cualquier momento, por lo que debo mantenerme actualizado y comprobar que estos flujos y la seguridad que se busca continúen funcionando.<br><br>**AV2:** Identifiqué la importancia de fortalecer y ampliar continuamente mis habilidades de comunicación y organización dentro de mi grupo, especialmente para presentar de manera efectiva el trabajo colaborativo y las responsabilidades de un equipo de desarrollo de software.<br><br>**TB2:** Reconocí la importancia de mantener actualizados mis conocimientos sobre la documentación y los procesos de desarrollo de software, ya que es necesario revisar y corregir la información para mantenerla clara y precisa. Además, al apoyar en la elaboración del Sprint 3, identifiqué la necesidad de continuar fortaleciendo mis conocimientos sobre planificación ágil y organización del trabajo para contribuir de manera más efectiva al desarrollo del proyecto.<br><br>**Revilla Quispe, Renzo Zamir:**<br><br>**AV1:** Asimilé que el diseño a nivel estratégico nunca es estático; dominar los flujos de dominio y la delimitación de contextos (Context Mapping) me exigió mantener una postura de estudio constante de la literatura técnica.<br><br>**TB1:** Identifiqué la importancia de continuar estudiando consistencia transaccional, concurrencia e idempotencia para evolucionar los servicios de campañas y postulaciones con seguridad.<br><br>**AV2:** Reconocí la importancia de mantener actualizados mis conocimientos sobre metodologías ágiles y gestión de proyectos, debido a que la planificación y seguimiento de los Sprints requieren una adaptación constante frente a los avances, dificultades y necesidades del equipo.<br><br>**TB2:** Reconocí la necesidad de continuar profundizando en metodologías ágiles y herramientas de gestión de proyectos, ya que documentar el Sprint 3 me permitió comprender la importancia de evaluar los resultados de cada iteración, identificar oportunidades de mejora y adaptar la organización del trabajo a las necesidades del equipo.<br><br>**Rocca León, Anhelo Rodrigo:**<br><br>**AV1:** Evidencié la necesidad de consultar fuentes académicas y documentación oficial constantemente para justificar decisiones de arquitectura de bases de datos y garantizar la viabilidad del despliegue tecnológico.<br><br>**TB1:** Reconocí que los flujos deben seguir validándose con usuarios y que debo profundizar en accesibilidad y estados de carga, error y ausencia de conexión.<br><br>**AV2:** Comprendí la importancia de profundizar continuamente en el análisis del negocio para comunicar correctamente el alcance funcional de una solución tecnológica.<br><br>**TB2:** Reconocí la importancia de continuar desarrollando habilidades relacionadas con la gestión de información y documentación de proyectos, debido a que cada etapa del desarrollo requiere incorporar nuevos resultados y mantener un registro actualizado de las actividades y aportes del equipo. | **AV1:** Como equipo, comprendemos que el ecosistema de startups y las tecnologías de desarrollo evolucionan rápidamente. Reconocemos que adoptar una postura proactiva hacia la lectura de documentación oficial y literatura especializada es fundamental para el éxito y la escalabilidad del proyecto.<br><br>**TB1:** El equipo identificó nuevas necesidades de aprendizaje en seguridad, integración móvil-backend, pruebas con datos persistentes y experiencia de uso. La evolución del producto requerirá revisar la documentación técnica y validar cada incremento con usuarios y evidencia de ejecución.<br><br>**AV2:** El desarrollo de esta etapa nos permitió reconocer que el aprendizaje permanente es indispensable para construir soluciones de software que respondan adecuadamente a las necesidades de los usuarios. La validación de la aplicación, la revisión de las funcionalidades y la elaboración de los diferentes entregables demostraron la necesidad de investigar, actualizar conocimientos y mejorar continuamente tanto las competencias técnicas como las habilidades de comunicación y colaboración del equipo.<br><br>**TB2:** Como equipo, reconocimos que el aprendizaje permanente es necesario durante todas las etapas de un proyecto de software. La integración de la aplicación móvil, la gestión de la última iteración y la revisión del informe final nos permitieron identificar la importancia de mantener actualizados nuestros conocimientos técnicos y metodológicos. Asimismo, comprendimos que la mejora continua de nuestras competencias contribuye a la calidad del producto y a nuestro futuro desempeño profesional. |
 
 ## Objetivos SMART
 
@@ -765,9 +728,9 @@ Estas tácticas deben priorizarse como un MVP: primero campaña estructurada, po
 
 #### 2.2.2. Registro de entrevistas
 
-###### **Segmento 1: Pequeñas y Medianas Empresas (Pymes)**
+##### Segmento 1: Pequeñas y Medianas Empresas (Pymes)
 
-**Entrevista 1: Frank Loayza**
+###### Entrevista 1: Frank Loayza
 
 | Campo                             | Detalle                                                        |
 | --------------------------------- | -------------------------------------------------------------- |
@@ -779,17 +742,17 @@ Estas tácticas deben priorizarse como un MVP: primero campaña estructurada, po
 | **Fin de video**                  | 14:30                                                          |
 | **Duración**                      | 14:30                                                          |
 | **URL del video**                 | [https://youtu.be/dvb_GWTTWyg](https://youtu.be/dvb_GWTTWyg)   |
-| **Screenshot**                    | ![Entrevista Frank](./assets//C02/Entrevistas/FrankLoayza.png) |
+| **Screenshot**                    | ![Entrevista Frank](./assets/C02/Entrevistas/FrankLoayza.png) |
 
-##### Resumen Descriptivo de la Entrevista
+**Resumen Descriptivo de la Entrevista**
 
-###### Características Objetivas y Entorno
+**Características Objetivas y Entorno**
 
 Frank es un joven emprendedor que, junto con un socio, dirige desde hace más de un año un negocio de makis y sushi operado exclusivamente bajo el formato de dark kitchen o full delivery (sin atención en mesa). El negocio cuenta con un catálogo de más de 20 variedades y tiene a dos empleados adicionales.
 
 El 80% de su público objetivo está compuesto por clientes jóvenes, por lo que su estrategia de exposición digital se centra en plataformas como TikTok e Instagram, descartando Facebook por considerarlo para un segmento de mayor edad.
 
-###### Herramientas y Proceso Actual
+**Herramientas y Proceso Actual**
 
 Actualmente, el manejo del marketing y la creación de contenido se realizan de manera empírica. El negocio no emplea plataformas formales para contactar influencers ni agencias de publicidad.
 
@@ -800,7 +763,7 @@ El proceso actual se basa en:
 - Negociación directa vía mensajes (DM) para realizar "canjes": a cambio de productos (ej. 72 cortes de makis), el creador publica historias promocionales.
 - El seguimiento de resultados se hace observando empíricamente el aumento de visualizaciones, likes, comentarios y percibiendo si hay un ligero pico de demanda temporal en los días posteriores a la publicación.
 
-###### Problemas Detectados (Pain Points)
+**Problemas Detectados (Pain Points)**
 
 El entrevistado expone limitaciones claras en su proceso de marketing de influencers:
 
@@ -809,7 +772,7 @@ El entrevistado expone limitaciones claras en su proceso de marketing de influen
 - **Falta de tiempo:** Al ser dos socios liderando la empresa en fase de arranque, están enfocados en la operación y desarrollo del producto, relegando la búsqueda de influencers.
 - **Presupuesto restringido:** No cuentan con capital para inversiones grandes o contrataciones formales recurrentes.
 
-###### Necesidades y Oportunidades
+**Necesidades y Oportunidades**
 
 Frank muestra interés en profesionalizar su búsqueda de creadores, pero requiere herramientas que se adapten a la realidad de un negocio emergente.
 
@@ -819,7 +782,7 @@ Valora positivamente una plataforma que le ofrezca:
 - Herramientas integradas para medir con precisión las métricas de rendimiento (vistas, interacción) y controlar los entregables.
 - Opciones de pago justas, mostrando preferencia inicial por modelos de pago basados en resultados (pago por interacción, vistas o rendimiento) en lugar de cargos fijos.
 
-###### Aspectos Subjetivos y Comportamiento
+**Aspectos Subjetivos y Comportamiento**
 
 Frank es un emprendedor cauteloso con los gastos y fuertemente enfocado en el núcleo de su negocio operativo. Su toma de decisiones es pragmática y consensuada (siempre consulta con su socio).
 
@@ -827,7 +790,7 @@ Es receptivo a probar nuevas tecnologías o plataformas, pero exige que la herra
 
 No busca fama inmediata, sino exposición rentable y dirigida exclusivamente al nicho universitario/juvenil.
 
-###### Tecnología y Riesgos Percibidos
+**Tecnología y Riesgos Percibidos**
 
 El riesgo principal que percibe Frank frente a la propuesta de valor es el modelo de negocio por suscripción mensual.
 
@@ -835,7 +798,7 @@ Para un emprendimiento en fase de crecimiento y con poco capital sobrante, asumi
 
 Estaría dispuesto a evaluar la herramienta y pagar si se le demuestra que la automatización, las métricas y la calidad de los creadores compensan el gasto de la suscripción mensual.
 
-###### Validación del Arquetipo
+**Validación del Arquetipo**
 
 Los hallazgos validan el arquetipo del **Emprendedor de Pequeña Empresa con Recursos Limitados**.
 
@@ -847,7 +810,7 @@ Esto respalda la necesidad de desarrollar funciones dentro de la plataforma enfo
 - **Panel de control automatizado para medir ROI (Retorno de Inversión):** mediante vistas e interacciones.
 - **Flexibilidad en los modelos de contratación:** canjes estandarizados, pagos por resultados o suscripciones escalables adaptadas a pymes.
 
-##### Entrevista 2: Andy Pillaca
+###### Entrevista 2: Andy Pillaca
 
 | Campo                             | Detalle                                                                                                                                          |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -861,15 +824,15 @@ Esto respalda la necesidad de desarrollar funciones dentro de la plataforma enfo
 | **URL del video**                 | [https://drive.google.com/file/d/1z8S2-whw5Wi0ZabnAjMTSdbTEb_XWkOh/view](https://drive.google.com/file/d/1z8S2-whw5Wi0ZabnAjMTSdbTEb_XWkOh/view) |
 | **Screenshot**                    | ![Entrevista Andy](./assets/C02/Entrevistas/Andy.png)                                                                                            |
 
-###### Resumen Descriptivo de la Entrevista
+**Resumen Descriptivo de la Entrevista**
 
-###### Características Objetivas y Entorno
+**Características Objetivas y Entorno**
 
 Andy forma parte del personal encargado del marketing de una pequeña empresa que utiliza activamente las redes sociales para promocionar sus productos. La empresa mantiene presencia principalmente en Instagram, Facebook y TikTok, canales mediante los cuales busca incrementar su alcance y llegar a nuevos clientes.
 
 La empresa cuenta con experiencia previa realizando colaboraciones con diferentes creadores de contenido, incluyendo streamers. Por ello, el entrevistado conoce directamente las dificultades asociadas con la búsqueda, coordinación, seguimiento y evaluación de este tipo de campañas.
 
-###### Herramientas y Proceso Actual
+**Herramientas y Proceso Actual**
 
 Actualmente, la empresa encuentra potenciales colaboradores principalmente mediante redes sociales y recomendaciones de otras personas. Antes de trabajar con un creador, intentan conocer referencias sobre su responsabilidad, puntualidad y cumplimiento de compromisos anteriores.
 
@@ -884,7 +847,7 @@ Una vez iniciada la campaña, el seguimiento se realiza de manera manual. El per
 
 Después de finalizar una colaboración, la empresa analiza principalmente las visualizaciones, interacciones y seguidores obtenidos. Cuando existe la posibilidad de relacionar directamente una campaña con ventas, también utilizan las ventas generadas como indicador de rendimiento.
 
-###### Problemas Detectados (Pain Points)
+**Problemas Detectados (Pain Points)**
 
 Durante la entrevista se identificaron los siguientes problemas principales:
 
@@ -895,7 +858,7 @@ Durante la entrevista se identificaron los siguientes problemas principales:
 - **Información distribuida:** Los acuerdos y el seguimiento de una campaña pueden encontrarse repartidos entre diferentes conversaciones y medios de comunicación.
 - **Esfuerzo operativo elevado:** Buscar al creador adecuado y supervisar sus entregables son las actividades que consumen mayor tiempo.
 
-###### Necesidades y Oportunidades
+**Necesidades y Oportunidades**
 
 Andy identifica como principal oportunidad la posibilidad de **centralizar todo el proceso de colaboración en un único lugar**.
 
@@ -911,7 +874,7 @@ De acuerdo con sus respuestas, una solución de este tipo debería facilitar:
 
 Esta necesidad coincide directamente con la propuesta de CollabPro de reemplazar la coordinación distribuida en redes sociales, mensajes y llamadas por un proceso estructurado y trazable.
 
-###### Aspectos Subjetivos y Comportamiento
+**Aspectos Subjetivos y Comportamiento**
 
 El entrevistado demuestra especial preocupación por la responsabilidad y puntualidad de los creadores. Al momento de seleccionar un colaborador, no considera únicamente su alcance en redes sociales, sino también referencias sobre su comportamiento en colaboraciones anteriores.
 
@@ -919,7 +882,7 @@ Asimismo, la empresa parece mantener un proceso de marketing orientado a resulta
 
 Andy considera que una herramienta especializada podría aportar valor si efectivamente reduce el esfuerzo requerido para administrar las campañas.
 
-###### Disposición de Pago y Riesgos Percibidos
+**Disposición de Pago y Riesgos Percibidos**
 
 El entrevistado manifestó que la empresa estaría dispuesta a pagar una suscripción mensual por una plataforma especializada siempre que esta permita ahorrar tiempo, controlar las campañas y medir sus resultados.
 
@@ -930,7 +893,7 @@ Esto demuestra que existe interés por un modelo de suscripción, pero que la di
 1. Que la plataforma demuestre un ahorro real de tiempo y esfuerzo.
 2. Que el precio se encuentre dentro de las posibilidades económicas de una pyme.
 
-###### Validación del Arquetipo
+**Validación del Arquetipo**
 
 La entrevista con Andy refuerza el arquetipo de la **Pyme que necesita profesionalizar la gestión de sus colaboraciones con creadores**.
 
@@ -946,7 +909,7 @@ Los hallazgos respaldan especialmente el desarrollo de funcionalidades relaciona
 - **Centralización de la comunicación y coordinación** de cada colaboración.
 - **Planes de precios accesibles para pequeñas empresas.**
 
-**Entrevista 3: Jorge Altamirano**
+###### Entrevista 3: Jorge Altamirano
 
 | Campo                             | Detalle                                                      |
 | --------------------------------- | ------------------------------------------------------------ |
@@ -960,9 +923,9 @@ Los hallazgos respaldan especialmente el desarrollo de funcionalidades relaciona
 | **URL del video**                 | [https://youtu.be/EhL1vlqkHbM](https://youtu.be/EhL1vlqkHbM) |
 | **Screenshot**                    | ![Entrevista Jorge](./assets/C02/Entrevistas/JorgeLuis.png)  |
 
-###### Resumen Descriptivo de la Entrevista
+**Resumen Descriptivo de la Entrevista**
 
-###### Características Objetivas y Entorno
+**Características Objetivas y Entorno**
 
 Jorge Marmolejo Altamirano es técnico en cocina y actualmente se desempeña como chef en restaurantes de hoteles. Su experiencia con colaboraciones se desarrolla principalmente dentro del sector gastronómico, mediante actividades conjuntas con otros chefs.
 
@@ -970,7 +933,7 @@ El entorno en el que trabaja está vinculado al turismo y presenta temporadas de
 
 Utiliza principalmente Instagram para compartir preparaciones, procesos, productos y proveedores. También menciona el uso de esta red social para difundir eventos gastronómicos mediante publicaciones y piezas promocionales.
 
-###### Herramientas y Proceso Actual
+**Herramientas y Proceso Actual**
 
 Las colaboraciones se establecen principalmente a través de contactos y grupos sociales del entorno gastronómico de la capital. Estos espacios permiten conocer a otros profesionales, intercambiar ideas y organizar actividades conjuntas.
 
@@ -987,7 +950,7 @@ El proceso actual comprende las siguientes actividades:
 
 Los resultados comerciales también les permiten decidir si conviene volver a trabajar con un determinado chef.
 
-###### Problemas Detectados (Pain Points)
+**Problemas Detectados (Pain Points)**
 
 Durante la entrevista se identificaron las siguientes dificultades:
 
@@ -999,7 +962,7 @@ Durante la entrevista se identificaron las siguientes dificultades:
 
 El seguimiento del cumplimiento se apoya principalmente en reuniones, comunicación y confirmación de la participación. El entrevistado no describe un sistema específico para controlar publicaciones o entregables digitales.
 
-###### Necesidades y Oportunidades
+**Necesidades y Oportunidades**
 
 Jorge propone ampliar las colaboraciones a una semana para lograr una mayor integración con el profesional invitado. Durante ese periodo, le gustaría compartir ideas, recorrer mercados y visitar lugares que contribuyan al desarrollo de nuevas propuestas gastronómicas.
 
@@ -1015,7 +978,7 @@ A partir de estas necesidades, se identifican oportunidades para CollabPro:
 
 Estas funcionalidades podrían apoyar la coordinación descrita por Jorge. Sin embargo, sus expectativas también incluyen asistencia en redes sociales y reservas, aspectos que deben contrastarse con el alcance previsto de CollabPro.
 
-###### Aspectos Subjetivos y Comportamiento
+**Aspectos Subjetivos y Comportamiento**
 
 Jorge muestra una orientación hacia el trabajo colaborativo y el intercambio de conocimientos. Valora que los chefs puedan combinar sus estilos, compartir experiencias y crear propuestas que ayuden al restaurante a mantenerse al tanto de las tendencias gastronómicas.
 
@@ -1025,7 +988,7 @@ Su evaluación de las colaboraciones se centra en resultados comerciales, especi
 
 Asimismo, considera importante disponer de más tiempo para conocer la forma de trabajo del colaborador e integrarlo a la operación del restaurante.
 
-###### Disposición de Pago y Riesgos Percibidos
+**Disposición de Pago y Riesgos Percibidos**
 
 Jorge expresa una valoración positiva de una plataforma que facilite el marketing y apoye la gestión de redes sociales y reservas. Considera que este tipo de herramienta podría agilizar el trabajo y reducir el estrés operativo.
 
@@ -1033,7 +996,7 @@ No obstante, su respuesta no confirma explícitamente que pagaría una suscripci
 
 La principal condición de valor identificada es que la plataforma brinde apoyo práctico en la gestión diaria. Será necesario comprobar si las funciones de CollabPro responden a esa expectativa y qué precio estaría dispuesto a asumir.
 
-###### Validación del Arquetipo
+**Validación del Arquetipo**
 
 La entrevista aporta evidencia sobre el perfil de un **responsable gastronómico con experiencia en colaboraciones que busca mejorar su coordinación y evaluar sus resultados comerciales**.
 
@@ -1051,9 +1014,9 @@ Los hallazgos respaldan especialmente la exploración de funcionalidades relacio
 
 La entrevista ofrece una validación parcial de la propuesta de CollabPro y muestra la necesidad de distinguir entre colaboraciones gastronómicas presenciales y campañas con entregables de contenido.
 
-###### **Segmento 2: Creadores de Contenido**
+##### Segmento 2: Creadores de Contenido
 
-**Entrevista 1: Luis Ángel**
+###### Entrevista 1: Luis Ángel
 
 | Campo                             | Detalle                                                                                    |
 | --------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -1067,9 +1030,9 @@ La entrevista ofrece una validación parcial de la propuesta de CollabPro y mues
 | **URL del video**                 | [https://www.youtube.com/watch?v=vipJiRQga7c](https://www.youtube.com/watch?v=vipJiRQga7c) |
 | **Screenshot**                    | ![Entrevista Luis Ángel](./assets/C02/Entrevistas/LuisAngel.png)                           |
 
-##### Resumen Descriptivo de la Entrevista
+**Resumen Descriptivo de la Entrevista**
 
-###### Características Objetivas y Entorno
+**Características Objetivas y Entorno**
 
 Luis Ángel es estudiante y barbero, y crea contenido relacionado principalmente con su actividad profesional. En sus redes sociales publica trabajos de barbería, cortes, diseños y recomendaciones relacionadas con el cuidado del cabello.
 
@@ -1077,7 +1040,7 @@ Su contenido se encuentra vinculado principalmente al sector de belleza y cuidad
 
 Cuenta con experiencia previa realizando colaboraciones mediante intercambio de productos. En una de ellas recibió una línea de ceras para el cabello con el objetivo de probar los productos y posteriormente compartir una opinión sincera sobre ellos.
 
-###### Herramientas y Proceso Actual
+**Herramientas y Proceso Actual**
 
 Actualmente, las propuestas de colaboración suelen llegar principalmente mediante mensajes directos en redes sociales, especialmente Instagram y TikTok.
 
@@ -1092,7 +1055,7 @@ El proceso actual se basa en:
 - Verificación de que la empresa sea legítima antes de aceptar una propuesta.
 - Revisión de las condiciones y detalles específicos de la colaboración.
 
-###### Problemas Detectados (Pain Points)
+**Problemas Detectados (Pain Points)**
 
 El entrevistado expone limitaciones relacionadas principalmente con la transparencia y confiabilidad de las propuestas:
 
@@ -1103,7 +1066,7 @@ El entrevistado expone limitaciones relacionadas principalmente con la transpare
 - **Riesgo reputacional:** Recomendar productos que no sean de buena calidad podría perjudicar la confianza de su audiencia.
 - **Tiempo invertido en búsqueda:** Encontrar marcas realmente interesadas y compatibles con su contenido requiere tiempo y esfuerzo.
 
-###### Necesidades y Oportunidades
+**Necesidades y Oportunidades**
 
 Luis Ángel muestra interés en utilizar una plataforma que centralice las oportunidades de colaboración y permita conocer previamente las condiciones de cada campaña.
 
@@ -1119,7 +1082,7 @@ Valora positivamente una plataforma que le ofrezca:
 
 El entrevistado considera que una plataforma de este tipo podría reducir considerablemente el tiempo dedicado a buscar empresas y negociar inicialmente una colaboración.
 
-###### Aspectos Subjetivos y Comportamiento
+**Aspectos Subjetivos y Comportamiento**
 
 Luis Ángel mantiene una postura cuidadosa frente a las colaboraciones y considera importante mantener la honestidad con su audiencia.
 
@@ -1127,7 +1090,7 @@ Aunque exista una compensación de por medio, considera que su opinión sobre un
 
 También demuestra interés por conocer previamente la reputación de las empresas con las que trabaja y busca referencias antes de aceptar una propuesta.
 
-###### Tecnología y Riesgos Percibidos
+**Tecnología y Riesgos Percibidos**
 
 Luis Ángel no identifica problemas importantes en el concepto de una plataforma especializada para gestionar colaboraciones.
 
@@ -1145,7 +1108,7 @@ Para él, la plataforma debería ser:
 
 Una plataforma demasiado compleja podría generar fricción y provocar que los usuarios abandonen el proceso.
 
-###### Validación del Arquetipo
+**Validación del Arquetipo**
 
 Los hallazgos validan el arquetipo del **Creador de Contenido Especializado que busca colaboraciones confiables y relevantes**.
 
@@ -1159,7 +1122,7 @@ Esto respalda la necesidad de desarrollar funciones dentro de la plataforma enfo
 - **Filtros por nicho:** campañas relacionadas con los intereses y tipo de contenido del creador.
 - **Interfaz intuitiva:** navegación rápida, sencilla y con información organizada.
 
-**Entrevista 2: Britner De La Cruz**
+###### Entrevista 2: Britner De La Cruz
 
 | Campo                             | Detalle                                                                                     |
 | --------------------------------- | ------------------------------------------------------------------------------------------- |
@@ -1173,9 +1136,9 @@ Esto respalda la necesidad de desarrollar funciones dentro de la plataforma enfo
 | **URL del video**                 | [https://www.youtube.com/watch?v=\_zyG4bD_Zr4](https://www.youtube.com/watch?v=_zyG4bD_Zr4) |
 | **Screenshot**                    | ![Entrevista Britner](./assets/C02/Entrevistas/Britner.png)                                 |
 
-##### Resumen Descriptivo de la Entrevista
+**Resumen Descriptivo de la Entrevista**
 
-###### Características Objetivas y Entorno
+**Características Objetivas y Entorno**
 
 Britner es creador de contenido enfocado principalmente en videojuegos. Produce gameplays y contenido relacionado con gaming, utilizando principalmente TikTok como uno de sus canales de publicación.
 
@@ -1183,7 +1146,7 @@ Cuenta con experiencia previa realizando colaboraciones, principalmente mediante
 
 Su perfil corresponde a un creador especializado en un nicho específico, por lo que necesita encontrar empresas y campañas relacionadas principalmente con videojuegos, tecnología y productos compatibles con su audiencia.
 
-###### Herramientas y Proceso Actual
+**Herramientas y Proceso Actual**
 
 Actualmente, las propuestas de colaboración suelen llegar mediante mensajes directos de Instagram o correo electrónico.
 
@@ -1198,7 +1161,7 @@ El proceso actual se basa en:
 - Verificación de las fechas de entrega y publicación.
 - Evaluación de la compensación y demás condiciones antes de aceptar.
 
-###### Problemas Detectados (Pain Points)
+**Problemas Detectados (Pain Points)**
 
 El entrevistado expone diferentes dificultades relacionadas con la claridad y cumplimiento de las condiciones:
 
@@ -1209,7 +1172,7 @@ El entrevistado expone diferentes dificultades relacionadas con la claridad y cu
 - **Dificultad para encontrar marcas compatibles:** No siempre resulta fácil encontrar marcas de videojuegos o tecnología interesadas en trabajar con creadores de su tamaño.
 - **Canales dispersos:** Las oportunidades pueden llegar mediante Instagram o correo electrónico, por lo que no existe un único espacio donde consultar todas las propuestas.
 
-###### Necesidades y Oportunidades
+**Necesidades y Oportunidades**
 
 Britner muestra interés en una plataforma que centralice las campañas disponibles y facilite encontrar oportunidades relacionadas con su contenido.
 
@@ -1225,7 +1188,7 @@ Valora positivamente una plataforma que le ofrezca:
 
 El entrevistado considera que disponer de todas las campañas en un solo lugar facilitaría considerablemente la búsqueda de oportunidades y reduciría la dependencia de diferentes canales de comunicación.
 
-###### Aspectos Subjetivos y Comportamiento
+**Aspectos Subjetivos y Comportamiento**
 
 Britner demuestra una orientación práctica al momento de evaluar una colaboración.
 
@@ -1235,7 +1198,7 @@ Los cambios posteriores al acuerdo representan una dificultad debido a que puede
 
 También muestra interés en recibir principalmente oportunidades relacionadas con su nicho, evitando campañas que no tengan relación con videojuegos, tecnología o su audiencia.
 
-###### Tecnología y Riesgos Percibidos
+**Tecnología y Riesgos Percibidos**
 
 Britner no identifica problemas importantes en la propuesta de utilizar una plataforma especializada para gestionar colaboraciones.
 
@@ -1249,7 +1212,7 @@ Para preferirla frente a Instagram, WhatsApp o correo electrónico, considera ne
 
 El principal riesgo percibido sería que la plataforma no cuente con suficientes campañas relevantes para su nicho.
 
-###### Validación del Arquetipo
+**Validación del Arquetipo**
 
 Los hallazgos validan el arquetipo del **Creador de Contenido de Nicho que busca campañas claras y compatibles con su audiencia**.
 
@@ -1264,7 +1227,7 @@ Esto respalda la necesidad de desarrollar funciones dentro de la plataforma enfo
 - **Compensaciones transparentes:** información clara sobre pagos o productos ofrecidos.
 - **Registro de condiciones:** conservación de los requisitos acordados para evitar cambios posteriores no previstos.
 
-##### Entrevista 3: Katrina Villarreal
+###### Entrevista 3: Katrina Villarreal
 
 | Campo                             | Detalle                                                                          |
 | --------------------------------- | -------------------------------------------------------------------------------- |
@@ -1278,15 +1241,15 @@ Esto respalda la necesidad de desarrollar funciones dentro de la plataforma enfo
 | **URL del video**                 | [https://youtu.be/hwh1Y0CnKpk](https://youtu.be/hwh1Y0CnKpk)                     |
 | **Screenshot**                    | ![Entrevista Katrina Villarreal](./assets/C02/Entrevistas/katrinaVillarreaL.png) |
 
-##### Resumen Descriptivo de la Entrevista
+**Resumen Descriptivo de la Entrevista**
 
-###### Características Objetivas y Entorno
+**Características Objetivas y Entorno**
 
 Katrina Villarreal tiene 19 años y se desempeña como creadora de contenido en redes sociales. Utiliza principalmente TikTok e Instagram y, dependiendo de la empresa con la que colabora, también Facebook. Su contenido se encuentra orientado principalmente al maquillaje, productos de cuidado personal, recomendaciones, rutinas personales y experiencias relacionadas con lugares o productos en tendencia.
 
 Se describe como una persona responsable al momento de desarrollar contenido para una empresa. Antes de realizar una colaboración procura escuchar y comprender lo que la marca espera para poder cumplir adecuadamente con los requerimientos planteados.
 
-###### Herramientas y Proceso Actual
+**Herramientas y Proceso Actual**
 
 Las propuestas de colaboración llegan principalmente mediante mensajes directos de Instagram. Algunas empresas también la contactan por correo electrónico, el cual se encuentra asociado a su perfil de TikTok, y en menor medida mediante mensajes dentro de TikTok.
 
@@ -1294,7 +1257,7 @@ Katrina cuenta con experiencia realizando colaboraciones tanto mediante intercam
 
 La información recibida antes de iniciar una colaboración varía dependiendo de la empresa. Algunas marcas especifican desde el inicio el producto, el contenido requerido, una fecha estimada de publicación y la compensación. Sin embargo, otras proporcionan inicialmente poca información, por lo que la creadora debe solicitar detalles adicionales antes de comprender completamente lo que la empresa espera.
 
-###### Problemas Detectados (Pain Points)
+**Problemas Detectados (Pain Points)**
 
 Uno de los principales problemas identificados es la modificación de los requisitos después de haber aceptado una colaboración. Katrina relató una experiencia en la que inicialmente debía realizar únicamente un video de un producto, pero posteriormente la empresa solicitó historias adicionales, el uso obligatorio de determinadas palabras y modificaciones al contenido previamente realizado. Esto generó incomodidad debido a que dichas condiciones no habían sido establecidas desde el comienzo.
 
@@ -1302,7 +1265,7 @@ También ha experimentado retrasos en los pagos, situación que la obligó a con
 
 Otra dificultad es encontrar empresas que realmente sean compatibles con su contenido y audiencia. Actualmente debe esperar a que las marcas la contacten o buscarlas por cuenta propia, sin tener certeza de cuáles se encuentran buscando creadores ni cuáles están dispuestas a trabajar con un perfil y audiencia como la suya. Además, recibe propuestas que no siempre se relacionan con el contenido que produce.
 
-###### Necesidades y Oportunidades
+**Necesidades y Oportunidades**
 
 Antes de aceptar una colaboración, Katrina considera indispensable conocer el producto o servicio que deberá promocionar, el tipo y cantidad de contenido requerido, las fechas de entrega y publicación, los elementos obligatorios que debe mencionar, el monto de la compensación y la fecha en la que se realizará el pago.
 
@@ -1310,19 +1273,19 @@ La entrevistada considera útil una plataforma que le permita visualizar campañ
 
 También manifestó interés en contar con filtros según el tipo de contenido que produce, de manera que pueda encontrar campañas relacionadas con su perfil y evitar propuestas poco relevantes.
 
-###### Aspectos Subjetivos y Comportamiento
+**Aspectos Subjetivos y Comportamiento**
 
 Katrina demuestra una actitud responsable y orientada al cumplimiento de los acuerdos establecidos con las empresas. Busca entender previamente las necesidades de la marca y considera importante disponer de información clara antes de comenzar una colaboración.
 
 También evidencia preocupación por mantener la calidad de su contenido. Los retrasos en la entrega de productos o los cambios de último momento representan un problema debido a que reducen el tiempo disponible para preparar adecuadamente las publicaciones.
 
-###### Tecnología y Riesgos Percibidos
+**Tecnología y Riesgos Percibidos**
 
 La creadora utiliza principalmente TikTok e Instagram como plataformas para publicar contenido y recibir oportunidades de colaboración. También utiliza el correo electrónico como medio de contacto con algunas empresas y ocasionalmente trabaja con Facebook dependiendo de las necesidades de la marca.
 
 Entre los riesgos percibidos se encuentran la falta de claridad en las condiciones de una colaboración, los cambios posteriores a la aceptación, los retrasos en los pagos y la incertidumbre respecto al cumplimiento de los acuerdos por parte de las empresas. Por ello, considera importante que una plataforma especializada incluya marcas confiables y brinde seguridad respecto a las condiciones y pagos de cada campaña.
 
-###### Validación del Arquetipo
+**Validación del Arquetipo**
 
 La entrevista valida la necesidad de una solución que centralice las oportunidades de colaboración entre creadores de contenido y empresas. Katrina manifestó que una plataforma de este tipo resultaría útil si permite visualizar campañas disponibles, revisar previamente requisitos, fechas y compensaciones, filtrar campañas según el tipo de contenido y trabajar con marcas confiables.
 
@@ -1947,7 +1910,7 @@ El mapa de empatía del creador de contenido se construyó a partir de los halla
 
 El equipo aplicó **Big Picture EventStorming** para representar visualmente el ciclo general de una colaboración entre una pyme y un creador de contenido. La sesión parte de los hallazgos de las entrevistas, User Personas, User Journey Maps y Empathy Maps de CollabPro. Los eventos se ordenan cronológicamente y se complementan con actores, acciones, reglas y puntos problemáticos del dominio.
 
-El flujo central que debe observarse en los post-its es: **Promotion need identified → Campaign objective defined → Creator discovered → Proposal exchanged → Agreement reached → Content published → Evidence submitted → Deliverable approved → Compensation released → Campaign evaluated**. También deben representarse los caminos alternativos: propuesta rechazada, colaboración cancelada, entregable rechazado, solicitud de revisión, disputa y compensación retrasada.
+El flujo central representado en los post-its es: **Promotion need identified → Campaign objective defined → Creator discovered → Proposal exchanged → Agreement reached → Content published → Evidence submitted → Deliverable approved → Compensation released → Campaign evaluated**. También se representan los caminos alternativos: propuesta rechazada, colaboración cancelada, entregable rechazado, solicitud de revisión, disputa y compensación retrasada.
 
 ![Big Picture Domain Events](./assets/C02/Needfinding/BigPicture/big-picture-collabpro-1.png)
 
@@ -4572,6 +4535,8 @@ Esta organización permite que cada Bounded Context evolucione de acuerdo con su
 
 _Nota. Elaboración propia._
 
+#### 2.5.3. Software Architecture Diagrams
+
 ##### 2.5.3.1. Software Architecture Context Level Diagrams
 
 El System Context Diagram presenta a CollabPro como el sistema central dentro del ecosistema.
@@ -5940,17 +5905,17 @@ Esta adaptación permite reutilizar la misma estructura de navegación mantenien
 
 ![Colors](./assets/C03/StyleGuidelines/navigation-system.png)
 
-### 3.1.3. Landing Page UI Design
+#### 3.1.3. Landing Page UI Design
 
 La página de presentación de CollabPro organiza la información según las decisiones que necesita tomar una persona antes de utilizar la plataforma. Primero comunica la propuesta de colaboración entre empresas y creadores, luego explica las funcionalidades y los planes, y finalmente ofrece un espacio de contacto y una presentación del equipo. Esta secuencia permite comprender el servicio antes de evaluar sus condiciones o realizar una consulta.
 
 La navegación global se concentra en una barra superior siempre visible, desde la cual se puede acceder directamente a cada sección. A su vez, la disposición del contenido propone un recorrido secuencial mediante el desplazamiento vertical, sin obligar al visitante a seguirlo. En escritorio se aprovecha el espacio para comparar información y relacionar textos con imágenes. En móvil se conserva el mismo orden de contenidos mediante una distribución en una sola columna.
 
-#### 3.1.3.1. Landing Page Wireframe
+##### 3.1.3.1. Landing Page Wireframe
 
 Los esquemas representan la estructura de la página antes de aplicar colores, fotografías y detalles del sistema de diseño. Los bloques grises permiten distinguir la jerarquía, la agrupación de contenidos y la ubicación de las acciones. Las imágenes y los videos se representan mediante cuadros con una X.
 
-##### Organización visual y heurísticas aplicadas
+###### Organización visual y heurísticas aplicadas
 
 **Patrón Z**
 
@@ -5969,7 +5934,7 @@ En los bloques con mayor cantidad de texto, especialmente en funcionalidades y p
 | Sobre nosotros  | La descripción del equipo se relaciona con un espacio de video y se limita a la información necesaria para presentar a sus integrantes y su propósito.                                                                                   | Diseño estético y minimalista                                                          |
 | Pie de página   | Los enlaces complementarios y la acción para volver al inicio permiten continuar la navegación sin recorrer nuevamente toda la página.                                                                                                   | Control y libertad del usuario y Flexibilidad y eficiencia de uso                      |
 
-##### Navegador de escritorio
+###### Navegador de escritorio
 
 La distribución en columnas permite relacionar textos e imágenes sin extender demasiado la lectura vertical. Las tarjetas de funcionalidades se agrupan en una fila y los planes se presentan en paralelo. La proximidad, los bordes y el espacio entre bloques permiten reconocer qué elementos pertenecen a un mismo grupo.
 
@@ -6001,7 +5966,7 @@ La composición prevista relaciona la presentación del equipo con el espacio �
 
 ![Esquema de pie de página para escritorio](./assets/C03/LandingPageUI/wireframes/desktop/06-Pie-de-pagina-desktop.png)
 
-##### Navegador móvil
+###### Navegador móvil
 
 En móvil, los contenidos se reorganizan en una sola columna. En inicio se presenta primero el mensaje, luego las acciones y finalmente la imagen. Las tarjetas, los pasos del proceso y los planes se apilan conservando su orden, mientras que las etiquetas del formulario permanecen sobre sus campos.
 
@@ -6031,13 +5996,13 @@ La composición Z de escritorio se adapta a un recorrido vertical. En los bloque
 
 ![Esquema de pie de página para móvil](./assets/C03/LandingPageUI/wireframes/mobile/06-Pie-de-pagina-mobile.png)
 
-#### 3.1.3.2. Landing Page Mock-up
+##### 3.1.3.2. Landing Page Mock-up
 
 Los prototipos visuales aplican el sistema de diseño de CollabPro sobre la estructura definida en los esquemas. El turquesa identifica las acciones principales y los estados activos, los fondos claros separan grupos de contenido y los textos oscuros favorecen la lectura. La tipografía Inter establece una jerarquía común entre títulos, descripciones y controles, con Roboto como alternativa.
 
 Los botones, las tarjetas de esquinas redondeadas y los iconos mantienen un lenguaje visual compartido con la aplicación móvil. Las fotografías muestran situaciones de colaboración y creación de contenido para relacionar la propuesta del servicio con actividades reconocibles.
 
-##### Aplicación del sistema de diseño y las heurísticas
+###### Aplicación del sistema de diseño y las heurísticas
 
 | Sección         | Aplicación visual e interacción                                                                                                                                                                                                                                                                                            | Heurísticas aplicadas                                                                                                                    |
 | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
@@ -6048,7 +6013,7 @@ Los botones, las tarjetas de esquinas redondeadas y los iconos mantienen un leng
 | Sobre nosotros  | El texto y la portada del video forman un grupo claramente delimitado. El símbolo de reproducción permite reconocer la función del recurso sin añadir instrucciones extensas.                                                                                                                                              | Diseño estético y minimalista y Reconocimiento en lugar de recuerdo                                                                      |
 | Pie de página   | El fondo oscuro diferencia el cierre de la página y agrupa los enlaces complementarios. Las acciones de descarga y regreso al inicio conservan símbolos y etiquetas reconocibles.                                                                                                                                          | Consistencia y estándares y Control y libertad del usuario                                                                               |
 
-##### Navegador de escritorio
+###### Navegador de escritorio
 
 **Inicio**
 
@@ -6074,7 +6039,7 @@ Los botones, las tarjetas de esquinas redondeadas y los iconos mantienen un leng
 
 ![Prototipo visual de pie de página para escritorio](./assets/C03/LandingPageUI/mockups/desktop/06-Pie-de-pagina-desktop.png)
 
-##### Navegador móvil
+###### Navegador móvil
 
 La versión móvil mantiene los colores, los iconos y las etiquetas de escritorio para que las acciones sigan siendo reconocibles. Los precios y beneficios conservan su posición dentro de cada tarjeta, lo que facilita compararlos durante el desplazamiento. Los controles se distribuyen con suficiente separación y los botones aprovechan el ancho disponible para facilitar su selección.
 
@@ -6102,17 +6067,17 @@ La versión móvil mantiene los colores, los iconos y las etiquetas de escritori
 
 ![Prototipo visual de pie de página para móvil](./assets/C03/LandingPageUI/mockups/mobile/06-Pie-de-pagina-mobile.png)
 
-##### Diseño inclusivo e interacciones
+###### Diseño inclusivo e interacciones
 
 La identificación de la sección activa combina color y subrayado para evitar que la orientación dependa únicamente del color. Los iconos se acompañan de etiquetas cuando es necesario explicar una acción y los campos del formulario mantienen sus nombres visibles. La selección persistente entre español e inglés, las descripciones alternativas de las imágenes y el foco visible durante la navegación por teclado amplían las posibilidades de uso.
 
 Las animaciones de entrada presentan la barra superior y los contenidos de forma progresiva. Cada bloque se anima únicamente la primera vez que aparece y se respeta la preferencia de movimiento reducido para mantener una experiencia cómoda.
 
-Los espacios “about the product” y “about the team” forman parte del diseño previsto y aparecen en los esquemas y prototipos visuales. Las portadas son ilustrativas y su incorporación al sitio queda pendiente de los enlaces definitivos.
+Los espacios “about the product” y “about the team” forman parte del diseño previsto y aparecen en los esquemas y prototipos visuales.
 
-### 3.1.4. Mobile Applications UX/UI Design
+#### 3.1.4. Mobile Applications UX/UI Design
 
-#### 3.1.4.1. Mobile Applications Wireframes
+##### 3.1.4.1. Mobile Applications Wireframes
 
 Se muestran la distribución del contenido y los controles de cada pantalla mediante textos negros y componentes en escala de grises.
 La información relacionada se reúne en tarjetas, mientras que los títulos y el espacio entre bloques permiten distinguir los grupos y reconocer su importancia.
@@ -6121,7 +6086,7 @@ Dentro de esta organización, los campos indican qué datos se solicitan y los b
 
 [Enlace de figma](https://www.figma.com/design/dWJkpGdFOOHLbDqiLJ9oj1/CollabPro?node-id=0-1&t=p3jf9OlwKmfJjX7y-1)
 
-##### Organización visual y heurísticas aplicadas
+###### Organización visual y heurísticas aplicadas
 
 **Patrón F**
 
@@ -6142,11 +6107,11 @@ El contenido se distribuye en una sola columna, desde el contexto de la pantalla
 | Detalle de colaboración                 | Seguimiento reúne los estados del acuerdo y la entrega. Próxima acción explica la tarea pendiente junto a su botón.                                                  | Visibilidad del estado del sistema y ayuda y documentación.               |
 | Perfiles y redes sociales               | Los datos se agrupan según el rol. Las redes muestran su estado y explican la autorización necesaria antes de vincular una cuenta.                                   | Reconocimiento en lugar de recuerdo y visibilidad del estado del sistema. |
 
-##### Diseño inclusivo
+###### Diseño inclusivo
 
 La interfaz combina iconos con etiquetas y presenta los estados mediante palabras para que las personas puedan comprender las opciones sin depender únicamente de símbolos o colores. Este criterio también se aplica a los formularios, donde las indicaciones relacionan cada campo con el dato solicitado. A su vez, los botones describen la acción disponible y mantienen una separación que facilita distinguirlos, favoreciendo la comprensión de usuarios con diferentes niveles de experiencia digital.
 
-##### Presentación y acceso
+###### Presentación y acceso
 
 **Presentación**
 
@@ -6188,7 +6153,7 @@ La interfaz combina iconos con etiquetas y presenta los estados mediante palabra
 
 ![Wireframe de recuperación del acceso](./assets/C03/MobileApplicationsUI/wireframes/10_Recuperar_Acceso.png)
 
-##### Espacio de empresa
+###### Espacio de empresa
 
 **Inicio de empresa**
 
@@ -6220,7 +6185,7 @@ Esta captura corresponde a la continuación del contenido de Inicio.
 
 ![Wireframe de condiciones de campaña](./assets/C03/MobileApplicationsUI/wireframes/17_Condiciones_de_Campana.png)
 
-##### Espacio de creador
+###### Espacio de creador
 
 **Inicio de creador**
 
@@ -6256,63 +6221,63 @@ Esta captura corresponde a la continuación del contenido de Inicio.
 
 ![Wireframe de redes sociales del creador](./assets/C03/MobileApplicationsUI/wireframes/25_Redes_Sociales_Creador.png)
 
-#### 3.1.4.2. Mobile Applications Wireflow Diagrams
+##### 3.1.4.2. Mobile Applications Wireflow Diagrams
 
-##### User Goal 1 - Configurar identidad comercial
+###### User Goal 1 - Configurar identidad comercial
 
 ![UG01](assets/C03/MobileApplicationsUI/Wireflow/Wireflow1-UG01.png)
 
-##### User Goal 2 - Crear y validar perfil profesional
+###### User Goal 2 - Crear y validar perfil profesional
 
 ![UG02](assets/C03/MobileApplicationsUI/Wireflow/Wireflow2-UG02.png)
 
-##### User Goal 3 - Acceder a la plataforma de forma segura
+###### User Goal 3 - Acceder a la plataforma de forma segura
 
 ![UG03](assets/C03/MobileApplicationsUI/Wireflow/Wireflow3-UG03.png)
 
-##### User Goal 4 - Publicar oportunidad de colaboración
+###### User Goal 4 - Publicar oportunidad de colaboración
 
 ![UG04](assets/C03/MobileApplicationsUI/Wireflow/Wireflow4-UG04.png)
 
-##### User Goal 5 - Encontrar y asegurar colaboraciones
+###### User Goal 5 - Encontrar y asegurar colaboraciones
 
 ![UG05](assets/C03/MobileApplicationsUI/Wireflow/Wireflow5-UG05.png)
 
-##### User Goal 6 - Contratar al creador ideal
+###### User Goal 6 - Contratar al creador ideal
 
 ![UG06](assets/C03/MobileApplicationsUI/Wireflow/Wireflow6-UG06.png)
 
-##### User Goal 7 - Demostrar trabajo y gestión financiera
+###### User Goal 7 - Demostrar trabajo y gestión financiera
 
 ![UG07](assets/C03/MobileApplicationsUI/Wireflow/Wireflow7-UG07.png)
 
-##### User Goal 8 - Controlar calidad del contenido
+###### User Goal 8 - Controlar calidad del contenido
 
 ![UG08](assets/C03/MobileApplicationsUI/Wireflow/Wireflow8-UG08.png)
 
-##### User Goal 9 - Resolver conflictos comerciales
+###### User Goal 9 - Resolver conflictos comerciales
 
 ![UG09](assets/C03/MobileApplicationsUI/Wireflow/Wireflow9-UG09.png)
 
-##### User Goal 10 - Configurar operaciones financieras
+###### User Goal 10 - Configurar operaciones financieras
 
 ![UG10](assets/C03/MobileApplicationsUI/Wireflow/Wireflow10-UG10.png)
 
-##### User Goal 11 - Desbloquear herramientas premium
+###### User Goal 11 - Desbloquear herramientas premium
 
 ![UG11](assets/C03/MobileApplicationsUI/Wireflow/Wireflow11-UG11.png)
 
-##### User Goal 12 - Evaluar el ROI y mantener historial
+###### User Goal 12 - Evaluar el ROI y mantener historial
 
 ![UG12](assets/C03/MobileApplicationsUI/Wireflow/Wireflow12-UG12.png)
 
-#### 3.1.4.3. Mobile Applications Mock-ups
+##### 3.1.4.3. Mobile Applications Mock-ups
 
 Los mockups presentan la apariencia visual de la aplicación al aplicar el sistema de diseño de CollabPro sobre la distribución definida en los wireframes. Los botones con relleno destacan las acciones principales y los botones con contorno identifican las alternativas. Este tratamiento se combina con tarjetas que agrupan la información de campañas, colaboraciones y perfiles, manteniendo una organización visual consistente entre pantallas.
 
 [Enlace del figma](https://www.figma.com/design/dWJkpGdFOOHLbDqiLJ9oj1/CollabPro?node-id=0-1&t=p3jf9OlwKmfJjX7y-1)
 
-##### Aplicación del sistema de diseño y las heurísticas
+###### Aplicación del sistema de diseño y las heurísticas
 
 | **Pantallas**                           | **Aplicación visual y propósito**                                                                                                                                           | **Heurísticas aplicadas**                                                     |
 | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
@@ -6325,11 +6290,11 @@ Los mockups presentan la apariencia visual de la aplicación al aplicar el siste
 | Detalle de colaboración                 | Los valores del seguimiento destacan frente a sus etiquetas. Entregar contenido y evidencia tiene mayor jerarquía que las consultas de compensación e incidencias.          | Visibilidad del estado del sistema y diseño estético y minimalista.           |
 | Perfiles y redes sociales               | Las etiquetas contextualizan los valores. Guardar perfil y Vincular Instagram destacan como acciones principales, y Sin vincular comunica el estado de la red.              | Consistencia y estándares y visibilidad del estado del sistema.               |
 
-##### Diseño inclusivo
+###### Diseño inclusivo
 
 Los textos oscuros sobre superficies claras y las diferencias de tamaño y peso favorecen la lectura. La navegación mantiene iconos con etiquetas y las condiciones se expresan mediante textos, fechas y valores. El color refuerza la información escrita. Las explicaciones breves y los controles separados conservan los criterios inclusivos de los esquemas.
 
-##### Presentación y acceso
+###### Presentación y acceso
 
 **Presentación**
 
@@ -6371,7 +6336,7 @@ Los textos oscuros sobre superficies claras y las diferencias de tamaño y peso 
 
 ![Mockup de recuperación del acceso](./assets/C03/MobileApplicationsUI/mockups/10_Recuperar_Acceso.png)
 
-##### Espacio de empresa
+###### Espacio de empresa
 
 **Inicio de empresa**
 
@@ -6403,7 +6368,7 @@ Esta captura corresponde a la continuación del contenido de Inicio.
 
 ![Mockup de condiciones de campaña](./assets/C03/MobileApplicationsUI/mockups/17_Condiciones_de_Campana.png)
 
-##### Espacio de creador
+###### Espacio de creador
 
 **Inicio de creador**
 
@@ -6439,66 +6404,66 @@ Esta captura corresponde a la continuación del contenido de Inicio.
 
 ![Mockup de redes sociales del creador](./assets/C03/MobileApplicationsUI/mockups/25_Redes_Sociales_Creador.png)
 
-#### 3.1.4.4. Mobile Applications User Flow Diagrams
+##### 3.1.4.4. Mobile Applications User Flow Diagrams
 
-##### User Goal 01 - Registrar la empresa y configurar el perfil para atraer creadores
+###### User Goal 01 - Registrar la empresa y configurar el perfil para atraer creadores
 
 ![UG01](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow01-UG01.png)
 
-##### User Goal 02 - Crear una cuenta, definir el nicho profesional y vincular redes sociales
+###### User Goal 02 - Crear una cuenta, definir el nicho profesional y vincular redes sociales
 
 ![UG02](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow02-UG02.png)
 
-##### User Goal 03 - Iniciar sesión o recuperar el acceso a la cuenta.
+###### User Goal 03 - Iniciar sesión o recuperar el acceso a la cuenta.
 
 ![UG03](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow03-UG03.png)
 
-##### User Goal 04 - Crear y publicar una campaña con condiciones y compensación definidas
+###### User Goal 04 - Crear y publicar una campaña con condiciones y compensación definidas
 
 ![UG04](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow04-UG04.png)
 
-##### User Goal 05 - Buscar campañas, revisar sus condiciones y postularse
+###### User Goal 05 - Buscar campañas, revisar sus condiciones y postularse
 
 ![UG05](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow05-UG05.png)
 
-##### User Goal 06 - Revisar postulantes, elegir un creador y formalizar la colaboración
+###### User Goal 06 - Revisar postulantes, elegir un creador y formalizar la colaboración
 
 ![UG06](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow06-UG06.png)
 
-##### User Goal 07 - Consultar una colaboración activa, entregar evidencias y consultar el estado de pago
+###### User Goal 07 - Consultar una colaboración activa, entregar evidencias y consultar el estado de pago
 
 ![UG07](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow07-UG07.png)
 
-##### User Goal 08 - Revisar y aprobar o rechazar los entregables enviados por el creador
+###### User Goal 08 - Revisar y aprobar o rechazar los entregables enviados por el creador
 
 ![UG08](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow08-UG08.png)
 
-##### User Goal 09 - Reportar un problema relacionado con una colaboración
+###### User Goal 09 - Reportar un problema relacionado con una colaboración
 
 ![UG09](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow09-UG09.png)
 
-##### User Goal 10 - Agregar y vincular un método de pago
+###### User Goal 10 - Agregar y vincular un método de pago
 
 ![UG10](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow10-UG10.png)
 
-##### User Goal 11 - Suscribirse a un plan de pago de CollabPro
+###### User Goal 11 - Suscribirse a un plan de pago de CollabPro
 
 ![UG011](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow11-UG11.png)
 
-##### User Goal 12 - Consultar el historial de campañas y sus resultados
+###### User Goal 12 - Consultar el historial de campañas y sus resultados
 
 ![UG12](./assets/C03/MobileApplicationsUI/UserFlow/UserFlow12-UG12.png)
 
-#### 3.1.4.5. Mobile Applications Prototyping
+##### 3.1.4.5. Mobile Applications Prototyping
 
-##### Pymes
+###### Pymes
 
 El prototipado de la App Pyme busca simular la experiencia de los representantes de pequeñas y medianas empresas al utilizar CollabPro.
 Mediante prototipos interactivos en Figma, se representan las principales pantallas, la navegación y las interacciones definidas en los User Flows, considerando tanto los recorridos esperados como los estados alternativos.
 ![Screenshot Prototyping](./assets/C03/MobileApplicationsUI/Prototyping/pymes.png)
 [Video del prototyping para pymes en CollabPro Figma](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221c803_upc_edu_pe/IQBQXGjIXGrmQ75axqsoKAByAQMhLumSaWrarDadO4NNQAw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=48mNJk)
 
-##### Creador
+###### Creador
 
 El prototipado de la App Creador tiene como objetivo simular la experiencia de los creadores de contenido dentro de CollabPro.
 A través de prototipos interactivos en Figma, se representan las pantallas, la navegación y las interacciones correspondientes a los User Flows, incluyendo los recorridos principales y sus alternativas.
@@ -6534,12 +6499,12 @@ Cada producto debe incluir un `README.md` con prerrequisitos, versiones requerid
 
 #### 4.1.2. Source Code Management
 
-| Producto                   | Repositorio en la organización `AppMoviles2026` | Contenido mínimo                                                                                                   |
-| :------------------------- | :---------------------------------------------- | :----------------------------------------------------------------------------------------------------------------- |
-| Landing page               | `collabpro-landing` (URL pendiente de creación) | Código HTML/CSS/JavaScript, assets optimizados e instrucciones de publicación.                                     |
-| RESTful Web Services       | `collabpro-api` (URL pendiente de creación)     | Proyecto Spring Boot, migraciones/configuración no secreta, pruebas unitarias y pruebas de integración/aceptación. |
-| Aplicación nativa Android  | `collabpro-android` (URL pendiente de creación) | Proyecto Kotlin/Android, pruebas y configuración de compilación.                                                   |
-| Aplicación multiplataforma | `collabpro-mobile` (URL pendiente de creación)  | Proyecto Flutter/Dart y pruebas para las plataformas acordadas.                                                    |
+| Producto                   | Repositorio en la organización `AppMoviles2026`                                          | Contenido mínimo                                                                                                   |
+| :------------------------- | :--------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------- |
+| Landing page               | [`website`](https://github.com/AppMoviles2026/website)                                   | Código HTML/CSS/JavaScript, assets optimizados e instrucciones de publicación.                                     |
+| RESTful Web Services       | [`platform`](https://github.com/AppMoviles2026/platform)                                 | Proyecto Spring Boot, migraciones/configuración no secreta, pruebas unitarias y pruebas de integración/aceptación. |
+| Aplicación nativa Android  | [`mobile-app`](https://github.com/AppMoviles2026/mobile-app)                             | Proyecto Kotlin/Android, pruebas y configuración de compilación.                                                   |
+| Aplicación multiplataforma | [`mobile-flutter-app`](https://github.com/AppMoviles2026/mobile-flutter-app)             | Proyecto Flutter/Dart y pruebas para las plataformas acordadas.                                                    |
 
 Se aplicará GitFlow de manera ligera en cada repositorio:
 
@@ -6576,9 +6541,9 @@ Se recomienda aplicar formato automático antes de integrar cambios y ejecutar v
 
 | Componente             | Destino de despliegue                                                                                                                | Configuración                                                                                                                                                                                                  |
 | :--------------------- | :----------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Landing page           | Hosting estático con HTTPS (GitHub Pages)                                                                                            | Compilar/minificar assets si corresponde, publicar solo desde `main` o una etiqueta de release, verificar rutas, formulario/enlaces y renderizado móvil. La decisión del proveedor queda pendiente.            |
+| Landing page           | Hosting estático con HTTPS en [GitHub Pages](https://appmoviles2026.github.io/website/)                                              | Compilar/minificar assets si corresponde, publicar desde `main` o una etiqueta de release y verificar rutas, enlaces y renderizado móvil. Otros proveedores de hosting estático (como Netlify o Cloudflare Pages) permanecen únicamente como alternativas futuras. |
 | RESTful Web Services   | Azure Virtual Machine (despliegue verificado para Sprint 1); Azure App Service permanece como alternativa propuesta                  | API disponible en `http://40.75.23.68:8081`. La ruta pública utiliza HTTP; para un entorno productivo se debe publicar detrás de HTTPS. La evidencia de Sprint Review registra el estado observado en la VM.   |
-| MySQL                  | Azure Database for MySQL (destino propuesto; ubicación del entorno desplegado pendiente de confirmar)                                | Crear esquema mediante migraciones versionadas, restringir red/usuarios, habilitar respaldos y separar credenciales por ambiente. Nunca exponer el puerto de base de datos a Internet público.                 |
+| MySQL                  | Azure Database for MySQL                               | Crear esquema mediante migraciones versionadas, restringir red/usuarios, habilitar respaldos y separar credenciales por ambiente. Nunca exponer el puerto de base de datos a Internet público.                 |
 | Apps Android y Flutter | Distribución de prueba mediante Firebase App Distribution o canal interno equivalente; publicación final según plataformas acordadas | Generar builds firmados desde pipeline/entorno controlado. Llaves de firma y credenciales de publicación se guardan fuera del repositorio. Probar instalación, permisos y URL del backend antes de distribuir. |
 
 ### 4.2. Landing Page & Mobile Application Implementation
@@ -6594,7 +6559,7 @@ Durante la planificación se revisaron los User Stories asignados al Sprint 1 y 
 | Sprint #                            | Sprint 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Sprint Planning Background**      | El Sprint 1 corresponde a la primera iteración de desarrollo de CollabPro. El equipo priorizó las primeras 18 User Stories del Product Backlog, incluyendo funcionalidades de la Landing Page y capacidades iniciales del backend correspondientes a identidad, perfiles, campañas y postulaciones.                                                                                                                                                                                                                                                                          |
-| **Date**                            | 2026-10-09                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| **Date**                            | Planificación previa al inicio de implementación (2026-09-28 / 2026-10-02); cierre y revisión documental TB1 el 2026-10-09                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | **Time**                            | 09:00 AM                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | **Location**                        | Microsoft Teams                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | **Prepared By**                     | Renzo Zamir Revilla Quispe                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
@@ -6660,6 +6625,14 @@ Trello: [https://trello.com/b/2D9IrqkO/collabpro-sprint-1](https://trello.com/b/
 | 1        | US-05         | Contacto con CollabPro                                          | T-05                | Implementar formulario de contacto                   | Implementar el formulario de contacto con los campos requeridos y sus respectivas validaciones.                                          |                  2 | Anhelo Rodrigo Rocca León         | Done   |
 | 1        | US-05         | Contacto con CollabPro                                          | T-06                | Implementar confirmación de contacto                 | Implementar una confirmación visual cuando una consulta sea enviada correctamente.                                                       |                  1 | Julio Frank Quispe Serrano        | Done   |
 | 1        | US-06         | Cambio de idioma                                                | T-07                | Implementar selector de idioma                       | Implementar el selector que permita visualizar la Landing Page en español o inglés.                                                      |                  2 | Fabio Cesar Vallejo Trujillo      | Done   |
+| 1        | US-11         | Inicio de sesión y recuperación de cuenta                       | T-21                | Implementar inicio de sesión                         | Implementar la autenticación de usuarios mediante sus credenciales de acceso.                                                            |                  3 | Anhelo Rodrigo Rocca León         | Done   |
+| 1        | US-11         | Inicio de sesión y recuperación de cuenta                       | T-22                | Implementar recuperación de cuenta                   | Implementar la solicitud de recuperación y restablecimiento de contraseña.                                                               |                  3 | Leonardo Rafael Garcia Villanueva | Done   |
+| 1        | US-13         | Gestión del perfil de creadores                                 | T-23                | Implementar consulta de perfil de creador            | Permitir obtener la información correspondiente al perfil del creador autenticado.                                                       |                  2 | Anhelo Rodrigo Rocca León         | Done   |
+| 1        | US-13         | Gestión del perfil de creadores                                 | T-24                | Implementar actualización de perfil de creador       | Permitir modificar la información disponible del perfil del creador.                                                                     |                  2 | Fabio Cesar Vallejo Trujillo      | Done   |
+| 1        | US-14         | Vinculación de redes sociales                                   | T-25                | Implementar autorización de red social               | Implementar el inicio del proceso de autorización para vincular una cuenta social.                                                       |                  3 | Anhelo Rodrigo Rocca León         | Done   |
+| 1        | US-14         | Vinculación de redes sociales                                   | T-26                | Procesar vinculación de red social                   | Procesar la respuesta de autorización y registrar las redes sociales vinculadas al perfil.                                               |                  3 | Leonardo Rafael Garcia Villanueva | Done   |
+| 1        | US-15         | Creación de campaña                                             | T-27                | Implementar creación de campaña                      | Implementar el registro de los datos generales requeridos para crear una campaña.                                                        |                  3 | Renzo Zamir Revilla Quispe        | Done   |
+| 1        | US-15         | Creación de campaña                                             | T-28                | Implementar publicación de campaña                   | Implementar la operación para publicar una campaña cuando cuente con la información requerida.                                           |                  2 | Renzo Zamir Revilla Quispe        | Done   |
 | 1        | US-11         | Inicio de sesión y recuperación de cuenta                       | T-21                | Implementar inicio de sesión                         | Implementar la autenticación de usuarios mediante sus credenciales de acceso.                                                            |                  3 | Anhelo Rodrigo Rocca León         | Done   |
 | 1        | US-11         | Inicio de sesión y recuperación de cuenta                       | T-22                | Implementar recuperación de cuenta                   | Implementar la solicitud de recuperación y restablecimiento de contraseña.                                                               |                  3 | Leonardo Rafael Garcia Villanueva | Done   |
 | 1        | US-13         | Gestión del perfil de creadores                                 | T-23                | Implementar consulta de perfil de creador            | Permitir obtener la información correspondiente al perfil del creador autenticado.                                                       |                  2 | Anhelo Rodrigo Rocca León         | Done   |
@@ -6806,7 +6779,7 @@ El backend REST de CollabPro se desplegó para la revisión del Sprint 1 en una 
 | Verificación registrada     | Swagger UI y OpenAPI disponibles con HTTP 200 el 9 de octubre de 2026 |
 | Transporte publicado        | HTTP en el endpoint proporcionado                                     |
 
-El repositorio del backend contiene un `Dockerfile` para construir la imagen de Spring Boot y `compose.yaml` para levantar localmente la API, MySQL y Mailpit. La URL pública confirma la disponibilidad de la API; por sí sola no identifica dónde se aloja MySQL ni confirma que la VM utilice exactamente el mismo archivo Compose. Por ello, las capturas de Azure deben mostrar la VM y su configuración efectiva, sin incluir secretos.
+El repositorio del backend contiene un `Dockerfile` para construir la imagen de Spring Boot y `compose.yaml` para levantar localmente la API, MySQL y Mailpit. La URL pública confirma la disponibilidad de la API; por sí sola no identifica dónde se aloja MySQL ni confirma que la VM utilice exactamente el mismo archivo Compose.
 
 La dirección de despliegue usa HTTP, según la URL proporcionada. Para un entorno productivo se recomienda publicar la API mediante HTTPS y un nombre de dominio. La arquitectura C4 de la sección 2.5.3.3 corresponde a la propuesta de despliegue elaborada durante AV1; esta evidencia documenta el estado operativo observado durante Sprint 1.
 
@@ -7395,8 +7368,8 @@ _Figura 24. Eventos recuperados desde la cronología de la colaboración de demo
 
 Durante el Sprint 3 se utilizaron los servicios REST correspondientes a Collaboration Management, Billing & Compensation Management y Performance & Attribution Management. La documentación se encuentra publicada mediante OpenAPI y puede consultarse desde Swagger UI.
 
-**Swagger UI:** `http://40.75.23.68:8081/swagger-ui/index.html`  
-**OpenAPI JSON:** `http://40.75.23.68:8081/v3/api-docs`
+**Swagger UI:** [http://40.75.23.68:8081/swagger-ui/index.html](http://40.75.23.68:8081/swagger-ui/index.html)<br>
+**OpenAPI JSON:** [http://40.75.23.68:8081/v3/api-docs](http://40.75.23.68:8081/v3/api-docs)
 
 Las principales capacidades utilizadas durante esta iteración son:
 
@@ -7450,7 +7423,7 @@ Durante el Sprint 3 el backend de CollabPro continúa desplegado en la máquina 
 | ----------------- | ------------------------------- |
 | Plataforma        | Microsoft Azure Virtual Machine |
 | Sistema operativo | Ubuntu Server 24.04 LTS         |
-| URL base          | `http://40.75.23.68:8081`       |
+| URL base          | [http://40.75.23.68:8081](http://40.75.23.68:8081) |
 | Rama desplegada   | `develop`                       |
 | Backend           | Spring Boot                     |
 | Puerto            | `8081`                          |
@@ -7922,17 +7895,16 @@ Si bien la solución actual está orientada al uso móvil, esta observación evi
 
 Evaluar el desarrollo futuro de una versión web responsive que permita ejecutar las principales funcionalidades empresariales desde un navegador, manteniendo la aplicación móvil como canal principal.
 
-
 **Contraste preliminar de las hipótesis Lean UX**
 
 Los resultados obtenidos durante las entrevistas de validación se contrastaron con las cuatro hipótesis establecidas en la sección 1.2.2.3. El análisis diferencia las observaciones cualitativas recopiladas durante las demostraciones de los indicadores cuantitativos que deberán comprobarse durante la utilización continua de CollabPro.
 
-| Hipótesis | Evidencia preliminar obtenida | Medición pendiente | Estado |
-| --- | --- | --- | --- |
-| H1 - Autonomía y eficiencia en la gestión de campañas. | Frank Loayza destacó la organización de la aplicación y consideró que la secuencia de creación y administración de campañas resultaba lógica y fácil de comprender. | Comprobar que al menos el 70% de las empresas configure una campaña sin asistencia durante las primeras 4 semanas. Comparar los tiempos de configuración mediante CollabPro y los métodos tradicionales. | Pendiente de validación cuantitativa. |
-| H2 - Claridad de las condiciones de colaboración. | Britner consideró sencillo el proceso de exploración y postulación a campañas. Sin embargo, presentó dificultades para localizar inicialmente las fechas, requisitos y compensaciones, requiriendo la intervención del entrevistador. | Comprobar que al menos el 75% de los creadores postulantes revise y acepte las condiciones antes de iniciar una colaboración durante las primeras 4 semanas. Evaluar adicionalmente su comprensión de las condiciones. | Evidencia cualitativa parcial. Pendiente de validación cuantitativa. |
-| H3 - Confianza y validación de entregables. | Durante las demostraciones se presentaron funcionalidades relacionadas con el seguimiento de colaboraciones, entregables y compensaciones. No se documentaron colaboraciones comerciales reales finalizadas mediante este proceso durante las entrevistas. | Comprobar que al menos el 80% de las colaboraciones finalizadas utilice correctamente el proceso de validación antes de liberar la compensación durante los primeros 3 meses. Evaluar la percepción de confianza de las empresas. | Pendiente de validación operativa y cuantitativa. |
-| H4 - Utilidad de los indicadores de interacción y evidencias centralizadas. | Las entrevistas de descubrimiento identificaron interés empresarial en disponer de información centralizada sobre el desempeño de las colaboraciones. Sin embargo, las entrevistas de validación no registraron consultas al reporte después de finalizar campañas comerciales reales ni evaluaron la capacidad de los usuarios para identificar la procedencia de los indicadores y distinguir las métricas automáticas de las evidencias manuales. | Comprobar que al menos el 70% de las empresas activas consulte el reporte de métricas después de finalizar una campaña y pueda identificar la procedencia de los indicadores y distinguir las métricas automáticas de las evidencias manuales durante los primeros 3 meses. Evaluar adicionalmente la utilidad percibida de esta información. | Pendiente de validación cuantitativa. |
+| Hipótesis                                                                   | Evidencia preliminar obtenida                                                                                                                                                                                                                                                                                                                                                                                                                        | Medición pendiente                                                                                                                                                                                                                                                                                                                            | Estado                                                               |
+| --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| H1 - Autonomía y eficiencia en la gestión de campañas.                      | Frank Loayza destacó la organización de la aplicación y consideró que la secuencia de creación y administración de campañas resultaba lógica y fácil de comprender.                                                                                                                                                                                                                                                                                  | Comprobar que al menos el 70% de las empresas configure una campaña sin asistencia durante las primeras 4 semanas. Comparar los tiempos de configuración mediante CollabPro y los métodos tradicionales.                                                                                                                                      | Pendiente de validación cuantitativa.                                |
+| H2 - Claridad de las condiciones de colaboración.                           | Britner consideró sencillo el proceso de exploración y postulación a campañas. Sin embargo, presentó dificultades para localizar inicialmente las fechas, requisitos y compensaciones, requiriendo la intervención del entrevistador.                                                                                                                                                                                                                | Comprobar que al menos el 75% de los creadores postulantes revise y acepte las condiciones antes de iniciar una colaboración durante las primeras 4 semanas. Evaluar adicionalmente su comprensión de las condiciones.                                                                                                                        | Evidencia cualitativa parcial. Pendiente de validación cuantitativa. |
+| H3 - Confianza y validación de entregables.                                 | Durante las demostraciones se presentaron funcionalidades relacionadas con el seguimiento de colaboraciones, entregables y compensaciones. No se documentaron colaboraciones comerciales reales finalizadas mediante este proceso durante las entrevistas.                                                                                                                                                                                           | Comprobar que al menos el 80% de las colaboraciones finalizadas utilice correctamente el proceso de validación antes de liberar la compensación durante los primeros 3 meses. Evaluar la percepción de confianza de las empresas.                                                                                                             | Pendiente de validación operativa y cuantitativa.                    |
+| H4 - Utilidad de los indicadores de interacción y evidencias centralizadas. | Las entrevistas de descubrimiento identificaron interés empresarial en disponer de información centralizada sobre el desempeño de las colaboraciones. Sin embargo, las entrevistas de validación no registraron consultas al reporte después de finalizar campañas comerciales reales ni evaluaron la capacidad de los usuarios para identificar la procedencia de los indicadores y distinguir las métricas automáticas de las evidencias manuales. | Comprobar que al menos el 70% de las empresas activas consulte el reporte de métricas después de finalizar una campaña y pueda identificar la procedencia de los indicadores y distinguir las métricas automáticas de las evidencias manuales durante los primeros 3 meses. Evaluar adicionalmente la utilidad percibida de esta información. | Pendiente de validación cuantitativa.                                |
 
 **Plan de medición y seguimiento de las hipótesis**
 
@@ -7940,21 +7912,21 @@ Para comprobar las hipótesis establecidas se propone realizar una etapa posteri
 
 Durante esta etapa se deberán registrar las acciones realizadas por los participantes, los resultados de las tareas y los eventos relacionados con cada indicador.
 
-| Hipótesis | Datos que se deberán registrar | Fuente de información propuesta |
-| --- | --- | --- |
-| H1 | Identificador de empresa, fecha de inicio de uso, inicio y finalización de la configuración de campañas, tiempo empleado, solicitudes de asistencia y dudas durante el proceso. | Registros de actividad, fichas de observación y pruebas comparativas. |
-| H2 | Identificador del creador, campaña consultada, fecha de revisión de condiciones, postulación, aceptación del acuerdo, inicio de colaboración y resultado de la evaluación de comprensión. | Registros de navegación, postulaciones, acuerdos y fichas de evaluación. |
-| H3 | Identificador de colaboración, estado de entregables, fecha de aprobación, estado de compensación, fecha de liberación y percepción de confianza. | Historial de colaboraciones, entregables, compensaciones y encuestas a empresas. |
-| H4 | Identificador de empresa, estado de actividad, campaña finalizada, fecha de finalización, consultas posteriores al reporte, fuente y periodo de los indicadores, tipo de evidencia, resultado de la evaluación de comprensión y utilidad percibida de la información. | Registros de campañas, actividad del reporte de métricas, registros de evidencias, fichas de evaluación y encuestas a empresas. |
+| Hipótesis | Datos que se deberán registrar                                                                                                                                                                                                                                        | Fuente de información propuesta                                                                                                 |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| H1        | Identificador de empresa, fecha de inicio de uso, inicio y finalización de la configuración de campañas, tiempo empleado, solicitudes de asistencia y dudas durante el proceso.                                                                                       | Registros de actividad, fichas de observación y pruebas comparativas.                                                           |
+| H2        | Identificador del creador, campaña consultada, fecha de revisión de condiciones, postulación, aceptación del acuerdo, inicio de colaboración y resultado de la evaluación de comprensión.                                                                             | Registros de navegación, postulaciones, acuerdos y fichas de evaluación.                                                        |
+| H3        | Identificador de colaboración, estado de entregables, fecha de aprobación, estado de compensación, fecha de liberación y percepción de confianza.                                                                                                                     | Historial de colaboraciones, entregables, compensaciones y encuestas a empresas.                                                |
+| H4        | Identificador de empresa, estado de actividad, campaña finalizada, fecha de finalización, consultas posteriores al reporte, fuente y periodo de los indicadores, tipo de evidencia, resultado de la evaluación de comprensión y utilidad percibida de la información. | Registros de campañas, actividad del reporte de métricas, registros de evidencias, fichas de evaluación y encuestas a empresas. |
 
 **Criterios de cálculo de los indicadores**
 
-| Hipótesis | Cálculo del indicador | Meta | Periodo |
-| --- | --- | --- | --- |
-| H1 | (Número de empresas que completaron la configuración de una campaña sin asistencia / Total de empresas participantes que utilizaron CollabPro) x 100 | >= 70% | Primeras 4 semanas de uso. |
-| H2 | (Número de creadores postulantes que revisaron y aceptaron las condiciones antes de iniciar una colaboración / Total de creadores postulantes durante el periodo de evaluación) x 100 | >= 75% | Primeras 4 semanas de uso. |
-| H3 | (Número de colaboraciones finalizadas con entregables validados antes de liberar la compensación / Total de colaboraciones finalizadas durante el periodo de evaluación) x 100 | >= 80% | Primeros 3 meses de operación. |
-| H4 | (Número de empresas activas que consultaron el reporte después de finalizar una campaña, identificaron correctamente la procedencia de los indicadores y distinguieron las métricas automáticas de las evidencias manuales / Total de empresas activas durante el periodo de evaluación) x 100 | >= 70% | Primeros 3 meses de uso. |
+| Hipótesis | Cálculo del indicador                                                                                                                                                                                                                                                                          | Meta   | Periodo                        |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------------------------------ |
+| H1        | (Número de empresas que completaron la configuración de una campaña sin asistencia / Total de empresas participantes que utilizaron CollabPro) x 100                                                                                                                                           | >= 70% | Primeras 4 semanas de uso.     |
+| H2        | (Número de creadores postulantes que revisaron y aceptaron las condiciones antes de iniciar una colaboración / Total de creadores postulantes durante el periodo de evaluación) x 100                                                                                                          | >= 75% | Primeras 4 semanas de uso.     |
+| H3        | (Número de colaboraciones finalizadas con entregables validados antes de liberar la compensación / Total de colaboraciones finalizadas durante el periodo de evaluación) x 100                                                                                                                 | >= 80% | Primeros 3 meses de operación. |
+| H4        | (Número de empresas activas que consultaron el reporte después de finalizar una campaña, identificaron correctamente la procedencia de los indicadores y distinguieron las métricas automáticas de las evidencias manuales / Total de empresas activas durante el periodo de evaluación) x 100 | >= 70% | Primeros 3 meses de uso.       |
 
 Para evitar duplicidades, los indicadores correspondientes a empresas y creadores deberán calcularse considerando participantes únicos. Asimismo, antes de iniciar la medición se deberá establecer el criterio de empresa activa, las características de la muestra y las condiciones necesarias para considerar una tarea correctamente finalizada.
 
@@ -7992,12 +7964,12 @@ La consulta del reporte y la comprensión de la información permitirán evaluar
 
 **Estado de validación de los indicadores**
 
-| Hipótesis | Meta establecida | Resultado cuantitativo obtenido | Estado |
-| --- | --- | --- | --- |
-| H1 | 70% | No medido. | Pendiente. |
-| H2 | 75% | No medido. | Pendiente. |
-| H3 | 80% | No medido. | Pendiente. |
-| H4 | 70% | No medido. | Pendiente. |
+| Hipótesis | Meta establecida | Resultado cuantitativo obtenido | Estado     |
+| --------- | ---------------- | ------------------------------- | ---------- |
+| H1        | 70%              | No medido.                      | Pendiente. |
+| H2        | 75%              | No medido.                      | Pendiente. |
+| H3        | 80%              | No medido.                      | Pendiente. |
+| H4        | 70%              | No medido.                      | Pendiente. |
 
 Los mecanismos de registro y medición descritos corresponden a una propuesta para una etapa posterior de validación. Su presentación no implica que los registros necesarios ya se encuentren implementados ni que los porcentajes establecidos hayan sido alcanzados.
 
@@ -8078,7 +8050,7 @@ El video incluye los testimonios de cada miembro del equipo ante la cámara, don
 | Testimonio de Julio Quispe    |  01:02 | 01:50 | • Fortaleció sus conocimientos sobre metodologías de diseño centradas en el usuario y su aplicación en la elaboración de propuestas de software.<br>• Desarrolló su capacidad para comprobar el correcto funcionamiento de las funcionalidades, considerando errores, situaciones límite y criterios de aceptación.<br>• Comprendió que las necesidades de los usuarios deben investigarse y validarse continuamente, en lugar de basarse únicamente en suposiciones iniciales.                |
 | Testimonio de Anhelo Rocca    |  01:50 | 02:34 | • Amplió sus conocimientos sobre arquitectura de software, comprendiendo cómo representar la estructura de un sistema desde diferentes niveles de detalle.<br>• Fortaleció sus habilidades para diseñar interfaces y formularios que faciliten la interacción de los usuarios con la aplicación.<br>• Reconoció la necesidad de seguir validando las interfaces con usuarios y mejorar aspectos como accesibilidad, tiempos de carga y manejo de errores.                                      |
 | Testimonio de Leonardo Garcia |  02:34 | 03:31 | • Mejoró su capacidad para especificar requisitos mediante historias de usuario claras, precisas y con menor posibilidad de interpretaciones ambiguas.<br>• Amplió sus conocimientos sobre mecanismos de autenticación y autorización, comprendiendo las consideraciones de seguridad relacionadas con el acceso a las cuentas.<br>• Reconoció la importancia de seguir aprendiendo sobre la organización y priorización de requisitos para orientar adecuadamente el desarrollo del proyecto. |
-| Testimonio de Fabio Vallejo   |  03:31 | 04:26 | • Desarrolló habilidades para comprender las necesidades y dificultades de los usuarios mediante técnicas de investigación y análisis de experiencia de usuario.<br>• Fortaleció su capacidad para adaptar las interfaces a distintos dispositivos, manteniendo una experiencia de uso coherente.<br>• Identificó la necesidad de profundizar en accesibilidad e integración con los servicios del sistema para ofrecer interfaces funcionales y fáciles de utilizar.                          |
+| Testimonio de Fabio Vallejo   |  03:31 | 04:25 | • Desarrolló habilidades para comprender las necesidades y dificultades de los usuarios mediante técnicas de investigación y análisis de experiencia de usuario.<br>• Fortaleció su capacidad para adaptar las interfaces a distintos dispositivos, manteniendo una experiencia de uso coherente.<br>• Identificó la necesidad de profundizar en accesibilidad e integración con los servicios del sistema para ofrecer interfaces funcionales y fáciles de utilizar.                          |
 
 | Evidencia         | Detalle                                                                                                                                                                  |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -8125,6 +8097,7 @@ El video incluye los testimonios de cada miembro del equipo ante la cámara, don
 
 - **Tablero general del proyecto en Trello:** <https://trello.com/b/X1Cgxi0s/collabpro>
 - **Tablero del Sprint 1 en Trello:** <https://trello.com/b/2D9IrqkO/collabpro-sprint-1>
+- **Tablero del Sprint 2 en Trello:** <https://trello.com/b/ya1jsqLp/collabpro-sprint-2>
 - **Diseño y prototipos en Figma:** <https://www.figma.com/design/dWJkpGdFOOHLbDqiLJ9oj1/CollabPro?node-id=0-1&t=p3jf9OlwKmfJjX7y-1>
 - **Big Picture EventStorming en Miro:** <https://miro.com/app/board/uXjVHl9jh_M=/?share_link_id=159650084488>
 
