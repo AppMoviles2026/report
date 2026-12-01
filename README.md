@@ -78,7 +78,7 @@ Durante la elaboración de la entrega AV2, el equipo CollabTech terminó el Spri
 
 Durante la entrega TB2, el equipo CollabTech continuó trabajando colaborativamente mediante GitHub, completando la documentación del Sprint 3, las evidencias de implementación, integración y despliegue de la aplicación móvil, así como la actualización de los videos About-the-Product y About-the-Team. Asimismo, se realizaron correcciones en el contenido de los capítulos anteriores y se actualizaron las secciones correspondientes a la última entrega, procurando mantener la coherencia entre la documentación y la solución implementada. Los aportes individuales se integraron en el repositorio principal del informe.
 
-![Collab Github tb2](./assets/C02/Collab/tb2-project-report-insights.png)
+![Collab Github tb2](./assets/C02/Collab/TB2-project-report-insights.png)
 
 <div style="page-break-after: always;"></div>
 
