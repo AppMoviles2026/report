@@ -514,13 +514,13 @@ La problemática resulta especialmente relevante en mercados urbanos como Lima M
 
 El problema se manifiesta durante todo el ciclo de una colaboración entre una empresa y un creador. Comienza cuando la empresa busca un creador adecuado, continúa durante la negociación de las condiciones y se hace más evidente durante la ejecución de la campaña, cuando deben verificarse los entregables y el cumplimiento de los acuerdos.
 
-También se presenta después de la publicación del contenido, cuando la empresa necesita determinar si la colaboración generó resultados suficientes para justificar la inversión realizada.
+También se presenta después de la publicación del contenido, cuando la empresa necesita consultar los indicadores de interacción disponibles y las evidencias registradas para conocer la actividad generada por la colaboración y evaluar su desempeño.
 
 **Why (¿Por qué es un problema?)**
 
 La informalidad de las colaboraciones genera incertidumbre tanto para las empresas como para los creadores.
 
-Las empresas pueden invertir recursos económicos o productos sin tener mecanismos adecuados para garantizar que el contenido entregado cumpla con los requisitos definidos. Además, la ausencia de métricas centralizadas dificulta comparar campañas y determinar cuáles colaboraciones generan mejores resultados.
+Las empresas pueden invertir recursos económicos o productos sin tener mecanismos adecuados para garantizar que el contenido entregado cumpla con los requisitos definidos. Además, la ausencia de métricas centralizadas y evidencias organizadas dificulta comparar el desempeño de las campañas y dar seguimiento a los resultados comerciales reportados.
 
 Los creadores, por su parte, pueden recibir instrucciones ambiguas, modificaciones de última hora o enfrentar incertidumbre respecto a cuándo y bajo qué condiciones recibirán su compensación.
 
@@ -530,15 +530,15 @@ Esta situación reduce la confianza entre ambas partes y limita la posibilidad d
 
 La problemática se manifiesta mediante conversaciones dispersas por mensajes directos, acuerdos informales o verbales, ausencia de contratos formales, entregables poco definidos, retrasos en las publicaciones y dificultades para auditar el cumplimiento comercial. De acuerdo con el Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (INDECOPI, 2024), una parte significativa de las colaboraciones comerciales locales se realiza bajo modalidades como canjes, envíos de productos o acuerdos verbales sin contratos integrales que precisen los deberes de las partes, tales como el control editorial, la acreditación de testimonios auténticos o el cumplimiento de las normas de autenticidad publicitaria.
 
-Asimismo, las empresas suelen tener que recopilar manualmente información de las publicaciones para analizar métricas como alcance, visualizaciones e interacciones, dificultando la evaluación objetiva del rendimiento de cada campaña.
+Asimismo, las empresas suelen tener que recopilar manualmente información de las publicaciones para analizar indicadores como visualizaciones e interacciones, dificultando el seguimiento y la comparación del desempeño de cada campaña. También pueden carecer de mecanismos para organizar evidencias comerciales y distinguir los datos obtenidos directamente de las redes sociales de aquellos registrados o declarados por los participantes.
 
 **How much (¿Cuál es la magnitud?)**
 
 La relevancia de esta problemática se sustenta en el acelerado crecimiento del ecosistema publicitario digital en el Perú. De acuerdo con el Informe de Inversión Publicitaria Digital 2024 elaborado por IAB Perú y PwC (2024), el gasto publicitario digital en el país alcanzó los 296 millones de dólares en 2024, consolidando una trayectoria de expansión continua desde los 140 millones reportados en 2020.
 
-Sin embargo, a pesar de este importante flujo de capital, las micro, pequeñas y medianas empresas enfrentan serias limitaciones para profesionalizar su participación dentro del ecosistema digital. Si bien las redes sociales representan el canal de entrada más accesible frente a los altos costos de los medios tradicionales, la gestión de colaboraciones con creadores de contenido se mantiene atomizada. La falta de herramientas estructuradas para pactar compensaciones, supervisar entregables bajo estándares regulatorios vigentes y auditar el retorno sobre la inversión frena la capacidad de las pymes para escalar estas estrategias de micro-marketing de manera predecible y formal.
+Sin embargo, a pesar de este importante flujo de capital, las micro, pequeñas y medianas empresas enfrentan serias limitaciones para profesionalizar su participación dentro del ecosistema digital. Si bien las redes sociales representan el canal de entrada más accesible frente a los altos costos de los medios tradicionales, la gestión de colaboraciones con creadores de contenido se mantiene atomizada. La falta de herramientas estructuradas para pactar compensaciones, supervisar entregables bajo estándares regulatorios vigentes y realizar un seguimiento organizado de los indicadores de interacción y las evidencias comerciales dificulta evaluar el desempeño de estas estrategias y mejorar su gestión.
 
-En este contexto, existe una oportunidad para desarrollar una plataforma especializada que permita estructurar las colaboraciones entre empresas y creadores, reduciendo la informalidad y facilitando la medición de los resultados obtenidos.
+En este contexto, existe una oportunidad para desarrollar una plataforma especializada que permita estructurar las colaboraciones entre empresas y creadores, reduciendo la informalidad y facilitando el seguimiento de los indicadores y resultados documentados de cada campaña.
 
 **Figura 1** Evolución de la inversión en publicidad digital en el Perú (2014-2024)
 
@@ -550,7 +550,7 @@ _Nota._ Adaptado de Informe de Inversión Publicitaria Digital 2024 (p. 2), por 
 
 ##### 1.2.2.1. Lean UX Problem Statements
 
-Las pequeñas y medianas empresas necesitan utilizar las redes sociales para promocionar sus productos y servicios, pero muchas colaboraciones con creadores de contenido se gestionan mediante mensajes directos de Instagram, WhatsApp y otros canales informales. En este contexto, las empresas enfrentan dificultades para definir acuerdos claros, verificar los entregables, controlar los plazos y medir el retorno de inversión de sus campañas.
+Las pequeñas y medianas empresas necesitan utilizar las redes sociales para promocionar sus productos y servicios, pero muchas colaboraciones con creadores de contenido se gestionan mediante mensajes directos de Instagram, WhatsApp y otros canales informales. En este contexto, las empresas enfrentan dificultades para definir acuerdos claros, verificar los entregables, controlar los plazos y realizar un seguimiento organizado de los indicadores de interacción y las evidencias comerciales de sus campañas.
 
 Al mismo tiempo, los creadores de contenido reciben propuestas poco estructuradas y pueden enfrentar incertidumbre respecto a los requisitos de la colaboración y la compensación correspondiente.
 
@@ -558,7 +558,7 @@ Hemos observado un factor crítico que afecta a este ecosistema: las empresas ne
 
 Estas necesidades son interdependientes, ya que una empresa requiere confianza en el cumplimiento de los entregables y el creador requiere confianza en que las condiciones acordadas serán respetadas.
 
-**¿Cómo podemos desarrollar una plataforma que permita a las pymes gestionar campañas con creadores de forma estructurada, mientras proporciona a los creadores condiciones claras de colaboración y un mecanismo confiable para recibir su compensación?**
+**¿Cómo podemos desarrollar una plataforma que permita a las pymes gestionar campañas con creadores de forma estructurada, consultar indicadores de interacción y evidencias de sus resultados, mientras proporciona a los creadores condiciones claras de colaboración y un mecanismo confiable para recibir su compensación?**
 
 ##### 1.2.2.2. Lean UX Assumptions
 
@@ -566,15 +566,15 @@ Estas necesidades son interdependientes, ya que una empresa requiere confianza e
 
 - Creemos que existe una necesidad de profesionalizar las colaboraciones entre pymes y creadores de contenido, debido a que actualmente gran parte del proceso se realiza mediante canales informales.
 
-- Creemos que las pymes estarán dispuestas a utilizar CollabPro si pueden publicar campañas estructuradas, definir requisitos específicos y acceder posteriormente a métricas que les permitan evaluar el rendimiento de sus colaboraciones.
+- Creemos que las pymes estarán dispuestas a utilizar CollabPro si pueden publicar campañas estructuradas, definir requisitos específicos y acceder posteriormente a indicadores de interacción y evidencias que les permitan realizar un seguimiento del desempeño de sus colaboraciones.
 
 - Creemos que los creadores de contenido utilizarán CollabPro si pueden encontrar campañas relevantes, conocer claramente los requisitos antes de postular y contar con mayor seguridad respecto a las condiciones de compensación.
 
 - Creemos que un sistema de validación de entregables y liberación de la compensación después del cumplimiento de las condiciones acordadas aumentará la confianza entre empresas y creadores.
 
-- Creemos que el modelo SaaS mediante suscripción mensual será atractivo para las empresas si el costo de la plataforma es compensado por el ahorro de tiempo, la reducción de errores y la posibilidad de medir el rendimiento de sus campañas.
+- Creemos que el modelo SaaS mediante suscripción mensual será atractivo para las empresas si el costo de la plataforma es compensado por el ahorro de tiempo, la reducción de errores y la posibilidad de organizar y consultar información sobre el desempeño de sus campañas.
 
-- Creemos que CollabPro puede diferenciarse de los canales tradicionales de colaboración al centralizar en una sola plataforma la publicación de campañas, postulación de creadores, gestión de entregables y seguimiento de métricas.
+- Creemos que CollabPro puede diferenciarse de los canales tradicionales de colaboración al centralizar en una sola plataforma la publicación de campañas, postulación de creadores, gestión de entregables, seguimiento de indicadores de interacción y registro de evidencias comerciales.
 
 - Sabremos que estamos equivocados si las empresas abandonan la plataforma durante los primeros 60 días porque consideran que gestionar sus campañas mediante CollabPro no aporta suficiente valor frente a continuar utilizando Instagram, WhatsApp u otros canales tradicionales.
 
@@ -592,21 +592,21 @@ Estas necesidades son interdependientes, ya que una empresa requiere confianza e
 
 - **¿Qué problemas resuelve?**
 
-  Reduce la informalidad en las colaboraciones, centraliza la comunicación y las condiciones de las campañas, estructura los entregables, facilita la validación del contenido y permite a las empresas consultar métricas para evaluar el rendimiento de sus colaboraciones.
+  Reduce la informalidad en las colaboraciones, centraliza la comunicación y las condiciones de las campañas, estructura los entregables, facilita la validación del contenido y permite a las empresas consultar indicadores de interacción y evidencias comerciales para realizar un seguimiento del desempeño de sus colaboraciones.
 
 - **¿Cuándo y cómo es usado?**
 
-  Las empresas utilizan CollabPro cuando necesitan crear y administrar campañas con creadores, revisar postulaciones, establecer condiciones y analizar los resultados obtenidos.
+  Las empresas utilizan CollabPro cuando necesitan crear y administrar campañas con creadores, revisar postulaciones, establecer condiciones y consultar los indicadores y evidencias disponibles después de la ejecución de sus campañas.
 
   Los creadores utilizan la plataforma para descubrir campañas, revisar sus requisitos, postular, entregar el contenido solicitado y verificar el estado de sus colaboraciones.
 
 - **¿Qué características son importantes?**
 
-  Publicación de campañas estructuradas, definición de objetivos y entregables, postulación de creadores, gestión de compensaciones, validación de publicaciones, seguimiento de campañas y visualización de métricas de rendimiento.
+  Publicación de campañas estructuradas, definición de objetivos y entregables, postulación de creadores, gestión de compensaciones, validación de publicaciones, seguimiento de campañas, visualización de indicadores de interacción y registro de evidencias comerciales.
 
 - **¿Cómo debe verse y comportarse?**
 
-  La plataforma debe presentar una interfaz limpia, profesional, responsiva, rápida y accesible (a11y), con una navegación intuitiva para usuarios con diferentes niveles de familiaridad tecnológica. Asimismo, debe proporcionar información clara sobre el estado de cada campaña, sus entregables y las acciones pendientes.
+  La plataforma debe presentar una interfaz limpia, profesional, responsiva, rápida y accesible (a11y), con una navegación intuitiva para usuarios con diferentes niveles de familiaridad tecnológica. Asimismo, debe proporcionar información clara sobre el estado de cada campaña, sus entregables, las acciones pendientes y los indicadores disponibles, identificando su fuente y periodo.
 
 ##### 1.2.2.3. Lean UX Hypothesis Statements
 
@@ -636,22 +636,22 @@ Las siguientes hipótesis se establecen a partir de los problemas y necesidades 
 
   El cumplimiento de este indicador permitirá evaluar la utilización del mecanismo de validación. La percepción de confianza deberá evaluarse adicionalmente mediante encuestas realizadas antes y después de utilizar la plataforma.
 
-- **Hipótesis 4: Utilidad de las métricas centralizadas**
+- **Hipótesis 4: Utilidad de los indicadores de interacción y evidencias centralizadas**
 
-  Creemos que las empresas percibirán mayor valor en CollabPro al poder consultar métricas centralizadas del rendimiento de las publicaciones realizadas por sus creadores contratados.
+  Creemos que las empresas percibirán mayor valor en CollabPro al poder consultar indicadores de interacción y evidencias centralizadas del desempeño de las publicaciones realizadas por sus creadores contratados, identificando la fuente y el periodo de cada registro.
 
-  Esperamos que al menos el 70% de las empresas activas consulten el panel de métricas después de finalizar una campaña durante los primeros 3 meses de uso.
+  Esperamos que al menos el 70% de las empresas activas consulten el reporte de métricas después de finalizar una campaña y puedan identificar la procedencia de los indicadores y distinguir las métricas automáticas de las evidencias manuales durante los primeros 3 meses de uso.
 
-  La consulta del panel permitirá evaluar el nivel de utilización de esta funcionalidad. Asimismo, se recopilarán opiniones sobre la utilidad de las métricas y su contribución a la toma de decisiones empresariales.
+  La consulta del reporte permitirá evaluar el nivel de utilización de esta funcionalidad. Asimismo, se recopilarán opiniones sobre la utilidad de los indicadores de interacción y las evidencias comerciales para el seguimiento del desempeño de las campañas.
 
 **Indicadores y mecanismos de medición**
 
-| Hipótesis | Indicador                                                                                                     | Meta   | Periodo   | Mecanismo de medición                                                                         |
-| --------- | ------------------------------------------------------------------------------------------------------------- | ------ | --------- | --------------------------------------------------------------------------------------------- |
-| H1        | Porcentaje de empresas que completan la configuración de una campaña sin asistencia externa.                  | >= 70% | 4 semanas | Registro de empresas participantes, campañas configuradas y solicitudes de asistencia.        |
-| H2        | Porcentaje de creadores postulantes que revisan y aceptan las condiciones antes de iniciar una colaboración.  | >= 75% | 4 semanas | Registro de consultas de condiciones, postulaciones, aceptaciones e inicio de colaboraciones. |
-| H3        | Porcentaje de colaboraciones finalizadas cuyos entregables fueron validados antes de liberar la compensación. | >= 80% | 3 meses   | Historial de entregables, aprobaciones y liberación de compensaciones.                        |
-| H4        | Porcentaje de empresas activas que consultan el panel de métricas después de finalizar una campaña.           | >= 70% | 3 meses   | Registro de empresas activas, campañas finalizadas y consultas al panel de métricas.          |
+| Hipótesis | Indicador                                                                                                                         | Meta   | Periodo   | Mecanismo de medición                                                                            |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------- | ------ | --------- | ------------------------------------------------------------------------------------------------ |
+| H1        | Porcentaje de empresas que completan la configuración de una campaña sin asistencia externa.                                      | >= 70% | 4 semanas | Registro de empresas participantes, campañas configuradas y solicitudes de asistencia.           |
+| H2        | Porcentaje de creadores postulantes que revisan y aceptan las condiciones antes de iniciar una colaboración.                      | >= 75% | 4 semanas | Registro de consultas de condiciones, postulaciones, aceptaciones e inicio de colaboraciones.    |
+| H3        | Porcentaje de colaboraciones finalizadas cuyos entregables fueron validados antes de liberar la compensación.                     | >= 80% | 3 meses   | Historial de entregables, aprobaciones y liberación de compensaciones.                           |
+| H4        | Porcentaje de empresas activas que consultan el reporte de métricas e identifican la fuente y tipo de evidencia de cada registro.  | >= 70% | 3 meses   | Registro de empresas activas, campañas finalizadas y consultas al reporte de métricas/evidencia. |
 
 **Medición complementaria de los beneficios esperados**
 
@@ -660,7 +660,7 @@ Las siguientes hipótesis se establecen a partir de los problemas y necesidades 
 | H1        | Reducción del tiempo y la incertidumbre.                  | Comparación del tiempo requerido para configurar campañas equivalentes mediante los métodos tradicionales y mediante CollabPro. Registro de dudas y solicitudes de asistencia. |
 | H2        | Mayor claridad sobre las condiciones de colaboración.     | Evaluación de la comprensión de requisitos, entregables, fechas y compensaciones antes de aceptar una colaboración.                                                            |
 | H3        | Mayor confianza en el cumplimiento de las colaboraciones. | Comparación de la percepción de confianza de las empresas antes y después de utilizar el mecanismo de validación.                                                              |
-| H4        | Mayor valor percibido de la plataforma.                   | Encuestas posteriores a la consulta del panel para evaluar la utilidad de las métricas en la toma de decisiones empresariales.                                                 |
+| H4        | Mayor valor percibido de la plataforma.                   | Encuestas posteriores a la consulta del reporte para evaluar la utilidad de los indicadores y evidencias en el seguimiento de campañas, sin atribuir causalidad directa de ventas. |
 
 **Alcance de la validación**
 
@@ -6660,19 +6660,6 @@ Trello: [https://trello.com/b/2D9IrqkO/collabpro-sprint-1](https://trello.com/b/
 | 1        | US-05         | Contacto con CollabPro                                           | T-05                | Implementar formulario de contacto                   | Implementar el formulario de contacto con los campos requeridos y sus respectivas validaciones.                                          |                  2 | Anhelo Rodrigo Rocca León         | Done   |
 | 1        | US-05         | Contacto con CollabPro                                           | T-06                | Implementar confirmación de contacto                 | Implementar una confirmación visual cuando una consulta sea enviada correctamente.                                                       |                  1 | Julio Frank Quispe Serrano        | Done   |
 | 1        | US-06         | Cambio de idioma                                                 | T-07                | Implementar selector de idioma                       | Implementar el selector que permita visualizar la Landing Page en español o inglés.                                                      |                  2 | Fabio Cesar Vallejo Trujillo      | Done   |
-| 1        | US-06         | Cambio de idioma                                                 | T-08                | Mantener idioma seleccionado                         | Mantener el idioma seleccionado durante la navegación dentro de la Landing Page.                                                         |                  1 | Anhelo Rodrigo Rocca León         | Done   |
-| 1        | US-07         | Compatibilidad visual de la Landing Page con varios dispositivos | T-09                | Implementar diseño responsive                        | Adaptar la Landing Page para su correcta visualización en dispositivos móviles y computadoras.                                           |                  3 | Fabio Cesar Vallejo Trujillo      | Done   |
-| 1        | US-07         | Compatibilidad visual de la Landing Page con varios dispositivos | T-10                | Validar comportamiento responsive                    | Validar la visualización en distintos tamaños y orientaciones de pantalla.                                                               |                  2 | Julio Frank Quispe Serrano        | Done   |
-| 1        | US-08         | Registro desde la Landing Page                                   | T-11                | Implementar acceso al registro de empresa            | Implementar desde la Landing Page el acceso al proceso de registro correspondiente a una empresa.                                        |                  1 | Leonardo Rafael Garcia Villanueva | Done   |
-| 1        | US-08         | Registro desde la Landing Page                                   | T-12                | Implementar acceso al registro de creador            | Implementar desde la Landing Page el acceso al proceso de registro correspondiente a un creador de contenido.                            |                  1 | Leonardo Rafael Garcia Villanueva | Done   |
-| 1        | US-17         | Búsqueda de campañas                                             | T-13                | Implementar búsqueda de campañas                     | Implementar la consulta de campañas publicadas utilizando los criterios de búsqueda disponibles.                                         |                  3 | Renzo Zamir Revilla Quispe        | Done   |
-| 1        | US-17         | Búsqueda de campañas                                             | T-14                | Implementar filtros de campañas                      | Implementar los filtros por categoría, ubicación, tipo de compensación y demás criterios establecidos.                                   |                  2 | Renzo Zamir Revilla Quispe        | Done   |
-| 1        | US-18         | Consulta de condiciones de una campaña                           | T-15                | Implementar consulta de detalle de campaña           | Permitir consultar objetivo, requisitos, entregables, fechas, compensación y estado de una campaña.                                      |                  2 | Renzo Zamir Revilla Quispe        | Done   |
-| 1        | US-19         | Postulación a campaña                                            | T-16                | Implementar registro de postulación                  | Implementar el proceso mediante el cual un creador puede registrar una postulación a una campaña.                                        |                  3 | Renzo Zamir Revilla Quispe        | Done   |
-| 1        | US-19         | Postulación a campaña                                            | T-17                | Implementar validaciones de postulación              | Validar duplicidad, requisitos obligatorios y disponibilidad de la campaña antes de registrar la postulación.                            |                  2 | Julio Frank Quispe Serrano        | Done   |
-| 1        | US-19         | Postulación a campaña                                            | T-18                | Implementar actualización de postulación             | Permitir actualizar una postulación mientras esta permanezca en estado pendiente.                                                        |                  2 | Renzo Zamir Revilla Quispe        | Done   |
-| 1        | US-10         | Registro de creador                                              | T-19                | Implementar registro de creador                      | Implementar el servicio para crear una cuenta correspondiente a un creador de contenido.                                                 |                  3 | Anhelo Rodrigo Rocca León         | Done   |
-| 1        | US-10         | Registro de creador                                              | T-20                | Validar registro de creador                          | Validar información obligatoria, formato de correo y existencia previa de la cuenta.                                                     |                  2 | Julio Frank Quispe Serrano        | Done   |
 | 1        | US-11         | Inicio de sesión y recuperación de cuenta                        | T-21                | Implementar inicio de sesión                         | Implementar la autenticación de usuarios mediante sus credenciales de acceso.                                                            |                  3 | Anhelo Rodrigo Rocca León         | Done   |
 | 1        | US-11         | Inicio de sesión y recuperación de cuenta                        | T-22                | Implementar recuperación de cuenta                   | Implementar la solicitud de recuperación y restablecimiento de contraseña.                                                               |                  3 | Leonardo Rafael Garcia Villanueva | Done   |
 | 1        | US-13         | Gestión del perfil de creadores                                  | T-23                | Implementar consulta de perfil de creador            | Permitir obtener la información correspondiente al perfil del creador autenticado.                                                       |                  2 | Anhelo Rodrigo Rocca León         | Done   |
@@ -7477,7 +7464,7 @@ La respuesta HTTP `401 Unauthorized` obtenida al consultar una ruta protegida si
 
 ![Backend Sprint 3 desplegado en Azure](./assets/C04/Sprint3/deployment/backend-running.png)
 
-_Figura 17. Backend actualizado y ejecutándose durante el Sprint 3._
+_Figura 27. Backend actualizado y ejecutándose durante el Sprint 3._
 
 ###### Distribución móvil mediante Firebase App Distribution
 
@@ -7492,23 +7479,23 @@ La distribución permitió validar la descarga e instalación de ambas compilaci
 
 ![Proyecto CollabPro en Firebase con las aplicaciones Flutter y Kotlin registradas](./assets/C04/Sprint3/deployment/firebase-apps-overview.jpeg)
 
-_Figura 18. Proyecto CollabPro en Firebase Console mostrando las dos aplicaciones móviles registradas (CollabPro Flutter y CollabPro Kotlin)._
+_Figura 28. Proyecto CollabPro en Firebase Console mostrando las dos aplicaciones móviles registradas (CollabPro Flutter y CollabPro Kotlin)._
 
 ![Versiones distribuidas de CollabPro Flutter en Firebase App Distribution](./assets/C04/Sprint3/deployment/firebase-distribution-flutter.jpeg)
 
-_Figura 19. Historial de versiones de CollabPro Flutter en Firebase App Distribution (0.1.0 y 0.1.1), con invitación aceptada y descarga confirmada._
+_Figura 29. Historial de versiones de CollabPro Flutter en Firebase App Distribution (0.1.0 y 0.1.1), con invitación aceptada y descarga confirmada._
 
 ![Versión distribuida de CollabPro Kotlin en Firebase App Distribution](./assets/C04/Sprint3/deployment/firebase-distribution-kotlin.jpeg)
 
-_Figura 20. Versión 1.0 (1) de CollabPro Kotlin publicada en Firebase App Distribution el 28 de noviembre de 2026._
+_Figura 30. Versión 1.0 (1) de CollabPro Kotlin publicada en Firebase App Distribution el 28 de noviembre de 2026._
 
 ![Aplicaciones disponibles en Firebase App Tester](./assets/C04/Sprint3/deployment/app-tester-apps.jpeg)
 
-_Figura 21. Vista de Firebase App Tester en dispositivo móvil mostrando ambas aplicaciones de prueba (`com.collabpro.android` y `com.example.collabpro`)._
+_Figura 31. Vista de Firebase App Tester en dispositivo móvil mostrando ambas aplicaciones de prueba (`com.collabpro.android` y `com.example.collabpro`)._
 
 ![Aplicaciones instaladas en el dispositivo de prueba](./assets/C04/Sprint3/deployment/device-installed-apps.jpeg)
 
-_Figura 22. Pantalla del dispositivo Android con App Tester y ambas compilaciones instaladas de CollabPro._
+_Figura 32. Pantalla del dispositivo Android con App Tester y ambas compilaciones instaladas de CollabPro._
 
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
 
@@ -8021,14 +8008,14 @@ En consecuencia, las cuatro hipótesis Lean UX permanecen pendientes de validaci
 
 **Conclusiones técnicas del Sprint 2 (AV2)**
 
-1. **Capacidades documentadas del backend vs. recorridos ejecutados en móvil:** El backend en `AppMoviles2026/platform` (rama `develop`) amplió los servicios REST de Identity & Profile Management, Campaign Management, Collaboration Management y Billing mediante contratos OpenAPI 3.1 (perfil empresarial, evaluación de postulaciones, acuerdos bilaterales, colaboraciones, entregables, versiones, evidencias, incidencias y compensaciones). En el cliente móvil nativo Android en Kotlin (`AppMoviles2026/mobile-app`), la evidencia de ejecución del Sprint 2 comprueba cuatro recorridos principales: perfil empresarial, evaluación de postulaciones, aceptación de acuerdos de colaboración y revisión de entregables aprobados; en cambio, la aplicación multiplataforma en Flutter (`AppMoviles2026/mobile-flutter-app`) no registra capturas de ejecución en esta iteración y los flujos de incidencias, suscripciones, compensaciones y atribución quedaron integrados en la experiencia móvil recién en el Sprint 3.
+1. **Capacidades documentadas del backend vs. recorridos ejecutados en móvil:** El backend en `AppMoviles2026/platform` (rama `develop`) amplió los servicios REST de Identity & Profile Management, Campaign Management, Collaboration Management y Billing mediante contratos OpenAPI 3.1 (perfil empresarial, evaluación de postulaciones, acuerdos bilaterales, colaboraciones, entregables, versiones, evidencias, incidencias y compensaciones) y registró la aplicación «CollabPro Demo» en PayPal Developer Sandbox (10/11/2026). En el cliente móvil nativo Android en Kotlin (`AppMoviles2026/mobile-app`), la evidencia de ejecución del Sprint 2 comprueba cinco recorridos contra el backend de Azure: perfil empresarial (`US-12`), evaluación de postulaciones (`US-20`), aceptación bilateral de acuerdo (`US-21`), consulta de colaboración activa (`US-22`) y registro de primera entrega (`US-23`); en cambio, la aplicación multiplataforma en Flutter (`AppMoviles2026/mobile-flutter-app`) no registra capturas de ejecución funcional en esta iteración y los flujos de revisión de entregas, incidencias, suscripciones, compensaciones y atribución quedaron integrados en la experiencia móvil en el Sprint 3.
 2. **Calidad y pruebas automatizadas:** La suite de pruebas automatizadas del backend utiliza JUnit 5, Spring Boot Test y Mockito (pruebas unitarias, de integración y escenarios de aceptación sobre HTTP real, sin archivos `.feature` en Gherkin). La ejecución completa de `./mvnw test` sobre `AppMoviles2026/platform` (`develop`, commit `b0d438b`, fecha `2026-11-30`, perfil `test`, Java 17.0.11 y H2 en memoria) ejecutó 144 pruebas con 143 aprobadas, 1 omitida, 0 fallos y 0 errores (`BUILD SUCCESS`).
-3. **Limitaciones y pendientes del entorno AV2:** El backend publicado en la máquina virtual de Azure (`http://40.75.23.68:8081`) continúa operando sobre HTTP sin cifrado TLS ni dominio propio, por lo que constituye un entorno académico de desarrollo y demostración no preparado para uso productivo con credenciales o tokens JWT Bearer en redes abiertas. Asimismo, las integraciones con PayPal operan únicamente en entorno Sandbox, el acceso social de Instagram/TikTok depende de credenciales y callbacks autorizados (validados en pruebas mediante respuestas HTTP controladas), y quedan pendientes pruebas de usabilidad con ejecución autónoma sin guía del entrevistador y la evidencia de paridad funcional en Flutter.
+3. **Limitaciones y pendientes del entorno AV2:** El backend publicado en la máquina virtual de Azure (`http://40.75.23.68:8081`) continúa operando sobre HTTP sin cifrado TLS ni dominio propio, por lo que constituye un entorno académico de desarrollo y demostración no preparado para uso productivo con credenciales o tokens JWT Bearer en redes abiertas. Asimismo, PayPal opera únicamente en entorno Sandbox, el acceso social de Instagram/TikTok depende de credenciales y callbacks autorizados (validados en pruebas mediante respuestas HTTP controladas), y quedan pendientes pruebas de usabilidad con ejecución autónoma sin guía del entrevistador y la evidencia de ejecución funcional en Flutter.
 
 **Conclusiones técnicas del Sprint 3**
 
-1. Durante el Sprint 3 (43 Story Points) se completó la integración en la aplicación móvil Android (`AppMoviles2026/mobile-app`, rama `develop`) de los flujos de cierre de colaboración: validación de entregables, gestión de incidencias, historial de colaboraciones, vinculación de medios de pago, suscripciones y compensaciones mediante PayPal Sandbox, así como consulta de métricas, evidencias manuales y atribución.
-2. El alcance comprobado mantiene delimitados los contratos externos: las operaciones económicas utilizan exclusivamente PayPal Sandbox y los registros de Performance & Attribution conservan su fuente y periodo sin inferir acceso irrestricto a APIs privadas de redes sociales ni ventas verificadas.
+1. Durante el Sprint 3 (43 Story Points) se completó la integración en la aplicación móvil Android (`AppMoviles2026/mobile-app`, rama `develop`) para revisión y aprobación/rechazo de entregables (`US-24`), resolución de incidencias (`US-25`), consulta de medios de pago, planes de suscripción y estado de compensación (`US-26` a `US-28`), evidencia manual revisada, código de atribución y disponibilidad de métricas (`US-29`), e historial y cronología de colaboraciones (`US-30`).
+2. El alcance comprobado mantiene delimitados los contratos externos: en PayPal Sandbox se verificaron llamadas `GET /v1/billing/plans/{planId}` con respuesta `200 OK` (28 y 30 de noviembre de 2026), mientras que la vinculación aprobada, activación de suscripciones y cobros/desembolsos completados no se acreditan en esta ejecución; en redes sociales, el adaptador de métricas automáticas corresponde a TikTok (`video.list`) y en Instagram solo se utiliza evidencia manual, conservando fuente y periodo sin inferir ventas verificadas.
 3. En distribución móvil, el proyecto de Firebase App Distribution registra ambas aplicaciones (`CollabPro Kotlin` `1.0 (1)` con paquete `com.collabpro.android` y `CollabPro Flutter` `0.1.1 (2)` con paquete provisional `com.example.collabpro`), comprobando su descarga e instalación en dispositivo físico mediante Firebase App Tester el 28 de noviembre de 2026.
 
 ## Recomendaciones
